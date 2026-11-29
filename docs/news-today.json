@@ -1,91 +1,77 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "featured": [
     {
-      "category": "international",
-      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
-      "feature": "（標題行）北京出手扶持，半導體板塊創史上單日最大漲幅\n\n📰 發生什麼事\n11 月 27 日，中國半導體指數（CSI Semiconductor）單日跳升 17.6%，創下史上最高漲幅。上證科創板指數 (STAR) 亦上漲 14%，主力個股包括長江存儲 (CXMT)、寒武紀 (Cambricon) 及中芯國際 (SMIC)。同時滬深兩市與香港恆生指數同步上漲，市場成交量較前一交易日激增逾 50%。\n\n🔍 背景與來龍去脈\n自 2025 年春季美中關稅戰升溫以來，中國股市持續低迷，尤其半導體板塊因美國新限制 AI 高階晶片而受壓。上週國務院召開會議，由李強主持，正式宣示將擴大中央匯金等國有基金的市場穩定功能，讓「國家隊」在必要時提供流動性。這是近年首次在國務院會議稿中直接提及「國家隊」支撐股市，顯示政府決心防止資金外流、加速半導體自給。\n\n🌐 影響\n短期內，半導體相關個股獲得資金湧入，提振投資者信心，對外資看待中國市場的風險溢酬可能下降。對台灣而言，若中國加大內部供給，長期可能減少對台灣代工的依賴，尤其在高階製程領域；同時也可能刺激區域內晶片需求，帶動上游材料與測試服務的合作機會。投資者應留意政策持續性以及美國對華技術限制的演變。",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
-    },
-    {
       "category": "taiwan",
-      "title": "憂美管制晶片出口波及產業　荷總理計畫G20會川普",
-      "feature": "美國芯片管制升溫　荷蘭總理欲於G20與川普對話\n📰 荷蘭總理葉騰（Rob Jetten）在即將於邁阿密舉行的G20峰會前透露，將與美國總統川普討論美國計畫加嚴對先進晶片的出口限制，擔憂此舉波及歐洲半導體供應鏈及全球AI產業。\n🔍 近年美國以國安為由，限制高階GPU、AI加速器等向中國出口；荷蘭是ASML光刻機主要供應國，亦面臨同樣壓力。葉騰此番表態，源於歐洲對美國單邊制裁的焦慮，亦希望在G20這一全球經濟治理平台上協調規則，避免供應鏈斷裂。G20將於12月在佛羅里達的Trump National Doral舉行，除美中貿易外，俄烏衝突、拉美政治等亦是焦點。\n🌐 影響層面包括：①美國科技股可能因出口許可卡關出現波動，AI相關晶片需求短期受限；②歐洲半導體企業需重新評估對美國市場的依賴，可能加速本土供應鏈建設；③台灣晶圓廠與IC設計公司若涉美國限制之技術，將面臨合規成本上升，亦可能影響出口營收；④全球資金流向或更謹慎，投資人將關注政策走向與產業調整速度。",
+      "title": "日媒：藍守雙北、綠擴版圖　牽動北京對台戰略",
+      "feature": "藍守雙北、綠擴版圖　日本聚焦北京台海戰略新變局\n📰 2024年10月28日台灣舉行第10屆九合一地方選舉，結果顯示國民黨在台北市與新北市保持多數席次，成功守住傳統票倉；民進黨則在中部與南部多數縣市擴大勝利，黨勢版圖向南延伸。日媒《每日新聞》以「藍守雙北、綠擴版圖」為題，指出此輪選舉呈現兩大黨區域分化明顯。\n🔍 背景方面，去年民進黨在立委選舉失守北部部分席次，導致其在地方層面加碼爭取中南部選民；同時國民黨在去年市長選舉失利後，透過重組黨部與青年候選人策略，重新凝聚北部基層。日本媒體特別關注此趨勢，認為北京會把台灣內部政治裂縫作為外交與軍事壓力的切入點，並將此視為「分而治之」的機會。\n🌐 影響上，北部持續藍營掌控可能使台北都會區的投資與產業政策維持較為保守的走向；中南部綠營擴張則可能推動更多公共建設與能源轉型方案。對北京而言，兩黨區域化加深或促使其在國際舞台上加碼軍演與外交施壓，台灣則需在內政與兩岸政策間取得平衡，以免成為大國博弈的棋子。",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9907470"
+      "link": "https://money.udn.com/money/story/5599/9908759"
     }
   ],
   "candidates": [
     {
-      "title": "法極左派領袖梅蘭雄訪柏林　籲徹底重整法德關係",
-      "content": "法國極左派總統候選人梅蘭雄（Jean-Luc Melenchon）今天呼籲「全面重整」與柏林當局的關係，並對德國在歐洲聯...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9907487"
-    },
-    {
-      "title": "熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
-      "content": "連接線大廠貿聯-KY(3665-TW)獲利創高、展望維持正向，雖然遭到外資連續多日調節，但投信積極承接，連12個交易日買超共1.08萬張，11月以來更僅有1日賣超，近1個月總計買超1.26萬張，也帶動貿聯股價本周跌深反彈，周漲29%。 貿聯第三季稅後純益42.93億元，季增44%、年增63.33%",
+      "title": "「存金」更便利！臺銀首創數位帳戶與黃金存摺線上同步申辦 再抽萬元回饋",
+      "content": "臺銀獲金管會核准，16日起試辦線上申請數位存款帳戶可同步開立數位黃金存摺，成國內首家提供此服務銀行。 民眾一次可開立新台幣、外匯數位存款帳戶及數位黃金存摺，試辦半年，鎖定本國籍未開戶成年新戶。 臺銀推三帳齊開回饋，最高有機會拿1萬元，並盼提升數位金融體驗與黃金投資需求。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6674416"
+      "link": "https://news.cnyes.com/news/id/6674723"
     },
     {
-      "title": "歐洲央行 Nagel 暗示12月或需再次升息 先前法國和西班牙通膨超預期放緩",
-      "content": "【彭博】-- 歐洲央行管理委員會委員Joachim Nagel表示，通膨頑固意味著歐洲央行下個月可能不得不再次升息。",
+      "title": "美國大學入學考試主辦單位遭駭　部分用戶個資外洩",
+      "content": "負責辦理美國大學入學考試「學業評估測驗」（SAT）的美國大學委員會（College Board）表示，駭客入侵用於建立新...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9906725"
+      "link": "https://money.udn.com/money/story/5599/9908760"
     },
     {
-      "title": "歐洲央行 Nagel 暗示12月或需再次升息 先前法國和西班牙通膨超預期放緩 | 國際焦點 | 國際 - 經濟日報",
-      "content": "歐洲央行 Nagel 暗示12月或需再次升息 先前法國和西班牙通膨超預期放緩 | 國際焦點 | 國際 經濟日報",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUtMeEVzLW9IWU1TQTUwcFprSktQamYtajdsUFZMbDNDemFCVW91eEpsdnBNbUY5YnlwZFoyWDdRZktGMGpTbnYtOXpOcTJLWHZ0R0YyTnZISF9TYWtZejNpZ0VHakVEdVAxQW1GZDU1ak1UdkVDVjhYaFp3b1dHRkpmamlVY01PUU9IN1A1dGE?oc=5"
-    },
-    {
-      "title": "輝達 Blackwell 晶片現身大陸一處與 Alice Huang 有關聯的設施",
-      "content": "【彭博】-- 兩家大陸公司在上海一座與Alice Huang有關聯的資料中心安裝了輝達（NVIDIA）性能強大的Blackwell晶片。",
+      "title": "首日狂賣37.9億美元 一舉超越影史最賣座電影！GTA 6究竟在紅什麼？",
+      "content": "《俠盜獵車手6》（GTA 6）不僅是一款重量級電玩遊戲，這款讓玩家苦等多年的開放世界動作遊戲，也締造了娛樂產業的新紀錄。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9906727"
+      "link": "https://money.udn.com/money/story/122381/9908756"
     },
     {
-      "title": "西班牙11/29大選可能變天右轉　重點一次看",
-      "content": "西班牙將於11月29日進行提前改選，總理桑傑士（Pedro Sanchez）的左翼社會勞工黨政府敗選機率不低，很可能出現...",
+      "title": "上市首周大起大落 Anthropic 最終站穩在發行價上方",
+      "content": "【彭博】-- Anthropic PBC登陸那斯達克第一周收高，股價超過了83美元的上市發行價。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9907453"
+      "link": "https://money.udn.com/money/story/123398/9907011"
     },
     {
-      "title": "選前壓力測試！台股戲劇性尾盤逆轉 謝金河：國安基金確實穩盤了 - TVBS新聞",
-      "content": "選前壓力測試！台股戲劇性尾盤逆轉 謝金河：國安基金確實穩盤了 TVBS新聞",
+      "title": "美國公債下跌 股市上漲削弱避險需求",
+      "content": "【彭博】-- 感恩節假期過後，美國公債恢復交易，收盤下跌，股市上漲削弱了對避險資產的需求。",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DYnJseGFfQ3hjcldqdFBxSHRLclNsdmNvMC1GQ1RZSXB4aG01UXVxWGdaWFNuV0g3SlR3ZGZBS19sZ0JJOWR4QVhXU1JSUQ?oc=5"
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/123398/9907013"
     },
     {
-      "title": "Consumer remains 'incredibly resilient,' says L.L.Bean CEO Greg Elder - CNBC",
-      "content": "Consumer remains 'incredibly resilient,' says L.L.Bean CEO Greg Elder CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVh4SEh4SHA2WVk4RUd2Z29ybExscWlTVXk5bENURGRuVzk1NDJ0cHF2aWkxRktHMU13UlpQWW44aHpHdHAybWgySUd6aHRvYnlrcnl5SHZlM1BvQTBMVDVEYW9KVVg1ZlQwcmxNTFpsUjE4LW5WSzlibVdqSHNDdlgyMWlPMWlMWExGMjdUWFVWdG1EVlRrNVJBWTBtMEFRdUFlTzZBdw?oc=5"
+      "title": "大選前響起警報 法國信評展望遭標普下調至負面",
+      "content": "【彭博】-- 法國信用評級被標普全球評級列入負面觀察名單，因該國大選前經濟衰退疊加了政治和預算動盪。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9907014"
     },
     {
-      "title": "This week’s bounce following a rapid correction may not hold, history shows - CNBC",
-      "content": "This week’s bounce following a rapid correction may not hold, history shows CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLTBrNHM5OFlUNU5xNVJ2OUtIY3gtS3RDQ195c2VzSGhxOVpRVnNXelBKMnZnWVBUTkN6Ym5MRk1aOTY0dXgzbUdWQTVTd0JuRDkydmpOUExCSW9uZzgxcVB3SXJaQldvcUN3VGJETzNYWUFVZHlTUV9MU1pGZXJRcDBTaEo5WDJQNDBYdF9vaU0wc0JZWjdyMWZSY1M1ZURncWdMSGdDU0t6UFFoVlU0?oc=5"
+      "title": "華郵：伊朗藉星鏈衛星網路服務攻擊美軍",
+      "content": "「華盛頓郵報」今天引述消息人士報導，在美國與以色列對伊朗發動攻擊後，伊朗利用SpaceX的星鏈（Starlink）衛星網...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9908734"
     },
     {
-      "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts - CNBC",
-      "content": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTExYRjFKTVJtem5nZEppQndEeHdydkttWFZMUmUxZVpJakNBMG1oTHBNQnVvTUZfcFRiT0FyaDdoMUJNVmdEMmRhVzNUNzBxLUNJT2hXbjZmV01KeE00dVp2S3NYb3lpYVRlemlaMHBlM1XSAXhBVV95cUxQNmRuQ2c5alVNRXc2VFJfS1o3eHJDZ0haOHEtOEdGRFQ0YkxaLUlmVVhLLWZobzk1ZWdqSUNzRmJwVmpaR1h1NU9NNmxlVmtyLWFSVy1ERThuNFJCWlYzSEVwTGdmUHl2QXJodHZITG1zQWlpeE00aDU?oc=5"
+      "title": "外媒用沈伯洋1句話評論台灣選舉結果！民進黨扳回5城恐令北京不滿",
+      "content": "衛報28日報導台灣地方選舉結果，以民進黨台北市長候選人沈伯洋敗選感言「民主的勝利」為題指出，民進黨創下10年來最佳地方選舉成績，執政縣市數量較4年前增加1倍，結果料將令北京不滿。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9908710"
+    },
+    {
+      "title": "洋流未能翻轉台北　小笠原欣幸：沉默螺旋助蔣萬安連任",
+      "content": "台灣九合一地方選舉落幕，國民黨成功守住北部票倉。日本學者小笠原欣幸分析，沈伯洋掀起的「洋流」雖然聲勢浩大，卻不敵國民黨支...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9908705"
     }
   ]
 }
