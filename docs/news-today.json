@@ -1,77 +1,91 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "featured": [
     {
+      "category": "international",
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms - CNBC",
+      "feature": "歐元區通膨緩降至三年新低，央行仍面臨加息壓力\n📰 歐洲統計局Eurostat公布，11月歐元區整體通膨率從10月的4%降至3.7%，低於路透調查的預期3.9%。能源價格仍高企，核心通膨2.4%，服務業通膨3.1%。市場已預估12月歐洲央行（ECB）加息機率逾九成。\n🔍 2022‑2023年俄烏戰爭與伊朗衝突推高能源成本，致歐洲多國出現歷史性能源通膨。ECB因應於今年6月與9月先後將政策利率從2%升至2.5%。11月油價大幅回落，使整體通膨出現暫時性降溫，但能源價格仍在18%以上，基礎通膨與薪資黏性尚未顯現。\n🌐 若ECB再度加息，歐元資金成本上升，將抑制企業投資與消費，歐元匯率可能走弱，進一步推高進口物價，台灣企業的歐洲訂單與進口成本皆受波及。另一方面，加息預期亦可能提升全球債券收益率，對台股資金流向與新興市場資產配置產生連鎖反應。",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84d1hIVXNDN2MwUDVJWkc0bGdyZFlxT0doc3M2Q1RVRVo5aVhwdFdHVFZQTFJveVBGSUxIdnRDMWhETXlkaUpLYWNiN3JSMjdGRFJHWWlLbWVtVTVjdTUtcDN4dFY0QzFreDB3TTVPSExSM29sY1FvbWlZQdIBgAFBVV95cUxNNnVmaTlRTW5hR0tac01zNFA5VXN6dFl1VmotR0FFNzNJNWRMVjBMMXRCQjd6Y3NhaTJ0SFRXcWp4N3gyekp5RzFUM3VlWlFlTkUwNFZlTS1UWkFhLW9NSlp3THA2Q3V2dl9hbXBUMjQtaFRiRHNGU2RZeGpaVjU1aQ?oc=5"
+    },
+    {
       "category": "taiwan",
-      "title": "健康幣兌換開跑！12月1日新制一表看 11項癌症與血脂新藥納健保",
-      "feature": "標題:「健康幣」兌換上路 11項新藥納入健保\n📰 發生什麼事\n12/1衛福部啟動健康幣兌換，民眾累積滿1000幣可於全台約1.5萬家通路（7‑Eleven、全家、全聯、藥局、健身房等）換領等值現金；同時健保新增或修訂11項癌症與血脂新藥，急診醫師訪視獎勵點數由1000提升至3000點，約3300人次受惠。\n🔍 背景與來龍去脈\n健康幣自10月1日上路，原僅可累積，旨在鼓勵成人完成疫苗、篩檢、健康檢查等預防行為。經多方協調後於12月開放兌換。另因癌症與代謝疾病費用高，衛福部審議多項臨床效益佳的新藥，將11項（含肺、乳癌及血脂調節藥）納入健保，同時加強長照資安法規，提升醫療資源配置效率。\n🌐 影響\n民眾可用健康幣抵扣日常消費，降低自付額，提升預防參與度；新藥納保減輕癌友與高血脂患者經濟負擔，提升用藥依從性，長期有望降低醫療支出。醫師點數提升鼓勵急診後續訪視，提升照護品質。藥廠則迎來新市場需求，保險財務需平衡給付成本與健康效益。",
+      "title": "黃仁勳赴國會如何拆彈？不實陳述恐惹刑責 晶片出口管制也成考驗",
+      "feature": "黃仁勳赴美國會閉門作證，晶片出口政策成關鍵測試\n📰 發生什麼事\n美國眾議院外交事務委員會與中國問題特別委員會於12月1日進行閉門訪談，NVDA執行長黃仁勳接受質詢，重點是先進AI晶片是否經由新加坡等渠道繞道流入中國。律師警告，對國會不實陳述可能觸犯偽證罪，且多次作證易產生前後矛盾。\n🔍 背景與來龍去脈\n美國自2025年起加強AI晶片出口管制，將高階GPU列入《出口管理條例》限制對華銷售。輝達是全球最主要供應商，去年因川普政府批准近90萬顆晶片出貨中國，招致國會安全疑慮。另有情報稱黃仁勳前妻Alice Huang曾任新加坡客戶Megaspeed主管，涉嫌中國間諜，促使議員關注是否有「繞道」行為。黃仁勳在被迫辭職11天後復任，面臨內部調查與政治壓力。\n🌐 影響\n若黃仁勳被認定協助規避管制，國會可能推動更嚴格的出口法案，進一步削減NVDA對華營收，波及全球AI產業供應鏈。投資人可能因政策不確定性出現股價波動，台灣半導體廠商亦可能受到美國同調管制的波及，需調整客戶布局。另一方面，若作證順利，亦可緩解議會疑慮，維持目前的出口許可，對美國與台灣的AI生態系統穩定具有正面意義。",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6675332"
+      "link": "https://news.cnyes.com/news/id/6677310"
     }
   ],
   "candidates": [
     {
-      "title": "台股「AI長龍」還能走多久？愛山林祝文宇示警外資賣壓未完 資金恐轉向房市 - Yahoo股市",
-      "content": "台股「AI長龍」還能走多久？愛山林祝文宇示警外資賣壓未完 資金恐轉向房市 Yahoo股市",
+      "title": "台股爆量上漲！外資空單回補在即 陳龍逆勢抄底大賺：這幾檔強攻漲停 - 三立新聞",
+      "content": "台股爆量上漲！外資空單回補在即 陳龍逆勢抄底大賺：這幾檔強攻漲停 三立新聞",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQamlxMXFfNEx0MGNTTVZlR2dGZGhDa3dabExwWWd0bFhzazJXS3ZOOF9zX28yRWgzMlpra3FDMzlCRU5WMk96UmUwZ2JLYktLek9rbDFoQjkyY3F3SVk1UWY4OFN1MWF0cUJmWmtfM184clBCSEJ4THYzZVNCU1NXM1VPUjlFV3dRRVNvZGVkQjdRcWlBeXVDeEJHa1Npekd1XzdMS1lMYkwtNTNmUkk3djdhZ05hbl9iUlRaMWlHUlQ0cEJ5XzdsTXZNLUpDRlludVpFZ3BVZ2ZmcVUzVGJWYXZ0RG9jU2o2ME13Q1N5dFE1LXI1QUpSMEdaLTJNa0o5MFBCQkg5M016VzA1SU91c05IS2VZQW9JSUw1bHlQalFxeFFldF9jSmdDM2YwdDkxT0k3eTBfYVZHWENSdEt2Y2xWT0xaZGN1dElndVU4VHNuY3A0YXpoSmxIamd6bzM2SVZDS1NuLTRJTDBJY0tSSGl5Q3VoSnQzTWZzTFRFZVVtUUR5b295dG1pTnpEb0JJWVBDYnB5RWJIRVJlZktwMjE1N29sTXNLT0NkSzV6eFN3MWVwWlFXZmwxRWQyd1JvOGN4VGtkaG83RzNYNC1vZi1LaFcyUF8wUGtBNEc0ZlM4Z1JfS0NrdWN6NA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0TnBpNXc0c19fdGxTUE4wVFhfOFY5SGtXOW1pU3RFb2JUbUVvTDQ0UXk4UnNfYnZLSDFjcGlQZHRoUlU3c25VTTlSNA?oc=5"
     },
     {
-      "title": "台股盤中／狂飆逾1600點！台積電漲85元猛攻 南亞科、信驊漲停 - TVBS新聞",
-      "content": "台股盤中／狂飆逾1600點！台積電漲85元猛攻 南亞科、信驊漲停 TVBS新聞",
+      "title": "營收速報  - 德律(3030)11月營收10.71億元年增率高達31.78％",
+      "content": "德律(3030-TW)今天公告2026年11月營收為新台幣10.71億元，年增率31.78%，月增率15.62%。 今年1-11月累計營收為102.84億元，累計年增率32.91%。 最新價為231.5元，近5日股價下跌0%，相關其他電子上漲4.08%，短期股價無明顯表現。近5日籌碼",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LdF90WGltbDJrSjhhSFFUa0UtYkM0NU1LTXVWNUE2QWpOWmNHclllT3kzZlpWaEZQbzAxOHQ3NHJaSTRXcXlwYWhISU1neTQ?oc=5"
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6677349"
     },
     {
-      "title": "台股選後行情強勢噴出 大漲逾1600點！「這10檔」MACD翻紅一次看 - Yahoo新聞",
-      "content": "台股選後行情強勢噴出 大漲逾1600點！「這10檔」MACD翻紅一次看 Yahoo新聞",
+      "title": "營收速報  - 毅嘉(2402)11月營收11.62億元年增率高達33.28％",
+      "content": "毅嘉(2402-TW)今天公告2026年11月營收為新台幣11.62億元，年增率33.28%，月增率2.42%。 今年1-11月累計營收為117.94億元，累計年增率18.69%。 最新價為44.6元，近5日股價上漲7.99%，相關零組件業上漲15.21%，短期股價無明顯表現。近5日籌碼",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOck8xME5KNXRvY1N0MTQ2b05wdTNVdHZ1QUJJb01ZbU9LTnVtbXZZNDF6R0p5eGUxZW5JRElMbE95X203YjMwenJjVTNGVFFKUFZ5UWwxLXhFbmVUQVgxN3ZVSTBlSW5tSHVnVFNMVzljYUVxTDYzQjVBUEktRkw4Z3RPMUMwa0M5T3RzNGhadWNrY2RnVDdsX2xoaE1WeE5VSmRDRmV1aXp2RWRlaE43U3ZJUzhHdWN6OTZ6N052SnJYUV9sRTVzS1N5RWVNMUl4Zy1EMGhjQlJSN2IxeFFwUGFaS2JOUjJ4MVgwNXRBSXBKNVEzcmNUUE1iWk5wdWhSOHpObERrTFVYc2J6N3RBampsMmxEQ0pPYWwzUC05UTFkejZiYVc3R28zNVVqNjU4TDJ1RE81YWYwV2VfN01MempsS3NqcFRyTGZtZ3RDSF9wTHExNWc?oc=5"
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6677348"
     },
     {
-      "title": "台股本周迎關鍵考驗！MSCI、非農就業、Fed 政策牽動行情 - UDN",
-      "content": "台股本周迎關鍵考驗！MSCI、非農就業、Fed 政策牽動行情 UDN",
+      "title": "百萬投資人注意！00981A本季配息縮至0.47元 年化配息率仍達8%",
+      "content": "擁有百萬受益人、由瑤池金母操盤的「主動統一台股增長(00981A-TW)」即將迎來第四次除息，統一投信發布收益分配期前公告，00981A本季每單位預估配息金額為0.47元，雖較前兩季的0.63元高峰略減0.16元，但以12月1日收盤價23.48元換算，單季配息率仍達2%，年化配息率約8.01%。",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sR0ROeER5S0NfbkEwX19fNFJ3VDd6UGhyb2U0Njd4V2pjalUxOTVETUU0UFlwbXVHbnBYdXFVZHRTa20zTm9TcTdvWnhQUTB6eVV5N1NSZnhFTDNFMzJKd19hSzQxbS1ZRVZhdTZKT3dlYmFVUWowSEItTzHSAVZBVV95cUxQY3FHVW5iMjN6STVZRUo2bzNQRTZHMEJzVHRMb28wSGpPMlBJT1NPN3I4MTdxR1ZoU3RjSzRUNzhxNHRaNW9lRFlOMnNtRjRNYkhibFNEdw?oc=5"
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6676937"
     },
     {
-      "title": "獨家調查》52.6％預料景氣轉弱，AI終端變現牽動台股走勢 - 遠見雜誌",
-      "content": "獨家調查》52.6％預料景氣轉弱，AI終端變現牽動台股走勢 遠見雜誌",
+      "title": "台股10月重挫 勞動基金單月虧損2297億 - 公視新聞",
+      "content": "台股10月重挫 勞動基金單月虧損2297億 公視新聞",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xemUwM083ZmhYdnZVUEN4d2t4bFZmYXFyUVpCTWRPeWMzX3FJNi1UUkdIVnVDZ2ZEdjBUUnlqeFZITVU0cXh3YS11c29SZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhRUFXd3Y5cy1zZkt1RHhHbW11Rmw2dFYyUXZEVTFtcFZKOHIteXZLZXdoSWJyQVIybWNzWkU5a0ZjaGQyR0l5WDZUUXo1ZFk?oc=5"
     },
     {
-      "title": "台股像賭場！祝文宇看好房市回溫：就等股民死心 - UDN",
-      "content": "台股像賭場！祝文宇看好房市回溫：就等股民死心 UDN",
+      "title": "12／1台股雷達｜大盤續上攻南亞科、華通、永光強勢漲停原因曝- 證券 - 工商時報",
+      "content": "12／1台股雷達｜大盤續上攻南亞科、華通、永光強勢漲停原因曝- 證券 工商時報",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IcDFhMjRPYVBOdmdLT0ZjSjZjT0ZoWFY1djFmYm5LbGRDM1JBZDNjcHRzX1dCNFY5ck1EU29NYl9STWoxT3lHS05GcE5ERkZQ0gFWQVVfeXFMTVljYTZPbC1HZzZkSk5OeS1JQm1BQU5ueTc3emcxcXU2b0tqWGp5dW1pSHN4bWxjYXBEaGttT3FNcXFMWmxicVdxMl8xaG93UDJRRzg1NlE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UamxkR055bENXS0YzYnhhWnU3MUNYVlplT2JfUEFnUE1XQms1cG1ITm5UZWtpSXBUUnpPdnVKaS1XaU5fLUNFdk5nUjdndXl6ZUlQVlJPOURaeGpBZ3Bj?oc=5"
     },
     {
-      "title": "台股強彈逾1,600點！法人喊：4萬點有守、後市拚5萬 - 經濟日報",
-      "content": "台股強彈逾1,600點！法人喊：4萬點有守、後市拚5萬 經濟日報",
+      "title": "美國官員盛讚新加坡嚴守出口管制 表示表現令人印象深刻",
+      "content": "【彭博】-- 美國國務院主管經濟事務的副國務卿Jacob Helberg讚揚新加坡配合美國出口管制，並表示該國在與美方官員合作保護敏感技術方面紀錄良好。",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nYWVJN2gtYjFGNWtCQVd6aG5wMjYteFFwa253NjE2RUFWakJCWjNOQzRBSG1Ob2Q5NlVMTU9zaWthTDdnTWJaQjdINzF1UnhzbDRJTVNaZFZnOHpoY21wYTNlX1ctb1JHd2ptR1BtZXNsZThtYVHSAV9BVV95cUxPYWFVUUJ4Y0wzWDNYb243cWduQ2tHeDFaelpUQjR1c1U3RnJPaFNSM2Q4SWxfRThGbHVDT1JfYW1BYmRodWd3QVBmeVo1RkdXOWJaUENERk5VbGtTYk9ZNA?oc=5"
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9912987"
     },
     {
-      "title": "【Hot台股】大盤飆逾1600點直逼4萬1！網嗨「8ZZ賣正2 車要開了」 分析師看多：還有空間 - Yahoo股市",
-      "content": "【Hot台股】大盤飆逾1600點直逼4萬1！網嗨「8ZZ賣正2 車要開了」 分析師看多：還有空間 Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOOVdWbnpDMHBxRkRTSzI2ell6eWVDLXBSQ1JCWkZLbTQzZk0yQkJNb1hsYTB4eVQ2MXBiRlFWZlgyYXlnb1J2N0RNcUl3eDZSdFg0MWIybEd2c0ZGYzV2eEpXSXByY0pqdTloaGstcHlCbDA3MU1LZXI5YVdWTDVsUllmenNBR2lWZVNXS2NOeEFsMGwyc2M3WlhvOWkzT2Nsam82VXZJNnYwVWw4REJfR0VnUENpdEJvanZjVWpOS3ZFemxCUzNyZy1XcEIzS1czR3VZdzA1M0NzWlp4OUE0S0xFVV9na3hDM1Z4b05BUlcxYVhMbUlTeHY1eXBjT3JRS0FkY2hZLUtUSnFmNGVIMDZSWWlLdFZHYmpKbVVuX3JLR2RRT3NjcHpHOGU4MDRWblBKNzFKa2lsd1BfT2RMSmlXbTdNaWd1X1ZuSzNBcnVsRlY2aENERVgzb0VXNjJzLVBHUWE5cTlyRF9NY1VIUzF5VU5uOEd3MEVFdVJ0bXlzOE82SGJhOXZLaVduZzcyUEdVT3FaUmZrR3NpUjR2MzRDOWtvZ1VkN3BQZkNRSmtxRDJWNHp0LW8yd1planZpenNnM3h1bHBMbzZFRzhqd1I0VTRiVGx1c1dpcF9BRllyajNuaEJZaTZrVndKSW54dWNfMkFKdHdOdHM?oc=5"
+      "title": "NATO member Estonia closes road border with Russia, says other countries may follow - CNBC",
+      "content": "NATO member Estonia closes road border with Russia, says other countries may follow CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNDZJS1RKWk5tRGdhQWhzRWNqRFBxQjNnd1pHd0YzcHcxbUZ1WEppR1dadVNhNW1rcXdSbjU2dk1zM0ZGakJQTnB4ci1oSmxpdjhiSV9ZSjRvVWxEUXZPZkdfZTZjTEJCdmJOYmJPWWdKd1dZMllCQ0pEWVkwd05OTdIBhgFBVV95cUxQR2Y0RTB0XzlvcVlBQUY1Vjg2elNYMUZiclRBS1hxR0JleE45cVc1NzByZlB4UHRtS3o5Slc2LUQ0U3JuNGJWNjdtbnFDSGZSeXAyNW9mMnZHdmhfOWItamw5emZMUXRLUlMwTy1idkc0N2pZR09oNDd1V3hfRldCaWhqNFI3dw?oc=5"
     },
     {
-      "title": "台股盤中漲逾1600點「史上第六大」！選舉後第1個交易日 直衝4萬1大關 - Yahoo股市",
-      "content": "台股盤中漲逾1600點「史上第六大」！選舉後第1個交易日 直衝4萬1大關 Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQQWFkQmtJWWc5QnYxaUszRzkySS15b2VKbXMwYzdUbEUxVTRWdVVpRXpaNlBqdEd3R2xnNG1UazJ6RGpYUmYyd2JhOUlvNVhIZGRmdlQzWDAtbU5sNzhIbHREY2RQamljeU1zUFdwbFYyejVIY01sX2Y4MjB2MklOTTJYWkl0d1M3ekZTekRmejh5d0Jmd2tiY2E0d2hQOVB4STQwazgyTE41T0xmOXU1VVVLdkNKYTYxczl4RmNSN003bFQxU21kd2NrV0RXSXZrTE50Mk5CNWNUTGxxSjhUQmlfRWI5NnNMU0RWN0U4TkY1NVd5MXo2cUtmVzZLa015QzMzVW84ZmNQdDJvbXUxMVdpUHJYaU01dUJDdWRyMU0xSV9la0pqNGZVVG1NWTVoeE1OMlFocTFVZTZ5bFVDRy1BQ3o3Sk9XSDhuZ19lVjZPdlRLYTVqbUFaZERrQkpGMFNtMXJfWEZDYjlTRWxDbUczZG42QWNfSzhybC16UmJ0M1NDMEFtWkgwYm9wVnlObmEwZWR0TDJKdXg1ZVVleUd3ZUEyakt3Q0ZfM2Z2dEZnODdVb1E?oc=5"
+      "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions - CNBC",
+      "content": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbzZ6SUdaWHlhUjdLelpkMmNXdXhKZS01X054cHNhNF85aFdYSW5wSF8tN3JkdG00ZHNUa09CdFRnR3hqUnY4T015OVZ0TUEzcjNrS0hTd1p5QmFuMnd0S25EbmVVMGp0djRIcnI2cGdWRzkwX3RCUtIBfkFVX3lxTE5sUXZQbmZZelZ1UkxuVnlaNDdxUkR5RS0yR0V6TWkzcElPOGZqZXRYaFdZaTJUaGQ1SVRHWHhDaXI3aDJZN1djRm1EbUl6ZTl2V2pMaUNZejJER2ZzNDlDTE9iOFZZSlFPd1FUUnNDeFk4Q3E0VDZuZEktRUJwQQ?oc=5"
+    },
+    {
+      "title": "Nvidia develops GPU system for space that will launch next year with SpaceX - CNBC",
+      "content": "Nvidia develops GPU system for space that will launch next year with SpaceX CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YaGN2WkRMNmtueF9rZ09YUDBZc2pLM1NqZDlVWGt6QU1PQTRGRU1iYzFKQlBNcTdaeVlldXZKdkxxVDZMQ1cyc09FR2dzSGJaSy1FRzZJMEdNejlERUt5cHVrTFJSMmNIZzRaVU15MHliUXNZZU1PbtIBfkFVX3lxTE9sOXpjUzJmTnhQVHRMRGpUY3pNS3ptemRYRWFSY1dCbWtORC15M0g3VkZTcXhpeTdPWXB3NnJtNzNNYW5EY0t6TVYzM0kzNE56S2R6Vm1wZG1PZHQ4eDdMbUZsejZyMzBuT0pQV2ZfYlktazRTMHR3bkgxVTVQUQ?oc=5"
     }
   ]
 }

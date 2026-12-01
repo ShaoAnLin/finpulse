@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Euro zone inflation eases from three-year high — but rate hike still looms - CNBC",
+          "feature": "歐元區通膨緩降至三年新低，央行仍面臨加息壓力\n📰 歐洲統計局Eurostat公布，11月歐元區整體通膨率從10月的4%降至3.7%，低於路透調查的預期3.9%。能源價格仍高企，核心通膨2.4%，服務業通膨3.1%。市場已預估12月歐洲央行（ECB）加息機率逾九成。\n🔍 2022‑2023年俄烏戰爭與伊朗衝突推高能源成本，致歐洲多國出現歷史性能源通膨。ECB因應於今年6月與9月先後將政策利率從2%升至2.5%。11月油價大幅回落，使整體通膨出現暫時性降溫，但能源價格仍在18%以上，基礎通膨與薪資黏性尚未顯現。\n🌐 若ECB再度加息，歐元資金成本上升，將抑制企業投資與消費，歐元匯率可能走弱，進一步推高進口物價，台灣企業的歐洲訂單與進口成本皆受波及。另一方面，加息預期亦可能提升全球債券收益率，對台股資金流向與新興市場資產配置產生連鎖反應。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84d1hIVXNDN2MwUDVJWkc0bGdyZFlxT0doc3M2Q1RVRVo5aVhwdFdHVFZQTFJveVBGSUxIdnRDMWhETXlkaUpLYWNiN3JSMjdGRFJHWWlLbWVtVTVjdTUtcDN4dFY0QzFreDB3TTVPSExSM29sY1FvbWlZQdIBgAFBVV95cUxNNnVmaTlRTW5hR0tac01zNFA5VXN6dFl1VmotR0FFNzNJNWRMVjBMMXRCQjd6Y3NhaTJ0SFRXcWp4N3gyekp5RzFUM3VlWlFlTkUwNFZlTS1UWkFhLW9NSlp3THA2Q3V2dl9hbXBUMjQtaFRiRHNGU2RZeGpaVjU1aQ?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "黃仁勳赴國會如何拆彈？不實陳述恐惹刑責 晶片出口管制也成考驗",
+          "feature": "黃仁勳赴美國會閉門作證，晶片出口政策成關鍵測試\n📰 發生什麼事\n美國眾議院外交事務委員會與中國問題特別委員會於12月1日進行閉門訪談，NVDA執行長黃仁勳接受質詢，重點是先進AI晶片是否經由新加坡等渠道繞道流入中國。律師警告，對國會不實陳述可能觸犯偽證罪，且多次作證易產生前後矛盾。\n🔍 背景與來龍去脈\n美國自2025年起加強AI晶片出口管制，將高階GPU列入《出口管理條例》限制對華銷售。輝達是全球最主要供應商，去年因川普政府批准近90萬顆晶片出貨中國，招致國會安全疑慮。另有情報稱黃仁勳前妻Alice Huang曾任新加坡客戶Megaspeed主管，涉嫌中國間諜，促使議員關注是否有「繞道」行為。黃仁勳在被迫辭職11天後復任，面臨內部調查與政治壓力。\n🌐 影響\n若黃仁勳被認定協助規避管制，國會可能推動更嚴格的出口法案，進一步削減NVDA對華營收，波及全球AI產業供應鏈。投資人可能因政策不確定性出現股價波動，台灣半導體廠商亦可能受到美國同調管制的波及，需調整客戶布局。另一方面，若作證順利，亦可緩解議會疑慮，維持目前的出口許可，對美國與台灣的AI生態系統穩定具有正面意義。",
+          "source": "CnYes",
+          "link": "https://news.cnyes.com/news/id/6677310"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "featured": [
         {
@@ -97,25 +116,6 @@
           "feature": "台股狂起狂落：央行急救新台幣、選舉氛圍撼動市場\n📰 台股在連續兩天劇烈波動：昨日因外資回流與半導體獲利回升大幅上漲超過3000點，次日開盤即被拋售回吐，指數跌逾3000點；同時新台幣匯價自開盤走貶，盤中跌破33元大關，至33.035，央行於午盤介入以逆回購買進外幣，匯率回升至32.997收盤。\n🔍 背景與來龍去脈：本次波動與2026年地方選舉臨近有密切關聯。藍綠兩大黨在北部與高雄等重點縣市激烈競選，市場擔憂政治不確定性影響經濟政策與對外貿易；同時美聯儲升息預期與中國大陸資金外流加劇新台幣壓力，導致外資快速調整倉位。央行為維持匯率穩定、避免資本外流，啟動緊急外匯干預。\n🌐 影響：短期內股市波動加劇，投資人情緒偏向保守，資金流向防禦性產業或美元資產；新台幣匯率短暫貶值提升出口競爭力，但也增加進口成本與通膨壓力；央行介入顯示政策彈性，降低市場恐慮，對金融市場信心有正面支撐；長期則視選舉結果與兩岸關係走向，決定台灣經濟政策走向與資金流入情形。",
           "source": "Google TW Finance",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paWg5Z1ZSX0lFdjBObmI5Y19leEczb0h5VFU1YllKN3VrUHdIQUZoTlZ6NExGM1FsLVc5WVBpV2htU1dnRVJ2bUxNSGg4dUxt0gFWQVVfeXFMTlRmaTg5Y0hIdXl5bG44VzFZRDEzWW9wWG4wNW15TjFOSnpfaTJpZk1XS0ZEUzBENlNZNV84M3JPQ0VORVVSV1B3djFpc3d5b1Q1QS1MVGc?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Asian Nvidia-related stocks jump after Huang's return, with Taiwan's near price limits - CNBC",
-          "feature": "（標題行）Nvidia CEO Jensen Huang復任點燃亞洲半導體熱潮，台股接近漲停\n\n📰 發生什麼事：本週二，Nvidia 董事會正式恢復創辦人兼執行長 Jensen Huang 的職務，市場隨即對 AI 需求回溫，導致 Nvidia 股價單日暴漲 31%，亞洲半導體相關股票同步跳升。台灣加權指數（Taiex）一度上漲 9.1%，接近每日漲停；韓國 Kospi 受 Samsung、SK Hynix 拉升逾 7%；日本 Nikkei 亦上漲 5%。\n\n🔍 背景與來龍去脈：上週因 Huang 個人醜聞及疑似涉外情報案件，Nvidia 股價跌逾 20%，引發全球 AI 產業情緒低迷，亞洲科技股連續兩日走弱。董事會在審查完成後決定讓 Huang 重掌 CEO，市場解讀為公司治理穩定、研發領導不變，因而觸發資金回流。AI 伺服器與高階 GPU 仍是全球算力升級的核心，台積電、聯發科等供應鏈受惠。\n\n🌐 影響：短期內半導體股大幅上漲，提升台股資金流入與投資人風險偏好，相關 ETF 或可見淨流入。對台灣而言，TSMC 受訂單刺激或加速先進製程投產，間接帶動上下游設備、材料需求。若 AI 投資熱潮持續，將提升本地高階人才需求與產業鏈競爭力；同時也提醒投資者留意政策風險與公司治理變動。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fc3pvRnEzR2JoN2tPM1FUWU1mNDhzclAtTVU5SVpuWnhMeXdISWxMUFR4V2YtZnhDTmc5NGlSVGtiOFFoR2tDMi1wN2Z5SUhyNG5iMEFTalliNnNhM1pfYTFUU2gxS2NKX0taNDlVRXFjY1Z0czkwU2xId1AtZ9IBgwFBVV95cUxNWTJaTF9ScnRsa3RmSE9CVTJ6ZjItbF9fZ0pDRU9hR1Jrc1gzUldGU3hCRExZblBWQUJsRkVjZ1hNOFFMSkFGZGpwVUNRNWNaZzBKNHJiWkxfX2ZybklERS1JaHhBekU1N0d5enJYcktzZ2JSUl9mWUowOUY2NVUzMkJQaw?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "AI浪潮點燃記憶體超級循環！威剛獲臺銀等9家銀行超額認購300億聯貸",
-          "feature": "AI浪潮推動記憶體需求　威剛成功獲300億聯貸超額認購\n📰 發生什麼事\n威剛科技與臺銀、土地銀、合作金庫等四家公股行庫簽下總額300億元聯合貸款，9家金融機構參與認購，金額超額。資金將用於償還到期債務、補充營運金，並加速AI、企業級及工控儲存產品布局。\n🔍 背景與來龍去脈\n全球AI模型對高效能記憶體需求暴增，尤其是DRAM與NAND出貨在2023‑2024年出現「超級循環」。台灣是主要記憶體代工基地，威剛2023前三季營收創新高1172億元、稅後淨利336億元。為把握AI長期成長，企業普遍選擇聯貸快速取得資金，同時分散單一銀行風險。\n🌐 影響\n資金到位將提升威剛產能與研發速度，提升本地記憶體供應鏈競爭力，進一步支撐台股相關板塊上漲。一般民眾可能受惠於AI服務與雲端儲存成本下降，相關產業就業機會增加。金融面顯示台灣銀行願意在AI基礎設施提供大額信貸，提升市場對新興科技投資信心。",
-          "source": "CnYes",
-          "link": "https://news.cnyes.com/news/id/6670955"
         }
       ]
     }
