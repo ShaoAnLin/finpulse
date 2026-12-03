@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine - CNBC",
+          "feature": "Micron 升級至買進，AI 訓練需求推動記憶體供不應求\n📰 發生什麼事\n高盛將 Micron Technology (MU) 評等由中性升至買進，目標價 1,100 美元，股價當日跳升逾 4%，成為記憶體板塊少數上漲亮點。\n🔍 背景與來龍去脈\nDRAM 與 NAND 為 AI 伺服器核心，全球供應已緊縮，2027‑2028 年需求預計再度超過產能。Micron 為三大 HBM 供應商之一，去年營收因資料中心儲存大幅成長。高盛指出 2026 年第四季 DRAM 合約價格將升 10‑15%，加上公司股價自十月高點跌超 30%，形成「戰術進場」機會。\n🌐 影響\n短期內股價可能持續受買盤支撐，台灣半導體供應鏈（如台積電、聯電）將受益於記憶體需求提升；投資人可關注相關 ETF 或供應商股價。消費者層面，AI 相關服務與雲端成本或因記憶體緊俏而上升，間接影響企業 IT 預算。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYWtIQmNBZEwta0VpU1otdzYyM3Z2R1kwYXRPRno5N3I2VVF0bDViUUlRd1hJQldGMEo4VTZQX2VkamljMGMydC0wZ1poWU9HR25xR28tbFVoUDk4cGdVREVZOWtVajFnYVVzakNFRFVac01PcV9DaUJzQ0ZlMkdFU3hyTXJzYnphbE41TzNwYXFKbk9vSWJMSVBIWUc4NUpoYTB6QjVWTWw0YlJvandMMUlNX3d3aGtPNFRYWDhTeE5WdmdRZ1hDRFlWMlVHQVk?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "川普將首訪台積電鳳凰城廠　黃仁勳是否同台受矚",
+          "feature": "川普首訪台積電鳳凰城廠，黃仁勳是否同台成焦點\n📰 發生什麼事\n美國前總統川普將於台灣時間5日凌晨出席台積電在亞利桑那州鳳凰城第5階段擴建動土典禮，並可能與輝達執行長黃仁勳同台，媒體熱議。\n🔍 背景與來龍去脈\n台積電自2023年起在美國投資逾2650億美元興建先進晶圓廠，旨在降低供應鏈風險、回應美國對先進製程的政策支持。川普在卸任後仍活躍於美國政商舞台，近期多次表態支持半導體產業與友好企業。黃仁勳則因輝達近期股價波動與董事會變動，正尋求政治與產業背書。此時川普邀請同台，映射美國「芯片再造」與中美技術競爭的政治色彩。\n🌐 影響\n短期內台積電股價因外交關注可能小幅上揚，相關建築與供應鏈工作機會在亞利桑那州提升。對台灣而言，展現本土晶圓廠國際影響力，同時提醒半導體產業在地緣政治下的依存度。美國市場對高階晶片需求可能受此訊號刺激，加速本土化投資；投資人則需關注政策變動與供應鏈重組風險。",
+          "source": "UDN Money",
+          "link": "https://money.udn.com/money/story/5599/9919285"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "featured": [
         {
@@ -78,25 +97,6 @@
           "feature": "美國芯片管制升溫　荷蘭總理欲於G20與川普對話\n📰 荷蘭總理葉騰（Rob Jetten）在即將於邁阿密舉行的G20峰會前透露，將與美國總統川普討論美國計畫加嚴對先進晶片的出口限制，擔憂此舉波及歐洲半導體供應鏈及全球AI產業。\n🔍 近年美國以國安為由，限制高階GPU、AI加速器等向中國出口；荷蘭是ASML光刻機主要供應國，亦面臨同樣壓力。葉騰此番表態，源於歐洲對美國單邊制裁的焦慮，亦希望在G20這一全球經濟治理平台上協調規則，避免供應鏈斷裂。G20將於12月在佛羅里達的Trump National Doral舉行，除美中貿易外，俄烏衝突、拉美政治等亦是焦點。\n🌐 影響層面包括：①美國科技股可能因出口許可卡關出現波動，AI相關晶片需求短期受限；②歐洲半導體企業需重新評估對美國市場的依賴，可能加速本土供應鏈建設；③台灣晶圓廠與IC設計公司若涉美國限制之技術，將面臨合規成本上升，亦可能影響出口營收；④全球資金流向或更謹慎，投資人將關注政策走向與產業調整速度。",
           "source": "UDN Money",
           "link": "https://money.udn.com/money/story/5599/9907470"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Semiconductor chips are the new oil. Here's why - CNBC",
-          "feature": "「晶片成新油　AI 推動全球貿易版圖大轉移」\n📰 發生什麼事：德銀根據國際貿易中心資料顯示，2026年第一季半導體出口約1.61兆美元，首次超過同期油氣出口1.53兆美元；第二季差距持續擴大，油流因波斯灣衝突跌近77%。\n🔍 背景與來龍去脈：AI 計算需求爆發，GPU、資料中心大批訂單推高晶片產能；同時伊朗戰爭造成霍爾木茲海峽油運受阻，油價與出口受壓。德銀提出「晶片美元」概念，暗示資金未來可能從石油流向美國科技產業。\n🌐 影響：晶片出口成全球經濟新引擎，提升亞洲尤其台灣的貿易佔比；但股市波動劇烈，SOX 指數一週跌超17%，投資人需警惕風險。長期看，資金回流美國科技股或加速本土創新投資，也可能改變債市收益結構，對台灣產業供應鏈與匯率產生間接衝擊。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "美收緊先進AI晶片出口管制　東南亞AI基礎建設面臨考驗",
-          "feature": "美國收緊AI晶片出口　東南亞資料中心陷入風險\n📰 發生什麼事\n美國商務部上週正式將新規擴及新加坡、馬來西亞、泰國、印尼等四國，要求取得許可才能購買或再出口搭載Nvidia先進AI晶片的伺服器。輝達及其合作夥伴已暫停向這四國交付相關伺服器，涉及數十億美元的資料中心與芯片融資計畫陷入停擺。\n🔍 背景與來龍去脈\n自2022年起美國已限制高階AI晶片對中國的直接出口，中國企業轉而租用東南亞資料中心的遠端算力，形成所謂「遠端訪問服務」(RAS)。近年馬來西亞、印尼等地吸引超過1000億美元投資，眾多美國及歐洲雲端業者與中國科技巨頭（字節跳動、阿里巴巴、騰訊）合作。新規旨在堵住此漏洞，要求所有涉及中國最終用戶的交易在90天內取得美國許可，違規將被拒絕供貨。\n🌐 影響\n短期內相關資料中心計畫可能失去融資，銀行暫停數億美元貸款，導致建設延期或取消；本地就業與電力需求增長受挫。對台灣而言，若本土企業參與東南亞AI基礎建設或提供代工、供應鏈服務，亦面臨合規風險與商機縮減。但同時越南等未列入禁令的國家可能成為新投資熱點，台灣企業可考慮轉向這些市場。整體而言，美國的出口管制將重塑東南亞AI生態，提升合規成本，並加速區域內供應鏈的再布局。",
-          "source": "UDN Money",
-          "link": "https://money.udn.com/money/story/5599/9905655"
         }
       ]
     }
