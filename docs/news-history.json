@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
+          "feature": "Nvidia因CEO黃仁勳醜聞與內部控管缺失，延遲提交10‑Q季報\n📰 發生什麼事\nNvidia宣布將錯過原定12月4日的Form 10‑Q提交期限，原因是董事會正調查CEO Jensen Huang與前員工及疑似中國情報人員的關係，同時前銷售副總Ajay Puri亦牽涉與Super Micro前銷售主管的交往。公司指出內部控制失效，未能適當揭露利益衝突。\n🔍 背景與來龍去脈\n2026年11月初，黃仁勳因多段婚外情被曝，其中包括與新加坡AI公司Megaspeed前高層Alice Huang的往來，後者被美方懷疑為中國間諜。美國國會隨即召開聽證，要求公司說明可能的技術外流與出口管制違規。董事會於11月8日啟動獨立調查，並於同月宣布發現財務報告內部控制重大弱點，指高層未設「最高層的語調」與未遵守衝突利益政策。此為自2006年以來首次未能即時提交10‑Q。\n🌐 影響\n短期內股價再度下跌約2%，市場對AI晶片需求的樂觀情緒受挫，相關供應鏈如Super Micro、台積電亦可能受波及。對台灣而言，若調查證實技術外流，可能導致美國對華出口管制進一步收緊，影響本地AI晶片代工與設備採購。投資人則需留意公司治理與合規風險，及可能的財務重新報告。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗AI信心",
+          "feature": "AI熱潮冷卻，NVIDIA季報延後引發美股大幅回檔\n📰 發生什麼事：美股12月4日收盤，納斯達克指數跌2.37%，費城半導體指數下挫6.4%。核心原因是NVIDIA（NVDA）因內部控制缺失，宣布延後提交10‑Q季報，股價即時跌逾7%。同時OpenAI最新營收未達內部目標，進一步削弱AI相關股票的市場情緒。下週美聯儲(Fed)將公布利率決策，博通(Broadcom)財報及通膨數據也同步上場，市場將檢視AI獲利能否支撐高估值。\n🔍 背景與來龍去脈：自2023年下半年AI算力需求激增，NVIDIA與OpenAI等公司股價飆升，形成所謂「AI熱潮」。然而隨著資金成本上升、供應鏈瓶頸以及美國監管機構對AI技術的審視加深，投資者開始要求更透明的財務資訊。NVIDIA在國會聽證會中未能緩解對其商業模式的疑慮，且因內控問題需重新審核季報，導致信心崩盤。OpenAI營收成長放緩則顯示AI商業化仍在探索階段，市場對未來收益預期下調。\n🌐 影響：1) 美股科技板塊大幅回檔，尤其是半導體與算力租賃公司，股價普遍下跌10%~15%。2) 投資人風險偏好下降，短期內可能出現資金向防禦性產業移轉。3) 台灣晶圓代工如台積電的ADR亦受波及，跌幅逾4%，顯示本土投資者亦感受到美國AI股震盪傳導。4) 若Fed維持升息步伐，資金成本上升將進一步壓縮AI相關企業的估值空間，企業需加速盈利轉型，才能恢復市場信任。",
+          "source": "UDN Money",
+          "link": "https://money.udn.com/money/story/123398/9921896"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "featured": [
         {
@@ -78,25 +97,6 @@
           "feature": "藍守雙北、綠擴版圖　日本聚焦北京台海戰略新變局\n📰 2024年10月28日台灣舉行第10屆九合一地方選舉，結果顯示國民黨在台北市與新北市保持多數席次，成功守住傳統票倉；民進黨則在中部與南部多數縣市擴大勝利，黨勢版圖向南延伸。日媒《每日新聞》以「藍守雙北、綠擴版圖」為題，指出此輪選舉呈現兩大黨區域分化明顯。\n🔍 背景方面，去年民進黨在立委選舉失守北部部分席次，導致其在地方層面加碼爭取中南部選民；同時國民黨在去年市長選舉失利後，透過重組黨部與青年候選人策略，重新凝聚北部基層。日本媒體特別關注此趨勢，認為北京會把台灣內部政治裂縫作為外交與軍事壓力的切入點，並將此視為「分而治之」的機會。\n🌐 影響上，北部持續藍營掌控可能使台北都會區的投資與產業政策維持較為保守的走向；中南部綠營擴張則可能推動更多公共建設與能源轉型方案。對北京而言，兩黨區域化加深或促使其在國際舞台上加碼軍演與外交施壓，台灣則需在內政與兩岸政策間取得平衡，以免成為大國博弈的棋子。",
           "source": "UDN Money",
           "link": "https://money.udn.com/money/story/5599/9908759"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support - CNBC",
-          "feature": "（標題行）北京出手扶持，半導體板塊創史上單日最大漲幅\n\n📰 發生什麼事\n11 月 27 日，中國半導體指數（CSI Semiconductor）單日跳升 17.6%，創下史上最高漲幅。上證科創板指數 (STAR) 亦上漲 14%，主力個股包括長江存儲 (CXMT)、寒武紀 (Cambricon) 及中芯國際 (SMIC)。同時滬深兩市與香港恆生指數同步上漲，市場成交量較前一交易日激增逾 50%。\n\n🔍 背景與來龍去脈\n自 2025 年春季美中關稅戰升溫以來，中國股市持續低迷，尤其半導體板塊因美國新限制 AI 高階晶片而受壓。上週國務院召開會議，由李強主持，正式宣示將擴大中央匯金等國有基金的市場穩定功能，讓「國家隊」在必要時提供流動性。這是近年首次在國務院會議稿中直接提及「國家隊」支撐股市，顯示政府決心防止資金外流、加速半導體自給。\n\n🌐 影響\n短期內，半導體相關個股獲得資金湧入，提振投資者信心，對外資看待中國市場的風險溢酬可能下降。對台灣而言，若中國加大內部供給，長期可能減少對台灣代工的依賴，尤其在高階製程領域；同時也可能刺激區域內晶片需求，帶動上游材料與測試服務的合作機會。投資者應留意政策持續性以及美國對華技術限制的演變。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUs2ZGhWWGZ4dmxhN1NMMUlJMTJsVXJXQ1RlT1g0NXdQanJVczJ5djBtaGtBajh4ekxnN0JKQjBjTzBHWDNmZXR3cVVnaGpnZW5Fb0R0dGJMa05oYm5oU3hFYkFTNWlMTFlNOHJVdU1CdUJnTVgtTWlaYmtuTUc5TjVtY9IBiAFBVV95cUxPQW92NkJ5MlkwUXJzdzBoYVY5Mzh3TFQ2VjFHN2txazJUc1gxVjVrSzlNWUQ5VVVtdVNwQzhsWjE5WFVVdHBITXpNbFdBY0ctSElyekNOLWNraW5odmxtZ3hCODJuZ1VVSUYwSHNwMmJya3FvU3NoakthQ0IzdTZoNGkyTWV3QktO?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "憂美管制晶片出口波及產業　荷總理計畫G20會川普",
-          "feature": "美國芯片管制升溫　荷蘭總理欲於G20與川普對話\n📰 荷蘭總理葉騰（Rob Jetten）在即將於邁阿密舉行的G20峰會前透露，將與美國總統川普討論美國計畫加嚴對先進晶片的出口限制，擔憂此舉波及歐洲半導體供應鏈及全球AI產業。\n🔍 近年美國以國安為由，限制高階GPU、AI加速器等向中國出口；荷蘭是ASML光刻機主要供應國，亦面臨同樣壓力。葉騰此番表態，源於歐洲對美國單邊制裁的焦慮，亦希望在G20這一全球經濟治理平台上協調規則，避免供應鏈斷裂。G20將於12月在佛羅里達的Trump National Doral舉行，除美中貿易外，俄烏衝突、拉美政治等亦是焦點。\n🌐 影響層面包括：①美國科技股可能因出口許可卡關出現波動，AI相關晶片需求短期受限；②歐洲半導體企業需重新評估對美國市場的依賴，可能加速本土供應鏈建設；③台灣晶圓廠與IC設計公司若涉美國限制之技術，將面臨合規成本上升，亦可能影響出口營收；④全球資金流向或更謹慎，投資人將關注政策走向與產業調整速度。",
-          "source": "UDN Money",
-          "link": "https://money.udn.com/money/story/5599/9907470"
         }
       ]
     }

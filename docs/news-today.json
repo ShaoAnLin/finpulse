@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "featured": [
     {
       "category": "international",
-      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise - CNBC",
-      "feature": "印度央行意外加碼 50 基點，將政策利率推至 6%\n📰 發生什麼事\n印度儲備銀行（RBI）於 12 月 4 日將基準回購利率上調 50 個基點，從 5.5% 直接升至 6%。此舉超出路透調查預期的 25 基點，主要因10 月通膨率突破 6% 上限，食品與燃油價格持續上漲。\n🔍 背景與來龍去脈\n印度經濟近兩年保持 6% 以上的高速成長，財政與外資流入提供了寬鬆的貨幣空間。2025 年 4 月曾短暫觸及 6% 的利率水平，但隨後因通膨回落降至 5.5%。2026 年底的食品、燃油與供應鏈瓶頸再次推高 CPI，RBI 行長馬爾霍特拉警告通膨壓力已變得「更廣且根深蒂固」，因此選擇先行加碼，並預計未來 2 至 3 次再升 25 基點，目標終端利率 6.25%。\n🌐 影響\n利率上升使實質利率從負轉正，短期內抑制消費與房貸需求，對印度股市 Nifty、Sensex 造成震盪。對台灣而言，印度作為全球供應鏈重要環節，食品與能源成本上漲可能傳導至台灣進口價格，提升通膨壓力；同時，新興市場資金或因更高收益而流向印度，對台幣匯率與本地債市形成競爭。企業若有印度採購或投資計畫，需重新評估成本與資金安排。",
+      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
+      "feature": "Nvidia因CEO黃仁勳醜聞與內部控管缺失，延遲提交10‑Q季報\n📰 發生什麼事\nNvidia宣布將錯過原定12月4日的Form 10‑Q提交期限，原因是董事會正調查CEO Jensen Huang與前員工及疑似中國情報人員的關係，同時前銷售副總Ajay Puri亦牽涉與Super Micro前銷售主管的交往。公司指出內部控制失效，未能適當揭露利益衝突。\n🔍 背景與來龍去脈\n2026年11月初，黃仁勳因多段婚外情被曝，其中包括與新加坡AI公司Megaspeed前高層Alice Huang的往來，後者被美方懷疑為中國間諜。美國國會隨即召開聽證，要求公司說明可能的技術外流與出口管制違規。董事會於11月8日啟動獨立調查，並於同月宣布發現財務報告內部控制重大弱點，指高層未設「最高層的語調」與未遵守衝突利益政策。此為自2006年以來首次未能即時提交10‑Q。\n🌐 影響\n短期內股價再度下跌約2%，市場對AI晶片需求的樂觀情緒受挫，相關供應鏈如Super Micro、台積電亦可能受波及。對台灣而言，若調查證實技術外流，可能導致美國對華出口管制進一步收緊，影響本地AI晶片代工與設備採購。投資人則需留意公司治理與合規風險，及可能的財務重新報告。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5QVNnWW9PZkR0dU9hTkZBWjNQRXF0Mll2a1JiNWRtR1Z0Nk9aSDNyejl5U2xGQlhJc0hpZDVYMUZKdVBTc2h2dmJHZzN4VkRBTzFqelltR0JCczRoYkJTaUpIQzJXdS1CMXFUaXNYNHhYY1BFY1dlbUFB0gF_QVVfeXFMTmVrZ2VvQU5JbVAwUVdDc2tpU1pWdGhXZEhuWjdpQkVsQU02ZnZ3dHhMdzVuUjl6QS1tdWh4aDVGTkV0Skd0SEEwZ2oyODgxR0R3VHVNa1JFQjFCQmJ0cjY2OHAzOU02a2RpRmdfbnZHSG4xTWNTZkFEMTF4MTU3SQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "美國國會收緊對大陸晶片限制再邁一步 三項措施納入國防法案",
-      "feature": "美國國會將嚴控中國AI晶片納入國防法案，台灣半導體或受波及\n📰 發生什麼事：美國參議院銀行委員會主席Tim Scott同意將AI Overwatch Act、Chip Security Act、MATCH Act三項限制先進AI晶片出口至中國的條款，納入必過的國防授權法案，使對華晶片禁令更趨嚴格。\n🔍 背景與來龍去脈：自2022年美國啟動「先進半導體出口管制」後，持續擔憂高階AI晶片助長北京軍事能力。三法案分別針對AI模型監控、晶片安全供應鏈及「軍事應用技術」審查，於參議院版本合併於防務授權法。近期Nvidia執行長黃仁勳於國會聽證會被問及晶片流向中國，凸顯美國對供應鏈透明度的要求。\n🌐 影響：台灣的晶圓代工與封測業者將面臨美方更嚴的客戶審查，可能影響與中國大陸的訂單及營收，同時刺激業者加速技術分層與出口多元化。市場上相關股價短線承壓，投資人亦關注政策對供應鏈安全與國際合作的長期走向。",
+      "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗AI信心",
+      "feature": "AI熱潮冷卻，NVIDIA季報延後引發美股大幅回檔\n📰 發生什麼事：美股12月4日收盤，納斯達克指數跌2.37%，費城半導體指數下挫6.4%。核心原因是NVIDIA（NVDA）因內部控制缺失，宣布延後提交10‑Q季報，股價即時跌逾7%。同時OpenAI最新營收未達內部目標，進一步削弱AI相關股票的市場情緒。下週美聯儲(Fed)將公布利率決策，博通(Broadcom)財報及通膨數據也同步上場，市場將檢視AI獲利能否支撐高估值。\n🔍 背景與來龍去脈：自2023年下半年AI算力需求激增，NVIDIA與OpenAI等公司股價飆升，形成所謂「AI熱潮」。然而隨著資金成本上升、供應鏈瓶頸以及美國監管機構對AI技術的審視加深，投資者開始要求更透明的財務資訊。NVIDIA在國會聽證會中未能緩解對其商業模式的疑慮，且因內控問題需重新審核季報，導致信心崩盤。OpenAI營收成長放緩則顯示AI商業化仍在探索階段，市場對未來收益預期下調。\n🌐 影響：1) 美股科技板塊大幅回檔，尤其是半導體與算力租賃公司，股價普遍下跌10%~15%。2) 投資人風險偏好下降，短期內可能出現資金向防禦性產業移轉。3) 台灣晶圓代工如台積電的ADR亦受波及，跌幅逾4%，顯示本土投資者亦感受到美國AI股震盪傳導。4) 若Fed維持升息步伐，資金成本上升將進一步壓縮AI相關企業的估值空間，企業需加速盈利轉型，才能恢復市場信任。",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9920322"
+      "link": "https://money.udn.com/money/story/123398/9921896"
     }
   ],
   "candidates": [
     {
-      "title": "押注美股年底融漲行情 選擇權資金鎖定特斯拉、半導體",
-      "content": "選擇權交易員大舉買進標普500、那指100、半導體與特斯拉買權，押注年底美股反彈與軋空行情。 最大交易為2,660萬美元特斯拉買權，12月31日到期，損益兩平453.30美元，較股價高約6.4%。 Susquehanna稱避險基金槓桿接近五年低點、波動趨緩，投資人改用買權低成本追逐市場曝險。",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6680337"
-    },
-    {
-      "title": "輝達執行長黃仁勳認先進晶片設備遭走私，台股終場重挫1079點-財經焦點情報站 - CMoney投資網誌",
-      "content": "輝達執行長黃仁勳認先進晶片設備遭走私，台股終場重挫1079點-財經焦點情報站 CMoney投資網誌",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFdYeXlyVkJxYjlQVm1EcF9SaE1HeWtoVm5keXB5dk1DZ1Y1WFhyaDRkaTF6VGZqLW5iOW9PV2VJSDM5Mjd2c21FdGh3MTByZFFpdHJpUEtYalpQQnpUU0RnbXktVXFBWFZENUJIdTJxcXdXcEtKX1g1cHVXeE1oVldn?oc=5"
-    },
-    {
-      "title": "研調：人形機器人Q3出貨突破1.6萬台 服務型應用成主力前3季累計逾3.8萬台",
-      "content": "人形機器人商用落地明顯加速。根據市調機構Counterpoint Research最新報告，2026年第3季全球人形機器人出貨量突破1.6萬台，累計今年前三季出貨量已超過3.8萬台；其中，零售、主題樂園及公共場域等服務型應用擴大部署，成為推升本季出貨成長的主要動能。 Counterpoint Re",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6680688"
-    },
-    {
-      "title": "【台股突暴殺！ 可能原因曝】 一定要這樣嗎 T___T （#豬頭皮） - Facebook",
-      "content": "【台股突暴殺！ 可能原因曝】 一定要這樣嗎 T___T （#豬頭皮） Facebook",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNeXg5UHItY2pxRGp4akQ2UTg3TmxqU25yYmlkTndCbHFjZkFuTWtjTFhNRVNCNXRIN3pyTk1IeDZtMFN5RnYtT3pNOXJ4TEwtOWJZVEl6ZlVNbzNUcEJLYzZiQ2tuQzlIMTkwR3BSSFhrSGdUdVlVSi14S21HNGM2SVJZb1FZNDN3TlJNVnJXQnNyNUpEaER0TWJTWkFYSnpHeXJIR1pwd2VmdFBQNkNmVy14S0lma2dTblhENk8zTGxZRFYxQ0U1QUlkeWdwYkxpb3pXR3hHQTE1Yy1yMDAzYmJPTHBzdW5aMHhuLWZacGdnZWFiZE53bkV2bkxHeGp0ejRoR2huSnp5QnBtMFFVaEtDSU9ndWctbi1qckxDb1YtSzJMYS1KVVRxVThnM0ZSQ1BhV1hPUUU2Qk1UWGhBamp6ZHZLN0xVbWtCVTZYaDZVYmdqQ0M2aQ?oc=5"
-    },
-    {
-      "title": "川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州",
-      "content": "川普將出席台積電亞利桑那州鳳凰城園區第五期擴建動土典禮，凸顯美國推動先進半導體製造回流。 台積電美國總投資增至2,650億美元，亞利桑那州布局將涵蓋12座晶圓與先進封裝設施、1座研發中心。 台積電也評估擴張至德州，並與馬斯克談Terafab；魏哲家證實雙方正討論。",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6680687"
-    },
-    {
-      "title": "戰爭爆發後下跌、升息時卻上漲？3理論說明金價走勢為何如此反常",
-      "content": "黃金向來被視為避險工具，通常在政治動盪或通膨疑慮升高時大漲，在但近年來金價走勢十分詭異，在理應上漲時下跌，在理應下跌時上漲。專家推敲背後可能反映三種因素。",
+      "title": "白宮新任發言人出爐！川普宣布美駐聯合國大使沃茲明年元旦上任",
+      "content": "美國總統川普5日宣布，將任命美國駐聯合國大使沃茲（Michael Waltz）出任白宮發言人，2027年1月1日上任。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9920938"
+      "link": "https://money.udn.com/money/story/5599/9921937"
     },
     {
-      "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint - CNBC",
-      "content": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint CNBC",
+      "title": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
+      "content": "MiniMax 3日發布原生多模態開源旗艦模型M4，總參數2.74兆、每次推理僅啟動約660億參數。 M4在軟體工程、網頁開發與金融分析評測居開源第一，帶動MiniMax後續交易股價大漲逾40%。 M4以稀疏注意力與MFlashKV降算力、記憶體需求，並部署於華為昇騰950DT與平頭哥真武M890。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6681416"
+    },
+    {
+      "title": "業界評黃仁勳聽證會表現堪稱災難 究責壓力轉向輝達董事會",
+      "content": "輝達執行長黃仁勳本周在華府首當其衝，面對國會議員連番質問，但如今壓力已轉向在內部調查尚未結束之際便讓黃仁勳復職的董事會。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/123398/9921906"
+    },
+    {
+      "title": "台股暴跌1079點失守4萬1！郭哲榮揭翻黑內幕 9檔飆股逆勢突圍名單曝光 - Yahoo股市",
+      "content": "台股暴跌1079點失守4萬1！郭哲榮揭翻黑內幕 9檔飆股逆勢突圍名單曝光 Yahoo股市",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNa1pzLVRLSWtCZTBnU05Vakp2SnBMQ2s4WUFmRE96b2cwMFJjWFNfelZDbEhpN0xVZy1kVFhCQnk2dXdkYy1BTWV2WldNR3J3SWtic0RDWFF0U2RvdmNmUzhMQWZBUTl6YzVzbTdPQUZjZm4wN2NmdkxmUno4V1ppSm12WjdQcjRPUmY3S1VhX2wwb2ZkRHRYUGY4UDVHNVZ5azFpc0lQLXdyMVpXNmNXRmt0MkQyTUk0T0xSYld4UXlaekN2c0IyWXNyUHJ3WFhxeDZwMHZFMGVZWnZPT01zUV9Yd2lhSkFTb0pScFI3RVVxOTBiUkVYcEduWURwdWpWUmNzbGt2eWlDQ2ZPaWRvR0R2Vlp0SDc3cDFtZm1PN3BIakFuaXEwVGVnNHpjeVpHY3lxcHd2dklvaGJLTUZtNkhJNzNPdTg1OUFRM2N1SGdiVldpZHNqdktWZFFUTnlpdTNTZVpjYjhONXNFQkVVVVZobC1JYWczOWpsWmdOMGJRZHQ3Y2x2a1FqZHNwclJRZ2RSUjE0S3p4MUI3ZzRoT2hLVTdaUnBLc1dB?oc=5"
+    },
+    {
+      "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+      "content": "輝達(NVDA-US)執行長黃仁勳周四(3日)出席美國參議院聽證會，會中承認搭載輝達晶片的電腦流入中國；富邦金控、中信金控以及凱基金控等，都於本周召開法說會；0050因應市值變化進行微幅調整，新增台塑，並刪除京元電，將於12月18日收盤後生效，以下為本周大事回顧： 黃仁勳出席美國參議員",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6680248"
+    },
+    {
+      "title": "黃仁勳參院作證　稱川普盧特尼克為主要政府聯繫窗口",
+      "content": "輝達（Nvidia）執行長黃仁勳昨天出席聯邦參議院聽證會作證時表示，美國總統川普與商務部長盧特尼克（Howard Lut...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9921890"
+    },
+    {
+      "title": "'Fast Money' traders react to news Nvidia is delaying its 10-Q filing - CNBC",
+      "content": "'Fast Money' traders react to news Nvidia is delaying its 10-Q filing CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXFhMlNOTncyVm9lZlhSbzEyQTNTMmFhc1o1Q0NoS244VjJiQnc0dXMwRjluU3V5OHEyWm16Y1NydkhTb2hraE9mWDZBZDVlQjZPbVpEcUVGQmhUUEg2dVNBY0ppcmMyb3JQTHdncy0wZ1h0TXMwNjlrRG5YdXZqWUtUOW5zZHfSAYwBQVVfeXFMT2Q5N0J3eGpOMkVBNE1IdmV2NFJuY19aRXQzYWNqNHZULTRmSVRDV2pZZ25YaE9CZXplVG1BUmtTSmNrbi1NWjJ1a0xtTFFBVHJXeDZDM1dJcjc0Z2R0LV9sNlRRcF9UMHVFb2x1Uk12WUY0N0k2bkJhSnpuYUhTUEFSbDJLTEhFS2NBcGs?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV29sbkZwazJIOTl2WFFXdGdDcm5FT2VFZ3RfQTRxZ3d0cmlOMkowak9FNlR4c3VsSDd2YWw0NXhHM0hzOGNTYWN6UGtZT0tqLUxWVk94cU5PU3Bub3VTQVAtd050bF8xRTRBUjRhOGFQajNrOTBLOGIzMnZLb1NiNTJEOVVic25CSWFzMlp0QTFBT2JfRUNFUU91emFISTFZeUJMRFdVZ1gzVmJVcWRj?oc=5"
     },
     {
-      "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC",
-      "content": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness CNBC",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind - CNBC",
+      "content": "Business leaders warn AI boom could be leaving Black Americans behind CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5"
     },
     {
-      "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year - CNBC",
-      "content": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year CNBC",
+      "title": "Potential government shutdown could derail holiday travel - CNBC",
+      "content": "Potential government shutdown could derail holiday travel CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DQjBWM05EUXhNNkUxTHFGelB2dVc1TjhxU1Y2UFVENnBnYjRxYUlpa1BwRWhzcEkyMGFLdlpYMUtCYVZSZi0taXhPNnFadHlzRDJRTzYyOXlsdFJmM1Yxc1FaSVBDZlNlQ1JuSkNLaV9DcUc0MFpqMtIBfkFVX3lxTE9rQWUxRWtpRWRmaGx6bHg3bVV1d2ZPaHVXcExHSVR5OHoxY3FxOVhXanhZUzBvaHl3OXVKQTIxOElXSjBiZzhEQlE3SlZvVjVyZW5mbEFRRU9GU082dEdyaHBSRGVqbDRrYzFyT042T1BiLUozbUdyLXZWMU4xZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMlFpWXV6cHZ0LXc1V0pTMFh5QllEd0o1RjY4S0lVb2pKaktVRWN1N0swNEVBeDdmaXgwVWY3VFljSUZKR1ZibUZaQllnY2g4eHN0MEs4R1NRT1NrYnBoY1BGRm5QMzVQOGo2OVNsUzBQSDMweThJclhYUdIBgAFBVV95cUxPVmRzWVRaX2IzaXBHQ24zSEVxU1BDckdRWTByaHQyU0lic2tkNEdsa1hqY0xhSEQxaGJ6d3o5ZHpoWlBGaVlONjdpcVkwQ2RaX0s2Yks2UFFFNmFXMWdRLWhQQjVWVEVSSXhPM1RMNHN5UFIxZ0NwVnp5NDh4UDZRVw?oc=5"
     },
     {
-      "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle - Yahoo Finance",
-      "content": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle Yahoo Finance",
+      "title": "What to Look Out for in Economic Data This Week - Yahoo Finance",
+      "content": "What to Look Out for in Economic Data This Week Yahoo Finance",
       "category": "international",
       "source": "Reuters Business",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZTJ2MHhIMFVVbm9yV0daeUpFbGh5LS1MVE40SUNKTW5GbzJnQ3BYQ0RQVjhXLUNYcDJSeURhQmx1M3JHa281T1Q2aVJZdjNoa05oekpNRHp6d0QxM3hSbEJkNVFqVjJRNHY5UFp5THZhXzVWZ1U1OUpVRGM0Q0p6NDM5bk5NTEVOUFR6QjJ3OF9BVVBraE9Fd3VB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUp1bXdJSzlMUndpYXlhT2VEeElsM3RvWVk1U3BvY1liRF9iOWNja2dYM0kxSUR0dlV5bDdNTWIxb2lHeVRXS1djUUgzLVZScVhuWWJVejhLd056ZzNBMlZIb1NrUWk5bnZaVVZnZzFOV0E4bk1nT1JzaEJJWFNhNFNIN1N1TDBkWXRQdU9LNA?oc=5"
     }
   ]
 }
