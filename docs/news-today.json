@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "featured": [
     {
       "category": "international",
-      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
-      "feature": "Nvidia因CEO黃仁勳醜聞與內部控管缺失，延遲提交10‑Q季報\n📰 發生什麼事\nNvidia宣布將錯過原定12月4日的Form 10‑Q提交期限，原因是董事會正調查CEO Jensen Huang與前員工及疑似中國情報人員的關係，同時前銷售副總Ajay Puri亦牽涉與Super Micro前銷售主管的交往。公司指出內部控制失效，未能適當揭露利益衝突。\n🔍 背景與來龍去脈\n2026年11月初，黃仁勳因多段婚外情被曝，其中包括與新加坡AI公司Megaspeed前高層Alice Huang的往來，後者被美方懷疑為中國間諜。美國國會隨即召開聽證，要求公司說明可能的技術外流與出口管制違規。董事會於11月8日啟動獨立調查，並於同月宣布發現財務報告內部控制重大弱點，指高層未設「最高層的語調」與未遵守衝突利益政策。此為自2006年以來首次未能即時提交10‑Q。\n🌐 影響\n短期內股價再度下跌約2%，市場對AI晶片需求的樂觀情緒受挫，相關供應鏈如Super Micro、台積電亦可能受波及。對台灣而言，若調查證實技術外流，可能導致美國對華出口管制進一步收緊，影響本地AI晶片代工與設備採購。投資人則需留意公司治理與合規風險，及可能的財務重新報告。",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC",
+      "feature": "中國同時是全球最大碳排放國與綠能技術最大出口國\n📰 發生什麼事：根據CNBC最新報導，中國約佔全球二氧化碳排放量三分之一，仍以燃煤為主；但在太陽能板、風機、電動車零組件等綠色科技的產量與出口上，卻遠超美、歐，成為「綠能出口之王」。\n🔍 背景與來龍去脈：自2000年代以來，中國大幅擴建電力基礎建設，依賴低成本煤炭導致排放持續上升。與此同時，政府推出「雙碳」目標與補助政策，鼓勵本土企業投資光伏、風電與電動車產業，形成完整供應鏈。產能過剩與成本優勢讓中國在國際市場取得壓倒性份額。\n🌐 影響：全球減碳需求推高綠能設備需求，中國出口成為關鍵供應來源，對台灣光電產業、電動車零件進口成本有直接影響；同時，國際社會對中國高排放的矛盾批評可能加劇碳稅、貿易壁壘等政策風險，投資人需關注相關法規與供應鏈重組的可能。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗AI信心",
-      "feature": "AI熱潮冷卻，NVIDIA季報延後引發美股大幅回檔\n📰 發生什麼事：美股12月4日收盤，納斯達克指數跌2.37%，費城半導體指數下挫6.4%。核心原因是NVIDIA（NVDA）因內部控制缺失，宣布延後提交10‑Q季報，股價即時跌逾7%。同時OpenAI最新營收未達內部目標，進一步削弱AI相關股票的市場情緒。下週美聯儲(Fed)將公布利率決策，博通(Broadcom)財報及通膨數據也同步上場，市場將檢視AI獲利能否支撐高估值。\n🔍 背景與來龍去脈：自2023年下半年AI算力需求激增，NVIDIA與OpenAI等公司股價飆升，形成所謂「AI熱潮」。然而隨著資金成本上升、供應鏈瓶頸以及美國監管機構對AI技術的審視加深，投資者開始要求更透明的財務資訊。NVIDIA在國會聽證會中未能緩解對其商業模式的疑慮，且因內控問題需重新審核季報，導致信心崩盤。OpenAI營收成長放緩則顯示AI商業化仍在探索階段，市場對未來收益預期下調。\n🌐 影響：1) 美股科技板塊大幅回檔，尤其是半導體與算力租賃公司，股價普遍下跌10%~15%。2) 投資人風險偏好下降，短期內可能出現資金向防禦性產業移轉。3) 台灣晶圓代工如台積電的ADR亦受波及，跌幅逾4%，顯示本土投資者亦感受到美國AI股震盪傳導。4) 若Fed維持升息步伐，資金成本上升將進一步壓縮AI相關企業的估值空間，企業需加速盈利轉型，才能恢復市場信任。",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/123398/9921896"
+      "title": "韓國央行看4.1%、Nomura看2.9%…半導體榮景能否外溢內需，各大機構看法分歧 - BigGo 財經",
+      "feature": "韓國央行預測 4.1% 成長，Nomura 只看 2.9%——半導體熱潮能否帶動內需？\n📰 發生什麼事：2024 年底，韓國央行（BOK）公布 2025 年 GDP 成長預估 4.1%，遠高於外資券商 Nomura 只看 2.9%。兩者差距源於對半導體產業持續繁榮的判斷不同；Nomura 同時下調 Nvidia Rubin 晶片出貨預測，暗示 AI 伺服器需求可能出現波動。\n🔍 背景與來龍去脈：韓國是全球第七大半導體出口國，2023 年因 AI 需求帶動晶圓代工與記憶體出貨飆升。BOK 以此為基礎，預期出口貢獻將持續推高 GDP。相對地，Nomura 觀察到美國對高階 AI 晶片的出口管制、供應鏈瓶頸（HBM4、散熱片等）以及客戶訂單轉移至中國與台灣，使其對未來成長持保守態度。兩者的分歧也映射出過去 2020‑2022 年韓國經濟過度依賴半導體，內需弱化的教訓。\n🌐 影響：若 BOK 的高成長預測成立，韓元可能升值、資金流入股市，對台灣半導體供應鏈（尤其 TSMC）有正面需求外溢；相反，若 Nomura 判斷正確，出口成長放緩，韓國企業可能削減投資，台灣相關產業則面臨訂單波動，同時美國的技術管制也可能迫使台灣廠商加速布局自有晶片設計，提升本土產業韌性。",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbjc5QTZsWGxVUUdEQzNOZEVnd3hhZ3FhYldMRU1Zd0kwcFgtZUNMRDVzUEY5Z0FYRGk3UVpkSmpySl9mbHdnNFRRelRRV3gtRlFKcy1XU1I4OFR6U09rbWJsQ01Fa21ETTAzZ2xjZnMtU2VOVzBCa2VB?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "白宮新任發言人出爐！川普宣布美駐聯合國大使沃茲明年元旦上任",
-      "content": "美國總統川普5日宣布，將任命美國駐聯合國大使沃茲（Michael Waltz）出任白宮發言人，2027年1月1日上任。",
+      "title": "中日關係惡化日企派駐減少 北京日校學生人數逐年下降",
+      "content": "中日關係惡化背景下，日本企業減少派駐人員，加上中國近年發生數起日童遭襲擊事件，北京日人學校在學人數逐年下降，目前僅186...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9921937"
+      "link": "https://money.udn.com/money/story/5599/9923061"
     },
     {
-      "title": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
-      "content": "MiniMax 3日發布原生多模態開源旗艦模型M4，總參數2.74兆、每次推理僅啟動約660億參數。 M4在軟體工程、網頁開發與金融分析評測居開源第一，帶動MiniMax後續交易股價大漲逾40%。 M4以稀疏注意力與MFlashKV降算力、記憶體需求，並部署於華為昇騰950DT與平頭哥真武M890。",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6681416"
-    },
-    {
-      "title": "業界評黃仁勳聽證會表現堪稱災難 究責壓力轉向輝達董事會",
-      "content": "輝達執行長黃仁勳本周在華府首當其衝，面對國會議員連番質問，但如今壓力已轉向在內部調查尚未結束之際便讓黃仁勳復職的董事會。",
+      "title": "黃仁勳婚外情沒申報 中情局局長一句話回應後果",
+      "content": "美國中央情報局（CIA）局長拉特克利夫（John Ratcliffe）5日首度公開談論輝達執行長黃仁勳與中國大陸商人黃樂（Alice Huang）的國安爭議，大致證實美國情報機關曾追蹤黃樂與中國情報單位的接觸，並明確表示，持有安全許可的黃仁勳應申報兩人的親密關係。不過，拉特克利夫並未直接證實黃樂替中國情報機關工作。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/123398/9921906"
+      "link": "https://money.udn.com/money/story/5599/9923060"
     },
     {
-      "title": "台股暴跌1079點失守4萬1！郭哲榮揭翻黑內幕 9檔飆股逆勢突圍名單曝光 - Yahoo股市",
-      "content": "台股暴跌1079點失守4萬1！郭哲榮揭翻黑內幕 9檔飆股逆勢突圍名單曝光 Yahoo股市",
+      "title": "南韓內政部長提名人失言惹議　在野黨籲總統撤回提名",
+      "content": "南韓內政部長提名人韓俊鎬（Han Jun-ho）今天為過去形容新加坡是全球「最骯髒種族居住地」的言論道歉",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9923059"
+    },
+    {
+      "title": "美軍F16墜毀飛官獲救　中央司令部否認伊朗奪艇",
+      "content": "美軍一架F-16戰機昨天在荷莫茲海峽附近墜毀，飛行員彈射後由美軍無人艇救起。伊朗伊斯蘭革命衛隊宣稱已取得這艘無人艇，但美...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9923058"
+    },
+    {
+      "title": "輝達20年首見季報遲交！台股明恐掀4萬點保衛戰 3大變數牽動盤勢 - 鏡週刊Mirror Media",
+      "content": "輝達20年首見季報遲交！台股明恐掀4萬點保衛戰 3大變數牽動盤勢 鏡週刊Mirror Media",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNa1pzLVRLSWtCZTBnU05Vakp2SnBMQ2s4WUFmRE96b2cwMFJjWFNfelZDbEhpN0xVZy1kVFhCQnk2dXdkYy1BTWV2WldNR3J3SWtic0RDWFF0U2RvdmNmUzhMQWZBUTl6YzVzbTdPQUZjZm4wN2NmdkxmUno4V1ppSm12WjdQcjRPUmY3S1VhX2wwb2ZkRHRYUGY4UDVHNVZ5azFpc0lQLXdyMVpXNmNXRmt0MkQyTUk0T0xSYld4UXlaekN2c0IyWXNyUHJ3WFhxeDZwMHZFMGVZWnZPT01zUV9Yd2lhSkFTb0pScFI3RVVxOTBiUkVYcEduWURwdWpWUmNzbGt2eWlDQ2ZPaWRvR0R2Vlp0SDc3cDFtZm1PN3BIakFuaXEwVGVnNHpjeVpHY3lxcHd2dklvaGJLTUZtNkhJNzNPdTg1OUFRM2N1SGdiVldpZHNqdktWZFFUTnlpdTNTZVpjYjhONXNFQkVVVVZobC1JYWczOWpsWmdOMGJRZHQ3Y2x2a1FqZHNwclJRZ2RSUjE0S3p4MUI3ZzRoT2hLVTdaUnBLc1dB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVEtoODN4cmRueW1jU1BpVkw1X2VTRkg3N2tLdDhnQ3FaakhOU004TnFVaWpPZVJONXFjU1ZPcWczSTdXbVZSTVhPX2NyRXlvdS1xNk5aY2tfWHlfV1pLa19VTWM?oc=5"
     },
     {
-      "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
-      "content": "輝達(NVDA-US)執行長黃仁勳周四(3日)出席美國參議院聽證會，會中承認搭載輝達晶片的電腦流入中國；富邦金控、中信金控以及凱基金控等，都於本周召開法說會；0050因應市值變化進行微幅調整，新增台塑，並刪除京元電，將於12月18日收盤後生效，以下為本周大事回顧： 黃仁勳出席美國參議員",
+      "title": "輝達延遲季報及升息預期法人：台股恐回測4萬點| 證券 - 中央社 CNA",
+      "content": "輝達延遲季報及升息預期法人：台股恐回測4萬點| 證券 中央社 CNA",
       "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6680248"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNFpUT1lWX3Z0X2xrRllVNmd2NktqczlKQVdXc2J3amp6clBTdVRpNlRfOFhkcjNsM290NHV5SEhSNVduTEszUzIyNFN4UnVWUkN3dXMyTlU1V0pxbkE?oc=5"
     },
     {
-      "title": "黃仁勳參院作證　稱川普盧特尼克為主要政府聯繫窗口",
-      "content": "輝達（Nvidia）執行長黃仁勳昨天出席聯邦參議院聽證會作證時表示，美國總統川普與商務部長盧特尼克（Howard Lut...",
+      "title": "比特幣崩跌、輝達季報延後！股海老牛揭台股3大鬼故事 台積電留下一盞燈 - Yahoo新聞",
+      "content": "比特幣崩跌、輝達季報延後！股海老牛揭台股3大鬼故事 台積電留下一盞燈 Yahoo新聞",
       "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9921890"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOa2pRQTJWaEdRU0l3UFpGeGRsX21MWFhhVjRHMXhCZnczQklmQktCR2N5OUk2OFlxR2JjZnZWZkdrVng0N1FDU3BpVVNDejV6NDJZbE41OFNvWkF6UmplUkloVHdoTDJJbjRFSjQ4NmloQWNMbndUZE51a1dPTFFSdXdjdEg2Q1lrY1J1U0FUWjZYNlMxLWJEOUNJZHROeHQtYVNfRzJsMXRfUFBKU1l5MFVpRmUwRE9qWDNyNTJvV2pwbGdLLVBTY0Y0SzZtSEtaalEyTWFFY2QzSEVJT1VXa3Y3SFBTaDExU1hTVkFTTU53c0xFUk9Tc1B1VG1kYWdtNFJXU1JOSG1RMFBVbjVtZmRwQ0Y1bjd0LThvUjlWQXJSRFlfWEM4UUxPT0VyYl85eUxvbkY4SW1uVmZjbk1PSEhTbDJzTVJ0X1ZIRlRIcWdDeldWSE5sMWVZRmhEQTd4bjBoSXJCT2VOR0FOWGhkZUhldkJhTjlSOVZSVFlOUmZZb0ExRTBGU0NlUTBKanVaTlhHSjFMTUdjTS1sRnBsNV84bEJHMjNLN3FkNXVtYi0yRmdkcVE?oc=5"
     },
     {
-      "title": "'Fast Money' traders react to news Nvidia is delaying its 10-Q filing - CNBC",
-      "content": "'Fast Money' traders react to news Nvidia is delaying its 10-Q filing CNBC",
+      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony - CNBC",
+      "content": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV29sbkZwazJIOTl2WFFXdGdDcm5FT2VFZ3RfQTRxZ3d0cmlOMkowak9FNlR4c3VsSDd2YWw0NXhHM0hzOGNTYWN6UGtZT0tqLUxWVk94cU5PU3Bub3VTQVAtd050bF8xRTRBUjRhOGFQajNrOTBLOGIzMnZLb1NiNTJEOVVic25CSWFzMlp0QTFBT2JfRUNFUU91emFISTFZeUJMRFdVZ1gzVmJVcWRj?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5"
     },
     {
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind - CNBC",
-      "content": "Business leaders warn AI boom could be leaving Black Americans behind CNBC",
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - CNBC",
+      "content": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hR0NncHFCQlBWdzNvVk44S1Q0ME40MnlBV1JvR1UyZjdTejMyLXFvVmtxSVc5R2swaDdIdXdaNEJtLW5LakZ0cjVsc2tnQVVQUFNra1JCdzJzbzgwakFQRGk0bTZIRFZWYUHSAW9BVV95cUxQdE5PNDcxVGNfWUN5MnNhUEJxWnFNTVVHZFFDclYwVmEzcmQ4eU5GRzZTNEVIVjRUU1BROVJsRkpKbmRqQ1JmNjE5b1paWVVORVplTUxsa2g5d0RVZ0RPUDZxbWotX29ZVjBqWDRqb3c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN002SkozMml3TkRLYV9reWt0YkdpdHkzSmtsdWVMNTA5RmtmMl8tWkpwVGZ0OGdBeEdaV196UVQ2c0c5cktNeWdjTzdXb2ticEkzSUJlUnF1ME5Hc3BlNDhyYWwtMnFFR0RxZXA3dERlT3RuRVR3SC1tRXRnWXVqVjdrdDJVV3oxN1FrSzlRVXFiTk5tdG1qVXZRMFdjZWZ0SUN4UNIBqgFBVV95cUxQSk1MWC1ndHlLWi01dExJcDk3UlY1VUQwcUsyYWxsTU5UWFFqUy1RaWdGTGRYdlA1QncyS2pBelg0aC1PRHpnem51MWdSTDBwYlIwNlhWSThZVjJCaWZtWW43aURtRDdJaWF3aVNkMVl6VUFPbDkzNEZpWk5qQll5ZDBValp4NTRMS2dfeHNfUmM2RElycUVlVmdJd1huS1JHUldQSlZXZHF3QQ?oc=5"
     },
     {
-      "title": "Potential government shutdown could derail holiday travel - CNBC",
-      "content": "Potential government shutdown could derail holiday travel CNBC",
+      "title": "AI notetakers are spreading at work. The legal risks are growing - CNBC",
+      "content": "AI notetakers are spreading at work. The legal risks are growing CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMlFpWXV6cHZ0LXc1V0pTMFh5QllEd0o1RjY4S0lVb2pKaktVRWN1N0swNEVBeDdmaXgwVWY3VFljSUZKR1ZibUZaQllnY2g4eHN0MEs4R1NRT1NrYnBoY1BGRm5QMzVQOGo2OVNsUzBQSDMweThJclhYUdIBgAFBVV95cUxPVmRzWVRaX2IzaXBHQ24zSEVxU1BDckdRWTByaHQyU0lic2tkNEdsa1hqY0xhSEQxaGJ6d3o5ZHpoWlBGaVlONjdpcVkwQ2RaX0s2Yks2UFFFNmFXMWdRLWhQQjVWVEVSSXhPM1RMNHN5UFIxZ0NwVnp5NDh4UDZRVw?oc=5"
-    },
-    {
-      "title": "What to Look Out for in Economic Data This Week - Yahoo Finance",
-      "content": "What to Look Out for in Economic Data This Week Yahoo Finance",
-      "category": "international",
-      "source": "Reuters Business",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUp1bXdJSzlMUndpYXlhT2VEeElsM3RvWVk1U3BvY1liRF9iOWNja2dYM0kxSUR0dlV5bDdNTWIxb2lHeVRXS1djUUgzLVZScVhuWWJVejhLd056ZzNBMlZIb1NrUWk5bnZaVVZnZzFOV0E4bk1nT1JzaEJJWFNhNFNIN1N1TDBkWXRQdU9LNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SUzQxUktJbWViN1o4MVEzdEtNNHNLUUZ1aW43MmdteUhSY0lFX0Y2YURZOTB3dmRBTWhqQ29UcjB6WmthYnhNX1FCLWs5ZjFON1g4QVNXaldmc0pHNVBWR3lIRWF0ZTBiY1JJVDRXOVJBS2MteV9Qalk4UdIBgAFBVV95cUxQeHhzWHJJSEk0TC1naGVtT0NtRjh3dm9MaDJ3TGFUVmZ2dnRMdlpCQVcwdXVkeTllenRNV3htQjZlQmU5bTdldWJhR0wwUVN5QXN1U3J4VV9xSE5uNzNqVTAwa3RxbU15bjJfNVpocnNsd0JzbWZjQWlnVW5EMjdEMw?oc=5"
     }
   ]
 }
