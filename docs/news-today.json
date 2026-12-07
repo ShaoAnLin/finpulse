@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "featured": [
     {
       "category": "international",
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles - CNBC",
-      "feature": "中國同時是全球最大碳排放國與綠能技術最大出口國\n📰 發生什麼事：根據CNBC最新報導，中國約佔全球二氧化碳排放量三分之一，仍以燃煤為主；但在太陽能板、風機、電動車零組件等綠色科技的產量與出口上，卻遠超美、歐，成為「綠能出口之王」。\n🔍 背景與來龍去脈：自2000年代以來，中國大幅擴建電力基礎建設，依賴低成本煤炭導致排放持續上升。與此同時，政府推出「雙碳」目標與補助政策，鼓勵本土企業投資光伏、風電與電動車產業，形成完整供應鏈。產能過剩與成本優勢讓中國在國際市場取得壓倒性份額。\n🌐 影響：全球減碳需求推高綠能設備需求，中國出口成為關鍵供應來源，對台灣光電產業、電動車零件進口成本有直接影響；同時，國際社會對中國高排放的矛盾批評可能加劇碳稅、貿易壁壘等政策風險，投資人需關注相關法規與供應鏈重組的可能。",
+      "title": "NSA is weighing restrictions on AI-powered cryptography work - CNBC",
+      "feature": "標題：美國NSA擬限制AI協助的密碼學研究，防止加密被破解\n📰 發生什麼事：美國國家安全局（NSA）正審議一套新規範，要求參與AI驅動密碼學工作的研究人員取得政府安全許可，並限制商業AI平台披露或利用發現的加密弱點。Google、OpenAI、Anthropic等已應NSA要求暫停相關計畫。\n🔍 背景與來龍去脈：近年大型語言模型在測試中揭露了現行加密演算法的數學缺陷，引發NSA與多家科技巨頭聯合警告，呼籲加速向抗量子密碼（PQC）轉換。此舉是對AI可能成為新型碼破工具的預防性措施，亦回應去年底NSA首次公開指出AI風險。\n🌐 影響：若新規正式實施，AI公司研發成本將上升，相關產業投資節奏可能放緩；同時加速全球加密升級，對金融、電商及雲端服務安全有正面效應。台灣的半導體與AI創新公司需關注合規要求，並可能受惠於本地PQ‑C技術研發與服務需求增加。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "韓國央行看4.1%、Nomura看2.9%…半導體榮景能否外溢內需，各大機構看法分歧 - BigGo 財經",
-      "feature": "韓國央行預測 4.1% 成長，Nomura 只看 2.9%——半導體熱潮能否帶動內需？\n📰 發生什麼事：2024 年底，韓國央行（BOK）公布 2025 年 GDP 成長預估 4.1%，遠高於外資券商 Nomura 只看 2.9%。兩者差距源於對半導體產業持續繁榮的判斷不同；Nomura 同時下調 Nvidia Rubin 晶片出貨預測，暗示 AI 伺服器需求可能出現波動。\n🔍 背景與來龍去脈：韓國是全球第七大半導體出口國，2023 年因 AI 需求帶動晶圓代工與記憶體出貨飆升。BOK 以此為基礎，預期出口貢獻將持續推高 GDP。相對地，Nomura 觀察到美國對高階 AI 晶片的出口管制、供應鏈瓶頸（HBM4、散熱片等）以及客戶訂單轉移至中國與台灣，使其對未來成長持保守態度。兩者的分歧也映射出過去 2020‑2022 年韓國經濟過度依賴半導體，內需弱化的教訓。\n🌐 影響：若 BOK 的高成長預測成立，韓元可能升值、資金流入股市，對台灣半導體供應鏈（尤其 TSMC）有正面需求外溢；相反，若 Nomura 判斷正確，出口成長放緩，韓國企業可能削減投資，台灣相關產業則面臨訂單波動，同時美國的技術管制也可能迫使台灣廠商加速布局自有晶片設計，提升本土產業韌性。",
+      "title": "AI外溢促台灣經濟全面趨熱 商研院示警傳產無利潤復甦 - 自由時報",
+      "feature": "【AI外溢燃熱全台經濟　傳產仍難翻盤】\n📰 AI紅利正快速外溢，主計處公布114年薪資中位數創新高，台股因AI題材上揚；經濟部指玻璃纖維、玻璃纖維梭織、拋光矽晶圓、光學玻璃等四項傳產產值轉為高成長；商研院則警告，除半導體與AI供應鏈外，傳統製造仍缺乏獲利復甦。\n🔍 近年美國加速AI晶片研發，NVIDIA、AMD等帶動全球AI算力需求激增，台灣因完整半導體供應鏈成為關鍵零件製造基地；同時AI應用擴散至製造、醫材、金融等領域，帶動相關原料與設備需求上升。經濟部根據最新出貨資料，將四項傳產商品列為AI外溢受惠對象。商研院則指出，傳產企業在資本支出回報不確定、國際資料中心審查加嚴等因素下，仍難以提升毛利。\n🌐 影響方面，AI外溢提升整體薪資與消費力，短期提振股市與匯率；但若傳產無法同步獲利，可能加劇產業結構分化，導致就業機會仍集中在高科技領域，低薪傳產勞動力面臨壓力。政府若未有政策協助傳產升級，長期可能產生產能過剩與投資回報率下降的風險，影響台灣經濟韌性與社會收入分配。",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbjc5QTZsWGxVUUdEQzNOZEVnd3hhZ3FhYldMRU1Zd0kwcFgtZUNMRDVzUEY5Z0FYRGk3UVpkSmpySl9mbHdnNFRRelRRV3gtRlFKcy1XU1I4OFR6U09rbWJsQ01Fa21ETTAzZ2xjZnMtU2VOVzBCa2VB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pbXhja3JETFZ2Rkt0a2JlTEdyemgyazBWNThXQ0RJRTVfS3RmbDJMNGlVdzJfX1RFaDJueHlkWWpxYlhJS0ZvVzZxcGVYV1hrZVcxSEtEN0I?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "中日關係惡化日企派駐減少 北京日校學生人數逐年下降",
-      "content": "中日關係惡化背景下，日本企業減少派駐人員，加上中國近年發生數起日童遭襲擊事件，北京日人學校在學人數逐年下降，目前僅186...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9923061"
-    },
-    {
-      "title": "黃仁勳婚外情沒申報 中情局局長一句話回應後果",
-      "content": "美國中央情報局（CIA）局長拉特克利夫（John Ratcliffe）5日首度公開談論輝達執行長黃仁勳與中國大陸商人黃樂（Alice Huang）的國安爭議，大致證實美國情報機關曾追蹤黃樂與中國情報單位的接觸，並明確表示，持有安全許可的黃仁勳應申報兩人的親密關係。不過，拉特克利夫並未直接證實黃樂替中國情報機關工作。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9923060"
-    },
-    {
-      "title": "南韓內政部長提名人失言惹議　在野黨籲總統撤回提名",
-      "content": "南韓內政部長提名人韓俊鎬（Han Jun-ho）今天為過去形容新加坡是全球「最骯髒種族居住地」的言論道歉",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9923059"
-    },
-    {
-      "title": "美軍F16墜毀飛官獲救　中央司令部否認伊朗奪艇",
-      "content": "美軍一架F-16戰機昨天在荷莫茲海峽附近墜毀，飛行員彈射後由美軍無人艇救起。伊朗伊斯蘭革命衛隊宣稱已取得這艘無人艇，但美...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9923058"
-    },
-    {
-      "title": "輝達20年首見季報遲交！台股明恐掀4萬點保衛戰 3大變數牽動盤勢 - 鏡週刊Mirror Media",
-      "content": "輝達20年首見季報遲交！台股明恐掀4萬點保衛戰 3大變數牽動盤勢 鏡週刊Mirror Media",
+      "title": "不是台積電、聯發科！台股零股交易新制今上路，首日「熱門標的」它最搶手 | 下班經濟學 | 財經 - 風傳媒",
+      "content": "不是台積電、聯發科！台股零股交易新制今上路，首日「熱門標的」它最搶手 | 下班經濟學 | 財經 風傳媒",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVEtoODN4cmRueW1jU1BpVkw1X2VTRkg3N2tLdDhnQ3FaakhOU004TnFVaWpPZVJONXFjU1ZPcWczSTdXbVZSTVhPX2NyRXlvdS1xNk5aY2tfWHlfV1pLa19VTWM?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UcVBsSUl0ZS1zNi03ak9GUVltYUg3bFdYcFlvYmt3QlhCaVpNTjNPSlFHOWNtblo5V3Z1VlZDLThJUzQ1eC1SQ3Nhak1pQQ?oc=5"
     },
     {
-      "title": "輝達延遲季報及升息預期法人：台股恐回測4萬點| 證券 - 中央社 CNA",
-      "content": "輝達延遲季報及升息預期法人：台股恐回測4萬點| 證券 中央社 CNA",
+      "title": "台股早盤重挫逾2,000點 台幣貶破33元後午盤暫收32.992元 - UDN",
+      "content": "台股早盤重挫逾2,000點 台幣貶破33元後午盤暫收32.992元 UDN",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNFpUT1lWX3Z0X2xrRllVNmd2NktqczlKQVdXc2J3amp6clBTdVRpNlRfOFhkcjNsM290NHV5SEhSNVduTEszUzIyNFN4UnVWUkN3dXMyTlU1V0pxbkE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MbzZ4enhmRFVXb0JRTkM5dXBpSUxrdUVzRW9NVG5XbEUzdGxwSng3dVowd3dhSjNweE9SVFlLc3BqM1RMNTNVZWhfY2szemIy0gFWQVVfeXFMUEM4enhrbmZBMUp0TDhLUlA2TndEbmk3TVpjMUJvZmhockV3bERCQUcyN0UteExlUHdpRHJjY2tta0NJN2dxUkVkVmZXcDR0WW83MElJRHc?oc=5"
     },
     {
-      "title": "比特幣崩跌、輝達季報延後！股海老牛揭台股3大鬼故事 台積電留下一盞燈 - Yahoo新聞",
-      "content": "比特幣崩跌、輝達季報延後！股海老牛揭台股3大鬼故事 台積電留下一盞燈 Yahoo新聞",
+      "title": "台股4萬點失守、新台幣貶破33元後現多空拉鋸 - 自由時報",
+      "content": "台股4萬點失守、新台幣貶破33元後現多空拉鋸 自由時報",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOa2pRQTJWaEdRU0l3UFpGeGRsX21MWFhhVjRHMXhCZnczQklmQktCR2N5OUk2OFlxR2JjZnZWZkdrVng0N1FDU3BpVVNDejV6NDJZbE41OFNvWkF6UmplUkloVHdoTDJJbjRFSjQ4NmloQWNMbndUZE51a1dPTFFSdXdjdEg2Q1lrY1J1U0FUWjZYNlMxLWJEOUNJZHROeHQtYVNfRzJsMXRfUFBKU1l5MFVpRmUwRE9qWDNyNTJvV2pwbGdLLVBTY0Y0SzZtSEtaalEyTWFFY2QzSEVJT1VXa3Y3SFBTaDExU1hTVkFTTU53c0xFUk9Tc1B1VG1kYWdtNFJXU1JOSG1RMFBVbjVtZmRwQ0Y1bjd0LThvUjlWQXJSRFlfWEM4UUxPT0VyYl85eUxvbkY4SW1uVmZjbk1PSEhTbDJzTVJ0X1ZIRlRIcWdDeldWSE5sMWVZRmhEQTd4bjBoSXJCT2VOR0FOWGhkZUhldkJhTjlSOVZSVFlOUmZZb0ExRTBGU0NlUTBKanVaTlhHSjFMTUdjTS1sRnBsNV84bEJHMjNLN3FkNXVtYi0yRmdkcVE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VOTlVOXhXWHhpY29MZDRKc1JSQU9Rak5MUzdtbDVLX29EZnpXSV8wcmhzWU5nVWFEclVmVWJ4Q0VlOS1GWmhRUng2OTVOdjhQMWltNHFUaVc?oc=5"
     },
     {
-      "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony - CNBC",
-      "content": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2bzdDSmJGZ1JfRzU0MnNQZEVPc3pyZThZLXl2WUVZLTNRVHJueEFBWGtuTmhkTXpnSW5QTW9YTVU4QnhQS3R3eWFYTTZna1U4TXkxTHZ2VF9wRG40SXR4UkpqQXNQdXRjamZUY1ZVek1KQdIBd0FVX3lxTE1wd1RXWEtPUGFEQXlwS1hkWEh3R2hYdk9BZ1hVWUZ1azY1X1JzZjZ5aDduNkFudWM0TnMxTzgxdFJLVVdBZ0ZiMndMZEV4d28tb1BiZ2g5by1BNG1FV1Y4dmM1bU5JUGdQd1luSzFuVlM0RWpvWlNn?oc=5"
+      "title": "台股暴殺逾2,000點！台積電摜破2,200元 專家揭「3大關鍵」：1張潛在價差47萬元 - Yahoo股市",
+      "content": "台股暴殺逾2,000點！台積電摜破2,200元 專家揭「3大關鍵」：1張潛在價差47萬元 Yahoo股市",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOc002V1RaVGE5X3owT2tPTzhTRkcwUG9Pa3E0UDhVVmJ4X3I1NkUyY0c0bVFFU2dvSlV0Z2gxejQ5V3BaNTdzcVdUSERKRkZxcUtUOWE1eWhWU2x6RFNza1lFZ2s0UkV3YTJudmtsVzJYMlpVSjJnUEZkbHEwZ2c3Y1NZNnh1QUVSdTN5d1ctdEZ5X19wdW55Wl9LM0djX29zZV9LOVlYRXlSYzdaQmdqcGt1SkVyVWJrZ0FjLUl0SmN3VkJyZUVEak1XYVR1OEl1UlFwaUgtNjNrX1o1LXJYcnp0cEJob05BaWdhdFhxS1dpWWFPQ1VMLUFHdzNIaF9hMk1fekQ2RHhoWkliQk5JRWF2djV3dXd3aExyZnRfYw?oc=5"
     },
     {
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead - CNBC",
-      "content": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN002SkozMml3TkRLYV9reWt0YkdpdHkzSmtsdWVMNTA5RmtmMl8tWkpwVGZ0OGdBeEdaV196UVQ2c0c5cktNeWdjTzdXb2ticEkzSUJlUnF1ME5Hc3BlNDhyYWwtMnFFR0RxZXA3dERlT3RuRVR3SC1tRXRnWXVqVjdrdDJVV3oxN1FrSzlRVXFiTk5tdG1qVXZRMFdjZWZ0SUN4UNIBqgFBVV95cUxQSk1MWC1ndHlLWi01dExJcDk3UlY1VUQwcUsyYWxsTU5UWFFqUy1RaWdGTGRYdlA1QncyS2pBelg0aC1PRHpnem51MWdSTDBwYlIwNlhWSThZVjJCaWZtWW43aURtRDdJaWF3aVNkMVl6VUFPbDkzNEZpWk5qQll5ZDBValp4NTRMS2dfeHNfUmM2RElycUVlVmdJd1huS1JHUldQSlZXZHF3QQ?oc=5"
+      "title": "台股資安概念股｜3 家台廠後量子密碼布局到哪了？ - 口袋證券",
+      "content": "台股資安概念股｜3 家台廠後量子密碼布局到哪了？ 口袋證券",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IaVFISnBRYVB3R3VqWWhneXlxTXVWM2pSclVhUHd5WGw3M0E5TlNmQlBuTUlkQ0cwSUVEZWZBa2hqdlFQcDE3UjhpdWFxVDdWY1Q2UkFYVFUydjNGaUpqcDVkdlBJdw?oc=5"
     },
     {
-      "title": "AI notetakers are spreading at work. The legal risks are growing - CNBC",
-      "content": "AI notetakers are spreading at work. The legal risks are growing CNBC",
+      "title": "影／台美股市迎交易制度變革 台股早盤大跌超過千點 - UDN",
+      "content": "影／台美股市迎交易制度變革 台股早盤大跌超過千點 UDN",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DTW5LUmppMWVxMndvYjBVY1JSOTZ2THhwZ0tCX3Z0Z3NwUWpuNGhDc0dubTVpRURQb2YtWlk1QzFlX21hUnNfZW1IUlVwVF900gFWQVVfeXFMTnpVb0tST0pqVzBndnFKUklQNlNkelpkRnFEMDVQVTZ3ZW1HaE5pTzdMdlk1M0RPS2ZxajR4WDJkWlVBclFzeXRPVWJSSXJPMWpuY1NtWnc?oc=5"
+    },
+    {
+      "title": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% - Yahoo股市",
+      "content": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% Yahoo股市",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPdHFGQUJMYk5CWVlsY3pORVdfV1kyeWdxdThHQXk4bS1XUFZacEw3NDdJRm4yeTY2czBieFNoSXdxY19haXppMlA4YVJiVmU3aGlzcDdnUnp1WjBUU1FzUjlON3puZHNONElRQlhNZTdNX3EtczYxSk9tbklIODZJSVViRVVYdngzZ3JfMmRoME1OZVhnRV8xTDBuVUpDVmw4US1abzdnY2kwWHlnNUNTQVlqY3ZMbkR6ekV1T0ZwOXVVajNNZjhUbjlRSkFnS3pSTEJrVWEydUxGd296U3BEVjV4UWYzVzVXRTQ2OXJ0UURhMWZVeFlGazhmWFNJS1R2OFhmM29QUDVvbnZCMDhZaXBWdzhSaWlhcXJ1UU8xUUp1WGs1RzRtYktRU3ppVVhyNW00MHh0QkJvblFRQ3VhZi1xaHhwYWl3RHRRWlJpd19ZRWc4alp4d2phdXNLd05ObnJ2b2RNSkNxRzlsMVhzN3NmTlZnOVRFbzZIZ29XNWY5TWd2UEVLNWRrYXNZUVVPQ0VXR1h6dU01bGpyTlo3Q2piODNWQ0lVbS10cFlqWWoyR1lwS01jOUpyQlg2ZzA?oc=5"
+    },
+    {
+      "title": "油價連跌兩天後反彈！波灣出口回升不穩 市場波動加劇",
+      "content": "中東衝突未歇，市場擔心衝突升級可能擾亂原油供應，帶動國際油價在連跌兩日後反彈。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9924717"
+    },
+    {
+      "title": "5 big things we're watching in the stock market in the week ahead - CNBC",
+      "content": "5 big things we're watching in the stock market in the week ahead CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SUzQxUktJbWViN1o4MVEzdEtNNHNLUUZ1aW43MmdteUhSY0lFX0Y2YURZOTB3dmRBTWhqQ29UcjB6WmthYnhNX1FCLWs5ZjFON1g4QVNXaldmc0pHNVBWR3lIRWF0ZTBiY1JJVDRXOVJBS2MteV9Qalk4UdIBgAFBVV95cUxQeHhzWHJJSEk0TC1naGVtT0NtRjh3dm9MaDJ3TGFUVmZ2dnRMdlpCQVcwdXVkeTllenRNV3htQjZlQmU5bTdldWJhR0wwUVN5QXN1U3J4VV9xSE5uNzNqVTAwa3RxbU15bjJfNVpocnNsd0JzbWZjQWlnVW5EMjdEMw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5"
+    },
+    {
+      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC",
+      "content": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5"
     }
   ]
 }
