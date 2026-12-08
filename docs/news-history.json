@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "featured": [
+        {
+          "category": "international",
+          "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+          "feature": "中國十一月進口激增，創五年新高，連續第二個月進口快過出口\n📰 發生什麼事：海關公布，十一月出口同比增長30.2%，進口猛升41.8%，創2021年5月以來最快增速，月度貿易順差為1175.4億美元。\n🔍 背景與來龍去脈：自2020年疫情後，中國推動內需與供給側改革，放寬進口關稅、加速能源與原料採購，以支撐製造業復甦；同時美國與歐洲需求回暖，推高大宗商品價格。進口快速增長也反映出央行保持流動性、人民幣匯率相對穩定，促使企業提前囤貨。\n🌐 影響：全球大宗商品價格受惠，原油、銅等走高，對台灣能源與原料成本產生正面或負面影響；中國大額進口提振相關產業股價，外資可能調整新興市場配置；貿易順差持續擴大，人民幣承壓，台幣匯率波動亦需關注。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "台灣央行：今日發行3,496億台幣定存單，發行餘額減298.5億台幣 - TradingView",
+          "feature": "台央行大幅減少定存單餘額，顯示流動性調整\n📰 今日台灣央行發行3496億台幣7天期定存單，較到期金額3794.5億減少298.5億，天期利率0.825%。\n🔍 定存單是央行調節市場資金的重要工具，過去因外資流入與本國企業資金需求，央行持續增發以吸收過剩流動性。近期美元升息、台幣匯率波動以及政府財政赤字壓力，促使央行在年末收縮發行，降低市場短期資金供給。\n🌐 此舉可能使銀行間拆借利率上揚，短期資金成本增加，對企業營運資金與房貸利率產生波動，同時亦顯示央行對通膨與匯率風險的警戒，投資人需留意資金配置與匯率走向。",
+          "source": "Google TW Finance",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYWM4YUJpTFdxdUpFang2VkgtYlRiMWprMzdnVHhVenBXV1ZPdGg5RDNGYzBKbjFWMmFlQ1hTYVB1cTR4dkNFMXVqaXpHLVRRSUZlYTM4a3JuWTFMbU84a3V3Mlpta2lHRTJFQUJoZ0NMdEpTbGZyanJtSDR5d2M?oc=5"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "featured": [
         {
@@ -92,25 +111,6 @@
           "feature": "（標題行）輝達先進晶片外流案升上白宮，商務部長盧特尼克同意接受參院閉門問詢\n📰 發生什麼事\n美國商務部長盧特尼克宣布，於12月17日向參議院銀行委員會作閉門問詢，說明商務部對輝達（NVIDIA）高階AI晶片出口的監管，以及疑似被轉運至中國的「Megaspeed」案件，並將製作逐字紀錄。\n🔍 背景與來龍去脈\n自2023年美國加強對先進半導體的出口管制，輝達的H100等晶片被列入「實體清單」。近期有情報顯示，部分晶片透過第三國再出口至中國，違反禁令。Megaspeed案涉及四個聯邦機構建議列入黑名單，但最終決策權仍屬商務部，引發議會質疑其執行力度。\n🌐 影響\n若調查證實外流，可能促使美國進一步收緊出口審查，影響全球AI晶片供應鏈，台灣的晶圓代工與相關上游設備廠商將面臨訂單波動與合規成本上升；同時，市場對美國半導體政策的不確定性加劇，股價波動與投資人情緒受牽連。",
           "source": "CnYes",
           "link": "https://news.cnyes.com/news/id/6678718"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Euro zone inflation eases from three-year high — but rate hike still looms - CNBC",
-          "feature": "歐元區通膨緩降至三年新低，央行仍面臨加息壓力\n📰 歐洲統計局Eurostat公布，11月歐元區整體通膨率從10月的4%降至3.7%，低於路透調查的預期3.9%。能源價格仍高企，核心通膨2.4%，服務業通膨3.1%。市場已預估12月歐洲央行（ECB）加息機率逾九成。\n🔍 2022‑2023年俄烏戰爭與伊朗衝突推高能源成本，致歐洲多國出現歷史性能源通膨。ECB因應於今年6月與9月先後將政策利率從2%升至2.5%。11月油價大幅回落，使整體通膨出現暫時性降溫，但能源價格仍在18%以上，基礎通膨與薪資黏性尚未顯現。\n🌐 若ECB再度加息，歐元資金成本上升，將抑制企業投資與消費，歐元匯率可能走弱，進一步推高進口物價，台灣企業的歐洲訂單與進口成本皆受波及。另一方面，加息預期亦可能提升全球債券收益率，對台股資金流向與新興市場資產配置產生連鎖反應。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE84d1hIVXNDN2MwUDVJWkc0bGdyZFlxT0doc3M2Q1RVRVo5aVhwdFdHVFZQTFJveVBGSUxIdnRDMWhETXlkaUpLYWNiN3JSMjdGRFJHWWlLbWVtVTVjdTUtcDN4dFY0QzFreDB3TTVPSExSM29sY1FvbWlZQdIBgAFBVV95cUxNNnVmaTlRTW5hR0tac01zNFA5VXN6dFl1VmotR0FFNzNJNWRMVjBMMXRCQjd6Y3NhaTJ0SFRXcWp4N3gyekp5RzFUM3VlWlFlTkUwNFZlTS1UWkFhLW9NSlp3THA2Q3V2dl9hbXBUMjQtaFRiRHNGU2RZeGpaVjU1aQ?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "黃仁勳赴國會如何拆彈？不實陳述恐惹刑責 晶片出口管制也成考驗",
-          "feature": "黃仁勳赴美國會閉門作證，晶片出口政策成關鍵測試\n📰 發生什麼事\n美國眾議院外交事務委員會與中國問題特別委員會於12月1日進行閉門訪談，NVDA執行長黃仁勳接受質詢，重點是先進AI晶片是否經由新加坡等渠道繞道流入中國。律師警告，對國會不實陳述可能觸犯偽證罪，且多次作證易產生前後矛盾。\n🔍 背景與來龍去脈\n美國自2025年起加強AI晶片出口管制，將高階GPU列入《出口管理條例》限制對華銷售。輝達是全球最主要供應商，去年因川普政府批准近90萬顆晶片出貨中國，招致國會安全疑慮。另有情報稱黃仁勳前妻Alice Huang曾任新加坡客戶Megaspeed主管，涉嫌中國間諜，促使議員關注是否有「繞道」行為。黃仁勳在被迫辭職11天後復任，面臨內部調查與政治壓力。\n🌐 影響\n若黃仁勳被認定協助規避管制，國會可能推動更嚴格的出口法案，進一步削減NVDA對華營收，波及全球AI產業供應鏈。投資人可能因政策不確定性出現股價波動，台灣半導體廠商亦可能受到美國同調管制的波及，需調整客戶布局。另一方面，若作證順利，亦可緩解議會疑慮，維持目前的出口許可，對美國與台灣的AI生態系統穩定具有正面意義。",
-          "source": "CnYes",
-          "link": "https://news.cnyes.com/news/id/6677310"
         }
       ]
     }

@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "featured": [
     {
       "category": "international",
-      "title": "NSA is weighing restrictions on AI-powered cryptography work - CNBC",
-      "feature": "標題：美國NSA擬限制AI協助的密碼學研究，防止加密被破解\n📰 發生什麼事：美國國家安全局（NSA）正審議一套新規範，要求參與AI驅動密碼學工作的研究人員取得政府安全許可，並限制商業AI平台披露或利用發現的加密弱點。Google、OpenAI、Anthropic等已應NSA要求暫停相關計畫。\n🔍 背景與來龍去脈：近年大型語言模型在測試中揭露了現行加密演算法的數學缺陷，引發NSA與多家科技巨頭聯合警告，呼籲加速向抗量子密碼（PQC）轉換。此舉是對AI可能成為新型碼破工具的預防性措施，亦回應去年底NSA首次公開指出AI風險。\n🌐 影響：若新規正式實施，AI公司研發成本將上升，相關產業投資節奏可能放緩；同時加速全球加密升級，對金融、電商及雲端服務安全有正面效應。台灣的半導體與AI創新公司需關注合規要求，並可能受惠於本地PQ‑C技術研發與服務需求增加。",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
+      "feature": "中國十一月進口激增，創五年新高，連續第二個月進口快過出口\n📰 發生什麼事：海關公布，十一月出口同比增長30.2%，進口猛升41.8%，創2021年5月以來最快增速，月度貿易順差為1175.4億美元。\n🔍 背景與來龍去脈：自2020年疫情後，中國推動內需與供給側改革，放寬進口關稅、加速能源與原料採購，以支撐製造業復甦；同時美國與歐洲需求回暖，推高大宗商品價格。進口快速增長也反映出央行保持流動性、人民幣匯率相對穩定，促使企業提前囤貨。\n🌐 影響：全球大宗商品價格受惠，原油、銅等走高，對台灣能源與原料成本產生正面或負面影響；中國大額進口提振相關產業股價，外資可能調整新興市場配置；貿易順差持續擴大，人民幣承壓，台幣匯率波動亦需關注。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "AI外溢促台灣經濟全面趨熱 商研院示警傳產無利潤復甦 - 自由時報",
-      "feature": "【AI外溢燃熱全台經濟　傳產仍難翻盤】\n📰 AI紅利正快速外溢，主計處公布114年薪資中位數創新高，台股因AI題材上揚；經濟部指玻璃纖維、玻璃纖維梭織、拋光矽晶圓、光學玻璃等四項傳產產值轉為高成長；商研院則警告，除半導體與AI供應鏈外，傳統製造仍缺乏獲利復甦。\n🔍 近年美國加速AI晶片研發，NVIDIA、AMD等帶動全球AI算力需求激增，台灣因完整半導體供應鏈成為關鍵零件製造基地；同時AI應用擴散至製造、醫材、金融等領域，帶動相關原料與設備需求上升。經濟部根據最新出貨資料，將四項傳產商品列為AI外溢受惠對象。商研院則指出，傳產企業在資本支出回報不確定、國際資料中心審查加嚴等因素下，仍難以提升毛利。\n🌐 影響方面，AI外溢提升整體薪資與消費力，短期提振股市與匯率；但若傳產無法同步獲利，可能加劇產業結構分化，導致就業機會仍集中在高科技領域，低薪傳產勞動力面臨壓力。政府若未有政策協助傳產升級，長期可能產生產能過剩與投資回報率下降的風險，影響台灣經濟韌性與社會收入分配。",
+      "title": "台灣央行：今日發行3,496億台幣定存單，發行餘額減298.5億台幣 - TradingView",
+      "feature": "台央行大幅減少定存單餘額，顯示流動性調整\n📰 今日台灣央行發行3496億台幣7天期定存單，較到期金額3794.5億減少298.5億，天期利率0.825%。\n🔍 定存單是央行調節市場資金的重要工具，過去因外資流入與本國企業資金需求，央行持續增發以吸收過剩流動性。近期美元升息、台幣匯率波動以及政府財政赤字壓力，促使央行在年末收縮發行，降低市場短期資金供給。\n🌐 此舉可能使銀行間拆借利率上揚，短期資金成本增加，對企業營運資金與房貸利率產生波動，同時亦顯示央行對通膨與匯率風險的警戒，投資人需留意資金配置與匯率走向。",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pbXhja3JETFZ2Rkt0a2JlTEdyemgyazBWNThXQ0RJRTVfS3RmbDJMNGlVdzJfX1RFaDJueHlkWWpxYlhJS0ZvVzZxcGVYV1hrZVcxSEtEN0I?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYWM4YUJpTFdxdUpFang2VkgtYlRiMWprMzdnVHhVenBXV1ZPdGg5RDNGYzBKbjFWMmFlQ1hTYVB1cTR4dkNFMXVqaXpHLVRRSUZlYTM4a3JuWTFMbU84a3V3Mlpta2lHRTJFQUJoZ0NMdEpTbGZyanJtSDR5d2M?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "不是台積電、聯發科！台股零股交易新制今上路，首日「熱門標的」它最搶手 | 下班經濟學 | 財經 - 風傳媒",
-      "content": "不是台積電、聯發科！台股零股交易新制今上路，首日「熱門標的」它最搶手 | 下班經濟學 | 財經 風傳媒",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UcVBsSUl0ZS1zNi03ak9GUVltYUg3bFdYcFlvYmt3QlhCaVpNTjNPSlFHOWNtblo5V3Z1VlZDLThJUzQ1eC1SQ3Nhak1pQQ?oc=5"
-    },
-    {
-      "title": "台股早盤重挫逾2,000點 台幣貶破33元後午盤暫收32.992元 - UDN",
-      "content": "台股早盤重挫逾2,000點 台幣貶破33元後午盤暫收32.992元 UDN",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MbzZ4enhmRFVXb0JRTkM5dXBpSUxrdUVzRW9NVG5XbEUzdGxwSng3dVowd3dhSjNweE9SVFlLc3BqM1RMNTNVZWhfY2szemIy0gFWQVVfeXFMUEM4enhrbmZBMUp0TDhLUlA2TndEbmk3TVpjMUJvZmhockV3bERCQUcyN0UteExlUHdpRHJjY2tta0NJN2dxUkVkVmZXcDR0WW83MElJRHc?oc=5"
-    },
-    {
-      "title": "台股4萬點失守、新台幣貶破33元後現多空拉鋸 - 自由時報",
-      "content": "台股4萬點失守、新台幣貶破33元後現多空拉鋸 自由時報",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VOTlVOXhXWHhpY29MZDRKc1JSQU9Rak5MUzdtbDVLX29EZnpXSV8wcmhzWU5nVWFEclVmVWJ4Q0VlOS1GWmhRUng2OTVOdjhQMWltNHFUaVc?oc=5"
-    },
-    {
-      "title": "台股暴殺逾2,000點！台積電摜破2,200元 專家揭「3大關鍵」：1張潛在價差47萬元 - Yahoo股市",
-      "content": "台股暴殺逾2,000點！台積電摜破2,200元 專家揭「3大關鍵」：1張潛在價差47萬元 Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOc002V1RaVGE5X3owT2tPTzhTRkcwUG9Pa3E0UDhVVmJ4X3I1NkUyY0c0bVFFU2dvSlV0Z2gxejQ5V3BaNTdzcVdUSERKRkZxcUtUOWE1eWhWU2x6RFNza1lFZ2s0UkV3YTJudmtsVzJYMlpVSjJnUEZkbHEwZ2c3Y1NZNnh1QUVSdTN5d1ctdEZ5X19wdW55Wl9LM0djX29zZV9LOVlYRXlSYzdaQmdqcGt1SkVyVWJrZ0FjLUl0SmN3VkJyZUVEak1XYVR1OEl1UlFwaUgtNjNrX1o1LXJYcnp0cEJob05BaWdhdFhxS1dpWWFPQ1VMLUFHdzNIaF9hMk1fekQ2RHhoWkliQk5JRWF2djV3dXd3aExyZnRfYw?oc=5"
-    },
-    {
-      "title": "台股資安概念股｜3 家台廠後量子密碼布局到哪了？ - 口袋證券",
-      "content": "台股資安概念股｜3 家台廠後量子密碼布局到哪了？ 口袋證券",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IaVFISnBRYVB3R3VqWWhneXlxTXVWM2pSclVhUHd5WGw3M0E5TlNmQlBuTUlkQ0cwSUVEZWZBa2hqdlFQcDE3UjhpdWFxVDdWY1Q2UkFYVFUydjNGaUpqcDVkdlBJdw?oc=5"
-    },
-    {
-      "title": "影／台美股市迎交易制度變革 台股早盤大跌超過千點 - UDN",
-      "content": "影／台美股市迎交易制度變革 台股早盤大跌超過千點 UDN",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DTW5LUmppMWVxMndvYjBVY1JSOTZ2THhwZ0tCX3Z0Z3NwUWpuNGhDc0dubTVpRURQb2YtWlk1QzFlX21hUnNfZW1IUlVwVF900gFWQVVfeXFMTnpVb0tST0pqVzBndnFKUklQNlNkelpkRnFEMDVQVTZ3ZW1HaE5pTzdMdlk1M0RPS2ZxajR4WDJkWlVBclFzeXRPVWJSSXJPMWpuY1NtWnc?oc=5"
-    },
-    {
-      "title": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% - Yahoo股市",
-      "content": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPdHFGQUJMYk5CWVlsY3pORVdfV1kyeWdxdThHQXk4bS1XUFZacEw3NDdJRm4yeTY2czBieFNoSXdxY19haXppMlA4YVJiVmU3aGlzcDdnUnp1WjBUU1FzUjlON3puZHNONElRQlhNZTdNX3EtczYxSk9tbklIODZJSVViRVVYdngzZ3JfMmRoME1OZVhnRV8xTDBuVUpDVmw4US1abzdnY2kwWHlnNUNTQVlqY3ZMbkR6ekV1T0ZwOXVVajNNZjhUbjlRSkFnS3pSTEJrVWEydUxGd296U3BEVjV4UWYzVzVXRTQ2OXJ0UURhMWZVeFlGazhmWFNJS1R2OFhmM29QUDVvbnZCMDhZaXBWdzhSaWlhcXJ1UU8xUUp1WGs1RzRtYktRU3ppVVhyNW00MHh0QkJvblFRQ3VhZi1xaHhwYWl3RHRRWlJpd19ZRWc4alp4d2phdXNLd05ObnJ2b2RNSkNxRzlsMVhzN3NmTlZnOVRFbzZIZ29XNWY5TWd2UEVLNWRrYXNZUVVPQ0VXR1h6dU01bGpyTlo3Q2piODNWQ0lVbS10cFlqWWoyR1lwS01jOUpyQlg2ZzA?oc=5"
-    },
-    {
-      "title": "油價連跌兩天後反彈！波灣出口回升不穩 市場波動加劇",
-      "content": "中東衝突未歇，市場擔心衝突升級可能擾亂原油供應，帶動國際油價在連跌兩日後反彈。",
+      "title": "菲律賓政府軍與疑似共產黨叛軍交火　4死1傷",
+      "content": "菲律賓政府軍今天上午在東明多羅省（Oriental Mindoro）與疑似共產黨游擊隊成員交火，擊斃4人，並查獲一把高火...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9924717"
+      "link": "https://money.udn.com/money/story/5599/9927551"
     },
     {
-      "title": "5 big things we're watching in the stock market in the week ahead - CNBC",
-      "content": "5 big things we're watching in the stock market in the week ahead CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUkNhWV9HZ29xVXRiRzFELXQtNGNEVU5lNjh1TnJpU2s4M3pzNVI5OGtsMlFteEdIYW9pdzJVRkx2bGlvZm01MWYzSXdBeGNsMmliZ0I5Z2VORkJ3RGZWSHdVdWNZaWQ1MDFLd3V1V3FPRm82aDl5ZDhwYmNmemFPUjYtX1A2T1BYMFN2S2cxTzRFTVBRdWlwQV9RcUllM0hmYUVMRFhGeHpwSHVsVjFlN2Z0c3JJUQ?oc=5"
+      "title": "台股上演千點雲霄飛車！投信賣超50億 最慘不是電子股竟是「它」 - 自由時報",
+      "content": "台股上演千點雲霄飛車！投信賣超50億 最慘不是電子股竟是「它」 自由時報",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NZjd5REtGVHBtT0hyTHZxTUl4STdydmJtUkdBZENJQWd0Q0hpV2xFallQaXJkWGIxMHJHaWwwUkFqZG1tYW9aNUQ5eEhpcjlmdlQ3LVMxRzM?oc=5"
     },
     {
-      "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market - CNBC",
-      "content": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market CNBC",
+      "title": "張忠謀最新致詞！從兩度博士考試落榜到創立台積電、揭成功背後3大關鍵",
+      "content": "張忠謀獲港科大頒工程學榮譽博士，透過預錄影片致辭回顧創業歷程。 他稱兩度博士資格考失利、後改赴希凡尼亞與德儀，1985年赴台創辦台積電。 張忠謀勉畢業生終身學習、獨立思考與誠信，強調台積電仰賴客戶信任。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6684208"
+    },
+    {
+      "title": "《台股盤後》量縮收漲90點、日K翻紅，39K得而復失-新聞內容-基金 - MoneyDJ",
+      "content": "《台股盤後》量縮收漲90點、日K翻紅，39K得而復失-新聞內容-基金 MoneyDJ",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbm84MHFaUHhKVjVwV3I5aDFpQzhZcnpqdHRRUm9OeEJkRjd0YTFFUHhES2ZRWEJfX0FvOFhBcHJEcFE5U1A0WkZOUXJDa3BuQTdBU0tGaXppaExTVHlyM2ZqLXVESmxzMksyQkJrRThyaHF3XzY1aTNZN1BEWV9JdTREOEtWRkhNd0kzZE1FSXM?oc=5"
+    },
+    {
+      "title": "台灣經濟突飛 許勝雄為今年題字「韌」：現是傳產淬鍊期 - 自由時報",
+      "content": "台灣經濟突飛 許勝雄為今年題字「韌」：現是傳產淬鍊期 自由時報",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZlNtZFJkeWxZOU5rQUZhQXU5V0pBellMY1pRZjVYMVVHQ2pZQ3pCaTVseDF4eGpCdmVDaW1YTjZnM0p6TGt5dG5fT3R5aldMeVJPeERxMDM?oc=5"
+    },
+    {
+      "title": "越南北部冬季異常暖熱 刷新65年來12月最高溫",
+      "content": "受超級聖嬰與西部低氣壓影響，越南北部冬季中期遭遇反常熱浪。河內最高溫達攝氏34.3度，較往年12月均溫22度高出逾10度...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9927502"
+    },
+    {
+      "title": "紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
+      "content": "「紐約時報」今天向美國舊金山聯邦法院提起訴訟，指控馬斯克（ElonMusk）旗下的SpaceXSI公司，未經許可擅自使用...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9927500"
+    },
+    {
+      "title": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space - CNBC",
+      "content": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnBURlZKSXUxSEpUazhQWmFTTEZnMkVUdlIwUlEzU0FnVVRyRUlpeHhTSC01M1hBS1FHdkh3dktwMHQ5eGU0MW5GWkJCY1BWSE9WbUwyeVNxaF9jQUlLUjZKN3JFSTB6QnJSR0VTVUsxRXZFbGhFUGhJUWkzZWVQdjM1Rjc5dDRMOUdLS0hGRkVxdTVCaTN0TXlqaXRhQ19qaFE?oc=5"
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows - CNBC",
+      "content": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5"
+    },
+    {
+      "title": "U.S. State Department payment system hacked, shut down: NBC - CNBC",
+      "content": "U.S. State Department payment system hacked, shut down: NBC CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZ29tYk9pX3VMM09aYVprZWRiNEpvUzlTOUhVYUhZQjIya090M3lkajRCVFV3anlMZUs2TG9sN3dmeTFwM1YxVUppbUVRSWg3b2g3bHVQenVDUldiWGFXdlNaV3NNZ295RlVmZGFkTHFBRXg0T1N4Zk5TZHbSAYIBQVVfeXFMTXhBLXJoUEl0QXZSSWpIUWNKUHMwdFlMN3RXbG5fd0NHWFJpTUxJSzBrWnFHbEozT3VFZDBsQm85ajdUSFlpZlF3VlYxQll3UnVRM1BCdC1jSldtNDN6N0k5VUlWRFoyZTZ6djQ4VGdXRXV4bVhzdkUzSTVwc3ducDlGdw?oc=5"
     }
   ]
 }
