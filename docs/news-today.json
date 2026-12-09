@@ -1,91 +1,84 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "featured": [
     {
       "category": "international",
-      "title": "China’s November import growth hit five-year high, outpacing exports for second month - CNBC",
-      "feature": "中國十一月進口激增，創五年新高，連續第二個月進口快過出口\n📰 發生什麼事：海關公布，十一月出口同比增長30.2%，進口猛升41.8%，創2021年5月以來最快增速，月度貿易順差為1175.4億美元。\n🔍 背景與來龍去脈：自2020年疫情後，中國推動內需與供給側改革，放寬進口關稅、加速能源與原料採購，以支撐製造業復甦；同時美國與歐洲需求回暖，推高大宗商品價格。進口快速增長也反映出央行保持流動性、人民幣匯率相對穩定，促使企業提前囤貨。\n🌐 影響：全球大宗商品價格受惠，原油、銅等走高，對台灣能源與原料成本產生正面或負面影響；中國大額進口提振相關產業股價，外資可能調整新興市場配置；貿易順差持續擴大，人民幣承壓，台幣匯率波動亦需關注。",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race - CNBC",
+      "feature": "Nvidia掌舵人黃仁勳成焦點，映照美中科技競賽的深層變局\n📰 發生什麼事：近期在美國參議院聽證會上，黃仁勳被指涉與中國間諜與性醜聞，並因而暫時被撤職，隨後公司恢復其CEO職位。媒體稱此為「Jensen Huang spotlight」，同時指出背後是美中在人工智慧與半導體領域的激烈競爭。\n🔍 背景與來龍去脈：自2019至2024年，中國在產業政策上投入超過5兆美元，遠高於美國，旨在打造本土AI晶片與供應鏈。美國缺乏統一產業策略，依賅個別法案限制對華技術出口，卻未同步扶植本土供應。Nvidia作為全球GPU領導者，其對華銷售占比高，成為兩國政策碰撞焦點。近期醜聞被業界與政界利用，重新聚焦美國對AI主導權的焦慮。\n🌐 影響：短期內，Nvidia股價波動，供應鏈不確定性升高，台灣晶圓代工可能受出貨調整衝擊；長期看，美國若加碼限制，將加速中國自研替代，同時刺激台灣企業在美國市場布局與技術升級。一般投資人需關注半導體ETF與AI相關股票的政策風險。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fcm9nRC02SE5oRWdEbEo2TENFRE15UVpWeTZNSXA2emFHQzREX0lNY2hGU21oVXZaNzdTeHJSV0hFcHRqNlVJZEM3MTFpbUV6cnpOMnNYYk1IZ28tLXRzUHNnWjlueVVwaEw5VkY2TXo1WUZBQkMzMzVDONIBgAFBVV95cUxOUjNSVEgta05BQi1ZLVNEdmIxc1pMMUVOXy15eWhPaktIa1JTVXFBeWZiaHpEWEJPRFBIRTRrZ0VkOUdFNTI1MEVlQlduUEJTbzUtWjZ5dTVRSFRwcWtoZ3hUcWRFQkRnRFdXNDRQRlZSLVd3d3d3WTRCM2FLS25QUA?oc=5"
-    },
-    {
-      "category": "taiwan",
-      "title": "台灣央行：今日發行3,496億台幣定存單，發行餘額減298.5億台幣 - TradingView",
-      "feature": "台央行大幅減少定存單餘額，顯示流動性調整\n📰 今日台灣央行發行3496億台幣7天期定存單，較到期金額3794.5億減少298.5億，天期利率0.825%。\n🔍 定存單是央行調節市場資金的重要工具，過去因外資流入與本國企業資金需求，央行持續增發以吸收過剩流動性。近期美元升息、台幣匯率波動以及政府財政赤字壓力，促使央行在年末收縮發行，降低市場短期資金供給。\n🌐 此舉可能使銀行間拆借利率上揚，短期資金成本增加，對企業營運資金與房貸利率產生波動，同時亦顯示央行對通膨與匯率風險的警戒，投資人需留意資金配置與匯率走向。",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FYWM4YUJpTFdxdUpFang2VkgtYlRiMWprMzdnVHhVenBXV1ZPdGg5RDNGYzBKbjFWMmFlQ1hTYVB1cTR4dkNFMXVqaXpHLVRRSUZlYTM4a3JuWTFMbU84a3V3Mlpta2lHRTJFQUJoZ0NMdEpTbGZyanJtSDR5d2M?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Y0pXZklYOE9UalBDeHhkZVdUeGtFSy1Tcm0wOG1vRldLekdZal9GbmI0OVZmOHQ5YU9JZXhXUFlPaHZ2azBjcU5uNDd1MGdHRmFSMHZPVVZ0TDlGSktuc3pxbnR1ZkExQlJDUnBUR2VsY3c1S2NB0gF8QVVfeXFMTlNiRE1CMDdud3dZeDQyWXFlNUd0SUpwTFA5T3JzLW9QRjQ4UTVVUUNlby1YX05CN2laN01ta2tXNml4UTcweFV2U0ZIa053MFo3TXYxSnM0YVpIMnlXWDlzdGhlQ3JRcHpZVU1BdXNHM0JXaVJzUVRzMjQ4dg?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "菲律賓政府軍與疑似共產黨叛軍交火　4死1傷",
-      "content": "菲律賓政府軍今天上午在東明多羅省（Oriental Mindoro）與疑似共產黨游擊隊成員交火，擊斃4人，並查獲一把高火...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9927551"
-    },
-    {
-      "title": "台股上演千點雲霄飛車！投信賣超50億 最慘不是電子股竟是「它」 - 自由時報",
-      "content": "台股上演千點雲霄飛車！投信賣超50億 最慘不是電子股竟是「它」 自由時報",
+      "title": "美股收紅台股反量縮跌343點！外資賣壓驟增43%、連4賣破1,126億，38,000防線告急 - 理財周刊",
+      "content": "美股收紅台股反量縮跌343點！外資賣壓驟增43%、連4賣破1,126億，38,000防線告急 理財周刊",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NZjd5REtGVHBtT0hyTHZxTUl4STdydmJtUkdBZENJQWd0Q0hpV2xFallQaXJkWGIxMHJHaWwwUkFqZG1tYW9aNUQ5eEhpcjlmdlQ3LVMxRzM?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZM1FMeXJzZXJmckpwazNQMTU5TXVhSFl3LVJ0bHBOaXE3X0Z0TWs0dEs4MjNDRHl1UnJ0Wm5NQ0Z1WUdOQUR3TGRGQ082STFzMzc5LXlBbVVJUThFV0syeWc2cmk3ZjIxM3d1WXp3WQ?oc=5"
     },
     {
-      "title": "張忠謀最新致詞！從兩度博士考試落榜到創立台積電、揭成功背後3大關鍵",
-      "content": "張忠謀獲港科大頒工程學榮譽博士，透過預錄影片致辭回顧創業歷程。 他稱兩度博士資格考失利、後改赴希凡尼亞與德儀，1985年赴台創辦台積電。 張忠謀勉畢業生終身學習、獨立思考與誠信，強調台積電仰賴客戶信任。",
+      "title": "台灣央行：今日發行3,226.5億台幣定存單，發行餘額增26億台幣 - TradingView",
+      "content": "台灣央行：今日發行3,226.5億台幣定存單，發行餘額增26億台幣 TradingView",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaGlHUVpyckhjRzZJQWwzU3g5WHNHUXkxdl92ODFaRXJUYzFLOGo2Q08yVHVBWWxsZ2J4c0N2UnROU3E0T0MwdW1ncHlIVUZjRmdzVXA0QVQ3VzNmczBJVlRHSzY4T1RnbW0xdVpSU1RsLTJhS1JSNXVSQmM5TzQ?oc=5"
+    },
+    {
+      "title": "方舟「木頭姐」大幅調倉 減碼輝達480萬美元 加碼特斯拉與火箭實驗室",
+      "content": "ARK Invest周二拋售輝達，套現約480萬美元，並加碼特斯拉8,154股與火箭實驗室42,297股。 輝達面臨治理與監管風暴，含財報「重大缺陷」、10-Q延遲申報及美司法部涉25億美元晶片轉運案。 特斯拉股價重挫10.4%後，ARK趁回檔買進；火箭實驗室則獲NASA最高3,680萬美元合約。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6684208"
+      "link": "https://news.cnyes.com/news/id/6685874"
     },
     {
-      "title": "《台股盤後》量縮收漲90點、日K翻紅，39K得而復失-新聞內容-基金 - MoneyDJ",
-      "content": "《台股盤後》量縮收漲90點、日K翻紅，39K得而復失-新聞內容-基金 MoneyDJ",
+      "title": "台塑化推動全台首座CBF產出SRF 每日處理雲林150噸生活垃圾",
+      "content": "台塑化攜雲林縣推SRF資源化，麥寮六輕日處理150噸生活垃圾。 新輸送系統投逾4億元、去年底啟用，SRF處理量由100噸升至600噸。 累計取代近4.9萬噸煤、減少6.7萬噸碳排，並強調870℃以上燃燒抑制戴奧辛。",
       "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbm84MHFaUHhKVjVwV3I5aDFpQzhZcnpqdHRRUm9OeEJkRjd0YTFFUHhES2ZRWEJfX0FvOFhBcHJEcFE5U1A0WkZOUXJDa3BuQTdBU0tGaXppaExTVHlyM2ZqLXVESmxzMksyQkJrRThyaHF3XzY1aTNZN1BEWV9JdTREOEtWRkhNd0kzZE1FSXM?oc=5"
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6685949"
     },
     {
-      "title": "台灣經濟突飛 許勝雄為今年題字「韌」：現是傳產淬鍊期 - 自由時報",
-      "content": "台灣經濟突飛 許勝雄為今年題字「韌」：現是傳產淬鍊期 自由時報",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oZlNtZFJkeWxZOU5rQUZhQXU5V0pBellMY1pRZjVYMVVHQ2pZQ3pCaTVseDF4eGpCdmVDaW1YTjZnM0p6TGt5dG5fT3R5aldMeVJPeERxMDM?oc=5"
-    },
-    {
-      "title": "越南北部冬季異常暖熱 刷新65年來12月最高溫",
-      "content": "受超級聖嬰與西部低氣壓影響，越南北部冬季中期遭遇反常熱浪。河內最高溫達攝氏34.3度，較往年12月均溫22度高出逾10度...",
+      "title": "星馬加強空中交通連結　推新加坡吉隆坡航線彈性改簽",
+      "content": "新加坡航空、馬來西亞航空加強雙方航線銜接，未來往返新加坡和吉隆坡、符合條件的旅客，最快明年初可彈性改簽，改搭兩家航空較早...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9927502"
+      "link": "https://money.udn.com/money/story/5599/9929831"
     },
     {
-      "title": "紐時告馬斯克SpaceXSI　未經授權用新聞內容訓練AI",
-      "content": "「紐約時報」今天向美國舊金山聯邦法院提起訴訟，指控馬斯克（ElonMusk）旗下的SpaceXSI公司，未經許可擅自使用...",
+      "title": "台股又跌343點！科技股被錯殺？郭哲榮揭「驚人數據」 再點名11檔潛力股 - Yahoo新聞",
+      "content": "台股又跌343點！科技股被錯殺？郭哲榮揭「驚人數據」 再點名11檔潛力股 Yahoo新聞",
       "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9927500"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOck52SnVvNk9xNEtNVkdTY2Y3RXY4YVA5VVk1dmZjazlSbFZrQU5NeWdZZUpNSXJMMDNCV1llVngzaG5xbnVSWUpmRU9wTUdzTzR6ZkVlQV9iMHhzLU1BbDFZZm9JbVJGdTBGWjViWWRwTEhBaGVkcGpRcVh0a2xGR0F6MlFSOWVJZm14SlV1S2Nzb3lDSVJHWHV1allLMi1jOE1BZ19QWnBTVmFQeVVrem54cDlhLVpxczhvbEJzTFRHMzUzaDFocldibzFqaExEODJXQ01NTG5QUlV6dVNHOHNjdUtORWZPOXQ0WVZYREY2Q2xZb2NUTjRTWFZWenBJbmVqYnl5OHluRnEtQml4alZRQ3Mxd29pR3RzM2lhakROSllFeE1qSFowd0lTcVRMQnhWdXRoYS1jc1BYU0JzWGVtWFo5aGVuV25XeHN5eU5DUEFpRTN0T3M1LVczNmUxcC0zWlE1NXRvRE9FWkpDMS1CRXZIaHo4SUhIQkpqSm9teWZIajB2RWRaT1BPcV8ybE1kZElGZw?oc=5"
     },
     {
-      "title": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space - CNBC",
-      "content": "Why Voyager CEO Dylan Taylor left a successful real estate career to pursue space CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnBURlZKSXUxSEpUazhQWmFTTEZnMkVUdlIwUlEzU0FnVVRyRUlpeHhTSC01M1hBS1FHdkh3dktwMHQ5eGU0MW5GWkJCY1BWSE9WbUwyeVNxaF9jQUlLUjZKN3JFSTB6QnJSR0VTVUsxRXZFbGhFUGhJUWkzZWVQdjM1Rjc5dDRMOUdLS0hGRkVxdTVCaTN0TXlqaXRhQ19qaFE?oc=5"
+      "title": "Lululemon為何失寵？新執行長認了招牌商品不再新鮮 要花兩年重振",
+      "content": "Lululemon因Cyber Five銷售趨勢轉弱下修2026財測，並稱2027年為reset year，預料要到2028年才有助營收。 全年營收估102.6-103.6億美元、年減7%至8%；明年上半年停售鞋類產品。 第3季營收年減9%至23.4億美元、同店銷售減13%；股價今年來已跌約54%。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6685601"
     },
     {
-      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows - CNBC",
-      "content": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows CNBC",
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
+      "content": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xdGxTQ3d6TzdCaEF4c3huWXJDZWoxcGd0MDhXdTRhSDZ0a1hFVzNhZ09HVjVtM0dMQXVFanZsZ0hzNExEQ2dZTTVuMWl0ZWc1djRSa2RIN3lwV1hPeWR6akxtNS10T3k1RjJWdnpjeHpJOHhxbGU0M1pYRzRtNG_SAYQBQVVfeXFMUGd2ZUh4bVprRWVOXzBXVnZGd0RmazJQVThqR2paZENIelkydV9Wc2hWcFZWT3dwc1J4Y3lOZFNXY2k2U1MwbGZYVlp3U0x2TzlsS3ZaaThUTGlPOXN4RHYtU0o5UmhqRE1UdDA5S3JRbEI1MXpKVDd5MEM4X0dsa1NWVTBH?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5"
     },
     {
-      "title": "U.S. State Department payment system hacked, shut down: NBC - CNBC",
-      "content": "U.S. State Department payment system hacked, shut down: NBC CNBC",
+      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change - CNBC",
+      "content": "Israel is one vote away from a post-Netanyahu era. Here's what could change CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaZ29tYk9pX3VMM09aYVprZWRiNEpvUzlTOUhVYUhZQjIya090M3lkajRCVFV3anlMZUs2TG9sN3dmeTFwM1YxVUppbUVRSWg3b2g3bHVQenVDUldiWGFXdlNaV3NNZ295RlVmZGFkTHFBRXg0T1N4Zk5TZHbSAYIBQVVfeXFMTXhBLXJoUEl0QXZSSWpIUWNKUHMwdFlMN3RXbG5fd0NHWFJpTUxJSzBrWnFHbEozT3VFZDBsQm85ajdUSFlpZlF3VlYxQll3UnVRM1BCdC1jSldtNDN6N0k5VUlWRFoyZTZ6djQ4VGdXRXV4bVhzdkUzSTVwc3ducDlGdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUklpbGpjZXJLeXp6TElTcDBkai1YN19XRzQ2UkQ2ODltakxMSnRrMFRVNmVxNFljNjFTM1FOQVBJWnJvN1pSemF6RkxMU2NNOUpjNUJfRHVSQVlxbjJsOXoyVjA1NmdnZFZKTFY0em5IUzZEbnc2cnVn0gF_QVVfeXFMTU9fbGRWQmJFdkx0aTRySjY0Rmk2OGxsbERVNTJmLXdZeGlNOXBrVGpEeEVRcnV6RzFQZl8ydFRwdUVlOEdFelJPOXBmc0xDaDY3Tk9WNkRuYWtfSEdZUm50YUczSG0zQ2Uxb1ZvZ05qN0d5MlVvLUNpRkprZ0NNSQ?oc=5"
+    },
+    {
+      "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside - CNBC",
+      "content": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sX1NXTFlsRThnek13M18zeU5OYVZiN2h5RXRkZEZIb2I1UVZ5OTJpYTF5dTJsM3d0OHhJbm5WdF96dndJSUhkbkpJRTdaWWZWeS1IbFpVWGs4amI4U2FkdGVsRzk3VWk4WWtYcjZrT1I?oc=5"
     }
   ]
 }
