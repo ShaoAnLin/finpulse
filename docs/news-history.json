@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Treasury yields are little changed after Fed hike as traders await inflation data - CNBC",
+          "feature": "美聯儲升息後公債殖利率持平，市場聚焦通膨數據\n📰 美國聯準會在12月會議上 unanimously 提升基準利率0.25%，區間調至4.00%~4.25%。升息後，2年、10年期美國國債殖利率僅微幅波動，基本維持在前一交易日水平，投資人暫時未見大幅拋售，市場焦點轉向本週即將公布的核心CPI與PCE 數據。\n🔍 近半年以來，美聯儲已連續加息七次，為抑制高通膨而採取鷹派路線。上一次加息後，殖利率曾快速上揚，導致債券價格下跌。此次升息後，因市場已提前將利率上行價格納入，且投資人預期通膨已見緩解，故殖利率變動幅度有限。與此同時，聯儲將2027年底的預期基金利率上調至4.6%，暗示未來仍可能持續加息或維持高位。\n🌐 影響面向多元：債市穩定有助於降低企業與政府的融資成本，對台灣企業的美元債務還本付息壓力減輕；但若通膨數據仍高於預期，市場可能再度調升殖利率，推高台幣匯率波動，影響出口競爭力。投資人則需關注美國通膨走勢，決策債券與股市配置；同時，金融機構應檢視利率敏感資產的風險敞口，以因應可能的利率波動。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "輝達財報11大未爆彈驚見台灣！經部急回應：擴大管制先進晶片",
+          "feature": "「輝達台灣晶片出口疑違規」美國財報揭未爆彈，經部急擬擴大管制\n📰 發生什麼事：NVIDIA在10日補交10‑Q季報，首次披露因向台灣某客戶出貨受管制AI晶片，可能違反美國出口規範，面臨巨額罰款。經濟部表示已與公司聯繫，並正研議將先進晶片與伺服器納入更嚴格的出口管制。\n🔍 背景與來龍去脈：美國自2022年起加強對高階AI晶片的出口限制，與台灣建立資訊共享機制。近月多起疑似轉運案已進入司法調查，輝達也因新加坡Megaspeed案受審。此次台灣客戶涉案的是未具名的AI伺服器供應商，屬於「reasonably possible」的違規風險，促使經部提出四點回應並擴大管制範圍。\n🌐 影響：若罰款確定，台灣AI伺服器產業供應鏈可能出現斷層，相關廠商如技嘉、鴻海股價受壓。市場上對晶片出口審查更嚴格，企業需加強盡職調查，否則面臨合規風險。對一般民眾，AI相關服務價格或上升，且台灣在全球AI生態的角色可能受限。",
+          "source": "CnYes",
+          "link": "https://news.cnyes.com/news/id/6675581"
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "featured": [
         {
@@ -104,25 +123,6 @@
           "feature": "美國國會將嚴控中國AI晶片納入國防法案，台灣半導體或受波及\n📰 發生什麼事：美國參議院銀行委員會主席Tim Scott同意將AI Overwatch Act、Chip Security Act、MATCH Act三項限制先進AI晶片出口至中國的條款，納入必過的國防授權法案，使對華晶片禁令更趨嚴格。\n🔍 背景與來龍去脈：自2022年美國啟動「先進半導體出口管制」後，持續擔憂高階AI晶片助長北京軍事能力。三法案分別針對AI模型監控、晶片安全供應鏈及「軍事應用技術」審查，於參議院版本合併於防務授權法。近期Nvidia執行長黃仁勳於國會聽證會被問及晶片流向中國，凸顯美國對供應鏈透明度的要求。\n🌐 影響：台灣的晶圓代工與封測業者將面臨美方更嚴的客戶審查，可能影響與中國大陸的訂單及營收，同時刺激業者加速技術分層與出口多元化。市場上相關股價短線承壓，投資人亦關注政策對供應鏈安全與國際合作的長期走向。",
           "source": "UDN Money",
           "link": "https://money.udn.com/money/story/5599/9920322"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "featured": [
-        {
-          "category": "international",
-          "title": "China stock interventions face diminishing returns - Breakingviews",
-          "feature": "中國央企「國家隊」救市成效遞減，市場信心受挑戰\n📰 發生什麼事: 北京再次動用「國家隊」大手筆買入藍籌股，當天滬指上漲約0.8%，但官員承認干預成本上升，且過去三個月干預力度已見效減弱。\n🔍 背景與來龍去脈: 2024 年底起，為應對經濟放緩與人民幣貶值，中國將15兆美元的股票市場定位為宏觀政策核心，成立「國家隊」包括大型國有證券公司與基金。早期大規模買入在2024年春季成功止跌，但隨著市場結構性問題（高杠桿、企業盈利下滑）未改善，干預效果呈遞減曲線。近期監管加碼、資金流向更偏好債券，也削弱了股市扶持空間。\n🌐 影響: 1) 海外資金對中國A股的配置風險上升，可能撤回已持有的ETF；2) 台灣投資人持有的中國相關ETF或ADR將面臨波動，短線可能受跌；3) 產業鏈供應商因中國需求不確定性增高，出口訂單可能放緩；4) 政策信號顯示未來中國將更倚重債券與基建，台灣企業可關注相關投資機會。",
-          "source": "Reuters Business",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQXUxaE1SUXVVQnNTbmJ1V0lERHlsMnI0VDhvWEQ3bXBXeGdYQzFuMEVhZDRSUHgzWTdtTTRJR0RubEhBQXRuSFljYlQ4TU1HSTlEX3RZMnp4d08yZDNOMmx5Uy1qczhaWkV5QWVaUjE1UDJIRlBWUFk0NTA3WUd6aERQOTlDYktTTGM0Zm9nT3dMMGpKekpSbHNEWFd5RTNDOHlHeGlrWnBRZFdXRXBmRF9lai1ybkE?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "輝達晶片外流案燒進內閣！參院揚言強制作證 盧特尼克改口同意閉門受詢",
-          "feature": "（標題行）輝達先進晶片外流案升上白宮，商務部長盧特尼克同意接受參院閉門問詢\n📰 發生什麼事\n美國商務部長盧特尼克宣布，於12月17日向參議院銀行委員會作閉門問詢，說明商務部對輝達（NVIDIA）高階AI晶片出口的監管，以及疑似被轉運至中國的「Megaspeed」案件，並將製作逐字紀錄。\n🔍 背景與來龍去脈\n自2023年美國加強對先進半導體的出口管制，輝達的H100等晶片被列入「實體清單」。近期有情報顯示，部分晶片透過第三國再出口至中國，違反禁令。Megaspeed案涉及四個聯邦機構建議列入黑名單，但最終決策權仍屬商務部，引發議會質疑其執行力度。\n🌐 影響\n若調查證實外流，可能促使美國進一步收緊出口審查，影響全球AI晶片供應鏈，台灣的晶圓代工與相關上游設備廠商將面臨訂單波動與合規成本上升；同時，市場對美國半導體政策的不確定性加劇，股價波動與投資人情緒受牽連。",
-          "source": "CnYes",
-          "link": "https://news.cnyes.com/news/id/6678718"
         }
       ]
     }

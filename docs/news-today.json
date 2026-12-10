@@ -1,84 +1,91 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "featured": [
     {
       "category": "international",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race - CNBC",
-      "feature": "Nvidia掌舵人黃仁勳成焦點，映照美中科技競賽的深層變局\n📰 發生什麼事：近期在美國參議院聽證會上，黃仁勳被指涉與中國間諜與性醜聞，並因而暫時被撤職，隨後公司恢復其CEO職位。媒體稱此為「Jensen Huang spotlight」，同時指出背後是美中在人工智慧與半導體領域的激烈競爭。\n🔍 背景與來龍去脈：自2019至2024年，中國在產業政策上投入超過5兆美元，遠高於美國，旨在打造本土AI晶片與供應鏈。美國缺乏統一產業策略，依賅個別法案限制對華技術出口，卻未同步扶植本土供應。Nvidia作為全球GPU領導者，其對華銷售占比高，成為兩國政策碰撞焦點。近期醜聞被業界與政界利用，重新聚焦美國對AI主導權的焦慮。\n🌐 影響：短期內，Nvidia股價波動，供應鏈不確定性升高，台灣晶圓代工可能受出貨調整衝擊；長期看，美國若加碼限制，將加速中國自研替代，同時刺激台灣企業在美國市場布局與技術升級。一般投資人需關注半導體ETF與AI相關股票的政策風險。",
+      "title": "Treasury yields are little changed after Fed hike as traders await inflation data - CNBC",
+      "feature": "美聯儲升息後公債殖利率持平，市場聚焦通膨數據\n📰 美國聯準會在12月會議上 unanimously 提升基準利率0.25%，區間調至4.00%~4.25%。升息後，2年、10年期美國國債殖利率僅微幅波動，基本維持在前一交易日水平，投資人暫時未見大幅拋售，市場焦點轉向本週即將公布的核心CPI與PCE 數據。\n🔍 近半年以來，美聯儲已連續加息七次，為抑制高通膨而採取鷹派路線。上一次加息後，殖利率曾快速上揚，導致債券價格下跌。此次升息後，因市場已提前將利率上行價格納入，且投資人預期通膨已見緩解，故殖利率變動幅度有限。與此同時，聯儲將2027年底的預期基金利率上調至4.6%，暗示未來仍可能持續加息或維持高位。\n🌐 影響面向多元：債市穩定有助於降低企業與政府的融資成本，對台灣企業的美元債務還本付息壓力減輕；但若通膨數據仍高於預期，市場可能再度調升殖利率，推高台幣匯率波動，影響出口競爭力。投資人則需關注美國通膨走勢，決策債券與股市配置；同時，金融機構應檢視利率敏感資產的風險敞口，以因應可能的利率波動。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3Y0pXZklYOE9UalBDeHhkZVdUeGtFSy1Tcm0wOG1vRldLekdZal9GbmI0OVZmOHQ5YU9JZXhXUFlPaHZ2azBjcU5uNDd1MGdHRmFSMHZPVVZ0TDlGSktuc3pxbnR1ZkExQlJDUnBUR2VsY3c1S2NB0gF8QVVfeXFMTlNiRE1CMDdud3dZeDQyWXFlNUd0SUpwTFA5T3JzLW9QRjQ4UTVVUUNlby1YX05CN2laN01ta2tXNml4UTcweFV2U0ZIa053MFo3TXYxSnM0YVpIMnlXWDlzdGhlQ3JRcHpZVU1BdXNHM0JXaVJzUVRzMjQ4dg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5"
+    },
+    {
+      "category": "taiwan",
+      "title": "輝達財報11大未爆彈驚見台灣！經部急回應：擴大管制先進晶片",
+      "feature": "「輝達台灣晶片出口疑違規」美國財報揭未爆彈，經部急擬擴大管制\n📰 發生什麼事：NVIDIA在10日補交10‑Q季報，首次披露因向台灣某客戶出貨受管制AI晶片，可能違反美國出口規範，面臨巨額罰款。經濟部表示已與公司聯繫，並正研議將先進晶片與伺服器納入更嚴格的出口管制。\n🔍 背景與來龍去脈：美國自2022年起加強對高階AI晶片的出口限制，與台灣建立資訊共享機制。近月多起疑似轉運案已進入司法調查，輝達也因新加坡Megaspeed案受審。此次台灣客戶涉案的是未具名的AI伺服器供應商，屬於「reasonably possible」的違規風險，促使經部提出四點回應並擴大管制範圍。\n🌐 影響：若罰款確定，台灣AI伺服器產業供應鏈可能出現斷層，相關廠商如技嘉、鴻海股價受壓。市場上對晶片出口審查更嚴格，企業需加強盡職調查，否則面臨合規風險。對一般民眾，AI相關服務價格或上升，且台灣在全球AI生態的角色可能受限。",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6675581"
     }
   ],
   "candidates": [
     {
-      "title": "美股收紅台股反量縮跌343點！外資賣壓驟增43%、連4賣破1,126億，38,000防線告急 - 理財周刊",
-      "content": "美股收紅台股反量縮跌343點！外資賣壓驟增43%、連4賣破1,126億，38,000防線告急 理財周刊",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZM1FMeXJzZXJmckpwazNQMTU5TXVhSFl3LVJ0bHBOaXE3X0Z0TWs0dEs4MjNDRHl1UnJ0Wm5NQ0Z1WUdOQUR3TGRGQ082STFzMzc5LXlBbVVJUThFV0syeWc2cmk3ZjIxM3d1WXp3WQ?oc=5"
-    },
-    {
-      "title": "台灣央行：今日發行3,226.5億台幣定存單，發行餘額增26億台幣 - TradingView",
-      "content": "台灣央行：今日發行3,226.5億台幣定存單，發行餘額增26億台幣 TradingView",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RaGlHUVpyckhjRzZJQWwzU3g5WHNHUXkxdl92ODFaRXJUYzFLOGo2Q08yVHVBWWxsZ2J4c0N2UnROU3E0T0MwdW1ncHlIVUZjRmdzVXA0QVQ3VzNmczBJVlRHSzY4T1RnbW0xdVpSU1RsLTJhS1JSNXVSQmM5TzQ?oc=5"
-    },
-    {
-      "title": "方舟「木頭姐」大幅調倉 減碼輝達480萬美元 加碼特斯拉與火箭實驗室",
-      "content": "ARK Invest周二拋售輝達，套現約480萬美元，並加碼特斯拉8,154股與火箭實驗室42,297股。 輝達面臨治理與監管風暴，含財報「重大缺陷」、10-Q延遲申報及美司法部涉25億美元晶片轉運案。 特斯拉股價重挫10.4%後，ARK趁回檔買進；火箭實驗室則獲NASA最高3,680萬美元合約。",
+      "title": "台塑：為擴展業務需求向台朔重工購置設備 預計斥資3.57億元",
+      "content": "塑化廠台塑(1301-TW)今(10)日下午舉行重訊記者會，台塑表示，台塑為了擴展業務需求，向關係人台朔重工股份有限公司，購置一批生產設備，總價約為3.57億元，主要包括麥寮廠區MMA廠興建工程等相關設備，此次購置金額億元已達2.42億元，經過審議委員會、董事會通過，剩餘約1.15億元將在明(202",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6685874"
+      "link": "https://news.cnyes.com/news/id/6687370"
     },
     {
-      "title": "台塑化推動全台首座CBF產出SRF 每日處理雲林150噸生活垃圾",
-      "content": "台塑化攜雲林縣推SRF資源化，麥寮六輕日處理150噸生活垃圾。 新輸送系統投逾4億元、去年底啟用，SRF處理量由100噸升至600噸。 累計取代近4.9萬噸煤、減少6.7萬噸碳排，並強調870℃以上燃燒抑制戴奧辛。",
+      "title": "亞馬遜再戰隨身裝置！Alexa 明年走出家門 智慧眼鏡也有戲",
+      "content": "亞馬遜計劃自2027年起推多款行動AI裝置，讓Alexa從居家語音助理升級為隨身AI代理。 Panos Panay稱將探索口袋型裝置，未證實手機但暗示智慧眼鏡；2027至2029年Alexa將更主動。 Alexa+帶動對話量增2至3倍、購物量增3倍；但記憶體短缺推升成本，亞馬遜已重設計部分產品。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6685949"
+      "link": "https://news.cnyes.com/news/id/6689201"
     },
     {
-      "title": "星馬加強空中交通連結　推新加坡吉隆坡航線彈性改簽",
-      "content": "新加坡航空、馬來西亞航空加強雙方航線銜接，未來往返新加坡和吉隆坡、符合條件的旅客，最快明年初可彈性改簽，改搭兩家航空較早...",
+      "title": "土耳其央行維持指標利率在36%不變，符合預期 - TradingView",
+      "content": "土耳其央行維持指標利率在36%不變，符合預期 TradingView",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE15dEE5d293SDZUeHdQcHpCYTl5cEJ0Rjl4T05Pb1oyVEVFN0NSNnJ0ZlJHc190Ni1FeDR4NVQza2Z1Q3RIaExHaFZvRmZUdGZ2UnBQMFpJa0tKUGdfQnVLVm9lZloxZ3p4U1JSNmg4cFRqMWpZTWxJ?oc=5"
+    },
+    {
+      "title": "南韓軍方：北韓連續兩天發射多枚短程彈道飛彈",
+      "content": "南韓軍方表示，北韓今天連續第二天發射多枚短程彈道飛彈。華府與首爾官員數小時前剛發表聲明，重申雙方致力於實現北韓無核化的承...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9929831"
+      "link": "https://money.udn.com/money/story/5599/9932798"
     },
     {
-      "title": "台股又跌343點！科技股被錯殺？郭哲榮揭「驚人數據」 再點名11檔潛力股 - Yahoo新聞",
-      "content": "台股又跌343點！科技股被錯殺？郭哲榮揭「驚人數據」 再點名11檔潛力股 Yahoo新聞",
+      "title": "英國央行找來各大金融機構CEO推動四大韌性工作，AI資安威脅和密碼敏捷性都是重點 - iThome",
+      "content": "英國央行找來各大金融機構CEO推動四大韌性工作，AI資安威脅和密碼敏捷性都是重點 iThome",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOck52SnVvNk9xNEtNVkdTY2Y3RXY4YVA5VVk1dmZjazlSbFZrQU5NeWdZZUpNSXJMMDNCV1llVngzaG5xbnVSWUpmRU9wTUdzTzR6ZkVlQV9iMHhzLU1BbDFZZm9JbVJGdTBGWjViWWRwTEhBaGVkcGpRcVh0a2xGR0F6MlFSOWVJZm14SlV1S2Nzb3lDSVJHWHV1allLMi1jOE1BZ19QWnBTVmFQeVVrem54cDlhLVpxczhvbEJzTFRHMzUzaDFocldibzFqaExEODJXQ01NTG5QUlV6dVNHOHNjdUtORWZPOXQ0WVZYREY2Q2xZb2NUTjRTWFZWenBJbmVqYnl5OHluRnEtQml4alZRQ3Mxd29pR3RzM2lhakROSllFeE1qSFowd0lTcVRMQnhWdXRoYS1jc1BYU0JzWGVtWFo5aGVuV25XeHN5eU5DUEFpRTN0T3M1LVczNmUxcC0zWlE1NXRvRE9FWkpDMS1CRXZIaHo4SUhIQkpqSm9teWZIajB2RWRaT1BPcV8ybE1kZElGZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wWlJYeG04UUp1XzUxbzY0d1NhcVoxTjBFMHR6LXpmYjdsdFdNVDZoendMQzZCQlBfOGItcEZObmVJbzU3OUdaRXlBUnJtdw?oc=5"
     },
     {
-      "title": "Lululemon為何失寵？新執行長認了招牌商品不再新鮮 要花兩年重振",
-      "content": "Lululemon因Cyber Five銷售趨勢轉弱下修2026財測，並稱2027年為reset year，預料要到2028年才有助營收。 全年營收估102.6-103.6億美元、年減7%至8%；明年上半年停售鞋類產品。 第3季營收年減9%至23.4億美元、同店銷售減13%；股價今年來已跌約54%。",
+      "title": "AI與晶片需求推動 日本大型製造業景氣連兩季樂觀",
+      "content": "日本2026年第4季大型企業BSI為+5.3，連2季正值，AI與資料中心半導體需求帶動信心回升。 大型製造業BSI+7.5、非製造業+4.3；生產用機械、電氣機械與餐飲住宿成長。 中小企業BSI仍為-3.9，連51季負值；BoJ上修2026財年GDP至0.7%、2027財年通膨至2.6%。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6685601"
+      "link": "https://news.cnyes.com/news/id/6688402"
     },
     {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions - CNBC",
-      "content": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdVlDVFJmSWMwblZfQkFUcENjMmdNdHNac0ZOYmJrNS1ScWhyMHRhSGxKTkJGRlQyOXJaVVlXZ1YyTkd6RU5INnhPSUQ5TDJITE1DaFBCQ3dWUlEtR210OUluRExTaFV1ZHRnbHdjNNIBdEFVX3lxTE1qUGQ3MkVrOTk4aVVxVDU2b0lUM0hud3ZpeW5wbWNCRFVvUHlyWmw1d2dObE8xQU9kb19KS1FNbTE2TDRnMEVPbDI2Q3dqdDZELTZZVkhBR0FDQm01MmJFWWhoNTAzU3djTHN6Z3Fkbk9BNDN2?oc=5"
+      "title": "美國聯準會如預期升息1碼　亞洲股市多收漲",
+      "content": "美國聯邦準備理事會（Fed）升息1碼，並暗示2027年將進一步調高利率，投資人視此為一項正面訊號，認為聯準會有能力壓低居...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9932776"
     },
     {
-      "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change - CNBC",
-      "content": "Israel is one vote away from a post-Netanyahu era. Here's what could change CNBC",
+      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war - CNBC",
+      "content": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KUklpbGpjZXJLeXp6TElTcDBkai1YN19XRzQ2UkQ2ODltakxMSnRrMFRVNmVxNFljNjFTM1FOQVBJWnJvN1pSemF6RkxMU2NNOUpjNUJfRHVSQVlxbjJsOXoyVjA1NmdnZFZKTFY0em5IUzZEbnc2cnVn0gF_QVVfeXFMTU9fbGRWQmJFdkx0aTRySjY0Rmk2OGxsbERVNTJmLXdZeGlNOXBrVGpEeEVRcnV6RzFQZl8ydFRwdUVlOEdFelJPOXBmc0xDaDY3Tk9WNkRuYWtfSEdZUm50YUczSG0zQ2Uxb1ZvZ05qN0d5MlVvLUNpRkprZ0NNSQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRHNyYmFIcVQxcXJHbXRKT3dnV1FDUG1nbTRxajJ1RGtpVUVzRmp6djdjZlc4YTJJdHJBc19FSHVzWE0xQ2E5RHVEREUzeGltc3VMYWVxbENkLVp2QmVMRm5TTnBQbTEtVVJkMVdLR3IwazRzblc1YVRUYVRqcWRKSy130gGHAUFVX3lxTE1JbU9KVXpCZHJSYnZYbmtnR1RPSGVKdTJ6d0NEMjdPakN4dWpJRXZfV0tQbnh2T1lOaVQ1bVlGM2RTMFZNUmctczBIOTBKVVRHNTgyNTZDN3BnV2lCUFRkOUd3NVZFT3JqUWlfbnNkSUwxdGdhZUU5QUEwUTdrT1NYZ0U0UjRMcw?oc=5"
     },
     {
-      "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside - CNBC",
-      "content": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside CNBC",
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap - CNBC",
+      "content": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sX1NXTFlsRThnek13M18zeU5OYVZiN2h5RXRkZEZIb2I1UVZ5OTJpYTF5dTJsM3d0OHhJbm5WdF96dndJSUhkbkpJRTdaWWZWeS1IbFpVWGs4amI4U2FkdGVsRzk3VWk4WWtYcjZrT1I?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDYU5xV3NBM3R3Y3R4TFB3MnhVMWE3cjNBU1BXSHFQamcycVFzTnJtdk1fdUFwV2xOMUg1V0t5SzN0amtSMnAzS0k3SjYtOGZCLUFRcENWWlBfZ0g0R1QzYS1RRWk3SVVmMzZB0gFwQVVfeXFMTkJhb2xZLVllUEdDM2ZEeG9ITmd3clRDUlJrc3M5dGI5NDZRdGl1c0pCd2ZOdkpNUVVZRWZzTXQ2eXFUUkhsZ25MU2phd3hxY3VIVS1BUlk2c1FwZ3o0WkI5WjlNRGQwaEVRQk1iOVBSdw?oc=5"
+    },
+    {
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom - CNBC",
+      "content": "Gold is heading for its worst year since 2013 with market looking for a bottom CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjQ3hNd0E5cEFGckUtNzQyOGNiaWFtRjZIa3VYMDJicnZuZ3V4eWxPV29JZmtteHBUcVJpblg3cENaWDBqXzhfQWstLVVEOEh2OTE2Z183RlRFVVo5RjlqLTBXNWFtNnZkUmgwYtIBckFVX3lxTE9Fa0FmakdWVGg2THB1YlBHN0ZkeUpJeXlCVlN1Wk9Ra0QtYmNhNDk3UjZMTFhMa0tRaVMwNHJVQklOQ0RqOUE1R2ZfLThfdzZLQXdING40Q3g1T1BVQTRha2JqcjlXVzBnN2VJamExdVlKUQ?oc=5"
     }
   ]
 }
