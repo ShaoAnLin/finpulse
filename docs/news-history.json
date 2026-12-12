@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "featured": [
+        {
+          "category": "international",
+          "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+          "feature": "美國海軍封鎖伊朗石油出口，恐引發波斯灣危機升級\n📰 發生什麼事\n美國自七月重新實施海軍封鎖，阻止伊朗石油透過霍爾木茲海峽出口，已使伊朗預計本月末油收入耗盡。伊朗自十月以來加強對商船的攻擊，已擊中超過六十艘船隻，導致人員傷亡。\n🔍 背景與來龍去脈\n伊朗自2018年美國單方面退出核協議後，長期受制裁。2026年7月美國以「經濟驅逐」為名，派遣艦隊監控並扣留油輪，切斷約35億美元的收入。伊朗央行與伊斯蘭革命衛隊的金融機構相繼倒閉，國內經濟陷入通縮與失業危機。面對資金枯竭，伊朗選擇以海上攻擊回應，企圖打破封鎖並向國際社會示警。\n🌐 影響\n短期內油價因供應緊張可能再度上揚，全球市場尤其亞洲進口成本上升。台灣的能源進口成本與航運保險費或受波動，企業營運成本可能提升。區域安全風險升高，若衝突擴大，可能影響台灣在中東的能源供應鏈與外交平衡，並促使美國與盟友加強海上巡航力度。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN1BIOUNLUDBEY3R1bEdmZXhvcFF1YXhFZTFOTVhDbS1zREl0MmZsTkRaWTVmdDYwRG1COU1kTFM1bHNUSFhxeVU4SnFRRzVndnZIallrSl8tUVNCWnFLeDBmaG5Ec3hRQ3g2by1hUDYtVWpna3ZhT05yNVdtczDSAYQBQVVfeXFMT0lHTTVLalJFVlozbGNsd1ZyVndNMl91RmpkMFFGd1cySXRCSlFQZW9URGRjdlNDbGVRUTZsUkVTQ1VkZmlzdV9BV0g1T1ZWTFYxd3NJTXB3UUlZcTFaSloyWlVaQ3EzUmdrU3lIS3ZrZ0VQYWpKbEJaX0xWYkhtd1g3NHgx?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "謝金河：台股為何如此依賴黃仁勳？從蘋果到輝達供應鏈 台廠毛利率出現驚人變化 - 經濟日報",
+          "feature": "台股高度依賴黃仁勳：AI熱潮與晶圓毛利翻轉\n📰 發生什麼事：近期財經節目中，謝金河指出台股指數走勢與Nvidia CEO黃仁勳言行高度相關，從iPhone供應鏈轉向AI算繪需求，使多家台灣晶圓廠毛利率出現兩位數變化。\n🔍 背景與來龍去脈：過去十年台灣半導體以代工為主，蘋果帶動晶圓需求穩定；2023年以後，AI算繪晶片需求激增，Nvidia成為全球最大訂單來源。美國對華高端晶片出口管制迫使Nvidia加速在台採購，台廠如台積電、聯電、矽統等因高階製程與先進封測獲得高毛利。同時，黃仁勳每次在投資人會議或社群媒體的表態，都會牽動全球AI資金流向，進而影響台股。\n🌐 影響：短期內資金會持續追逐AI相關股，台股波動性上升；長期看，若美中科技戰升級或AI需求放緩，依賴單一客戶的風險亦會暴露，可能導致毛利回落與股價修正。對一般投資人而言，需留意產業集中風險與全球政策變化；對產業而言，鼓勵多元化客戶與技術布局成為關鍵。",
+          "source": "Google TW Finance",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93dUJRbUtnVGpsNUFTSUFHOFpOeHlOb1BjMUxfYlJDSzBqMzg0azVDQ2g5MUFaRUYyLVd4RG1zYkk3eWdnanVNSWZHaERvWVhkdnhIZXlkTjFMa2fSAWBBVV95cUxOUUdKZTZjMmVsa0NoYjF2dzhKSUZqVHdocUVoZlQwc1A2d1ZfWlBvZDhybGs0QUhXVDVuYkhfczFKejVmVzhqODJ1Tlg5OXg0eFF4M1ZGRUJSNTNWM2FZMDk?oc=5"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "featured": [
         {
@@ -97,25 +116,6 @@
           "feature": "韓國央行預測 4.1% 成長，Nomura 只看 2.9%——半導體熱潮能否帶動內需？\n📰 發生什麼事：2024 年底，韓國央行（BOK）公布 2025 年 GDP 成長預估 4.1%，遠高於外資券商 Nomura 只看 2.9%。兩者差距源於對半導體產業持續繁榮的判斷不同；Nomura 同時下調 Nvidia Rubin 晶片出貨預測，暗示 AI 伺服器需求可能出現波動。\n🔍 背景與來龍去脈：韓國是全球第七大半導體出口國，2023 年因 AI 需求帶動晶圓代工與記憶體出貨飆升。BOK 以此為基礎，預期出口貢獻將持續推高 GDP。相對地，Nomura 觀察到美國對高階 AI 晶片的出口管制、供應鏈瓶頸（HBM4、散熱片等）以及客戶訂單轉移至中國與台灣，使其對未來成長持保守態度。兩者的分歧也映射出過去 2020‑2022 年韓國經濟過度依賴半導體，內需弱化的教訓。\n🌐 影響：若 BOK 的高成長預測成立，韓元可能升值、資金流入股市，對台灣半導體供應鏈（尤其 TSMC）有正面需求外溢；相反，若 Nomura 判斷正確，出口成長放緩，韓國企業可能削減投資，台灣相關產業則面臨訂單波動，同時美國的技術管制也可能迫使台灣廠商加速布局自有晶片設計，提升本土產業韌性。",
           "source": "Google TW Finance",
           "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fbjc5QTZsWGxVUUdEQzNOZEVnd3hhZ3FhYldMRU1Zd0kwcFgtZUNMRDVzUEY5Z0FYRGk3UVpkSmpySl9mbHdnNFRRelRRV3gtRlFKcy1XU1I4OFR6U09rbWJsQ01Fa21ETTAzZ2xjZnMtU2VOVzBCa2VB?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
-          "feature": "Nvidia因CEO黃仁勳醜聞與內部控管缺失，延遲提交10‑Q季報\n📰 發生什麼事\nNvidia宣布將錯過原定12月4日的Form 10‑Q提交期限，原因是董事會正調查CEO Jensen Huang與前員工及疑似中國情報人員的關係，同時前銷售副總Ajay Puri亦牽涉與Super Micro前銷售主管的交往。公司指出內部控制失效，未能適當揭露利益衝突。\n🔍 背景與來龍去脈\n2026年11月初，黃仁勳因多段婚外情被曝，其中包括與新加坡AI公司Megaspeed前高層Alice Huang的往來，後者被美方懷疑為中國間諜。美國國會隨即召開聽證，要求公司說明可能的技術外流與出口管制違規。董事會於11月8日啟動獨立調查，並於同月宣布發現財務報告內部控制重大弱點，指高層未設「最高層的語調」與未遵守衝突利益政策。此為自2006年以來首次未能即時提交10‑Q。\n🌐 影響\n短期內股價再度下跌約2%，市場對AI晶片需求的樂觀情緒受挫，相關供應鏈如Super Micro、台積電亦可能受波及。對台灣而言，若調查證實技術外流，可能導致美國對華出口管制進一步收緊，影響本地AI晶片代工與設備採購。投資人則需留意公司治理與合規風險，及可能的財務重新報告。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWTJxWEtmWnludXRFRzQxSFEtVFZXVmN0clEzTkFVRWVUVWoyajJscHEtRVdqTmVkcDNULXdaMVJTUEV6QnNnM25oLUFlSFZucTRQS0ZvZGdaS0hGNEZWOExVMG5fNU1ZTUlDNnIybWZwYlRyMWZmVEoxYnBINk1Lem83aTllbXNMdmxSWnI2T0tudnAx0gGaAUFVX3lxTE50bkU0U2VPYkNaS2p0cWVSbnQyeWh0MW9LWnY0QlFKT0NkZGxiOXhITUhXUHNjMnpCRHNrLUhYd1FzTGxzSndrSjI5dDBQSFk0c1lRMzJORk1DTm1HcGJJNlV4dkV0TDJQVWVURDktbUl0RUMyNjY3TjNfVllzVGFIU1JLUlh1VVpWcjFZQ1NTQW1vOS1ON1Jldmc?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "美股展望／費半重挫6.4% 輝達吐光復職行情 下周博通財報考驗AI信心",
-          "feature": "AI熱潮冷卻，NVIDIA季報延後引發美股大幅回檔\n📰 發生什麼事：美股12月4日收盤，納斯達克指數跌2.37%，費城半導體指數下挫6.4%。核心原因是NVIDIA（NVDA）因內部控制缺失，宣布延後提交10‑Q季報，股價即時跌逾7%。同時OpenAI最新營收未達內部目標，進一步削弱AI相關股票的市場情緒。下週美聯儲(Fed)將公布利率決策，博通(Broadcom)財報及通膨數據也同步上場，市場將檢視AI獲利能否支撐高估值。\n🔍 背景與來龍去脈：自2023年下半年AI算力需求激增，NVIDIA與OpenAI等公司股價飆升，形成所謂「AI熱潮」。然而隨著資金成本上升、供應鏈瓶頸以及美國監管機構對AI技術的審視加深，投資者開始要求更透明的財務資訊。NVIDIA在國會聽證會中未能緩解對其商業模式的疑慮，且因內控問題需重新審核季報，導致信心崩盤。OpenAI營收成長放緩則顯示AI商業化仍在探索階段，市場對未來收益預期下調。\n🌐 影響：1) 美股科技板塊大幅回檔，尤其是半導體與算力租賃公司，股價普遍下跌10%~15%。2) 投資人風險偏好下降，短期內可能出現資金向防禦性產業移轉。3) 台灣晶圓代工如台積電的ADR亦受波及，跌幅逾4%，顯示本土投資者亦感受到美國AI股震盪傳導。4) 若Fed維持升息步伐，資金成本上升將進一步壓縮AI相關企業的估值空間，企業需加速盈利轉型，才能恢復市場信任。",
-          "source": "UDN Money",
-          "link": "https://money.udn.com/money/story/123398/9921896"
         }
       ]
     }

@@ -1,84 +1,91 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "featured": [
     {
       "category": "international",
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
-      "feature": "油價大跌 4%　美國與以色列政治新局促使伊朗衝突降溫\n📰 發生什麼事：受美國眾院通過限制對伊軍事行動的決議以及以色列議會扶持前軍方首長加迪·艾森科特組成少數派政府影響，國際油價急挫。布蘭特跌3.78%至86.79美元，WTI跌3.93%至78.69美元，市場對衝突緩和的預期抬升。\n🔍 背景與來龍去脈：自3月伊朗與以色列緊張升溫，胡祿斯海峽油運受阻，使油價被地緣政治風險推高。美國中期選舉共和黨慘敗，迫使眾院以非具法律效力的決議要求國會授權對伊軍事行動，降低美方直接介入的可能性。以色列內部政局翻轉，納坦雅胡下台，艾森科特較不激進，減少對伊施壓。運費仍高於歷史水平，但預計2027年後將逐步緩和。\n🌐 影響：油價回落將直接降低台灣油品、航空與物流成本，短期內有助緩解燃油稅與通膨壓力；能源類股或承受賣壓，外資投資組合可能調整。若衝突再度升溫，油價波動風險仍在，投資人需關注美國國會與以色列政治走向及全球需求前景。",
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue - CNBC",
+      "feature": "美國海軍封鎖伊朗石油出口，恐引發波斯灣危機升級\n📰 發生什麼事\n美國自七月重新實施海軍封鎖，阻止伊朗石油透過霍爾木茲海峽出口，已使伊朗預計本月末油收入耗盡。伊朗自十月以來加強對商船的攻擊，已擊中超過六十艘船隻，導致人員傷亡。\n🔍 背景與來龍去脈\n伊朗自2018年美國單方面退出核協議後，長期受制裁。2026年7月美國以「經濟驅逐」為名，派遣艦隊監控並扣留油輪，切斷約35億美元的收入。伊朗央行與伊斯蘭革命衛隊的金融機構相繼倒閉，國內經濟陷入通縮與失業危機。面對資金枯竭，伊朗選擇以海上攻擊回應，企圖打破封鎖並向國際社會示警。\n🌐 影響\n短期內油價因供應緊張可能再度上揚，全球市場尤其亞洲進口成本上升。台灣的能源進口成本與航運保險費或受波動，企業營運成本可能提升。區域安全風險升高，若衝突擴大，可能影響台灣在中東的能源供應鏈與外交平衡，並促使美國與盟友加強海上巡航力度。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RN1BIOUNLUDBEY3R1bEdmZXhvcFF1YXhFZTFOTVhDbS1zREl0MmZsTkRaWTVmdDYwRG1COU1kTFM1bHNUSFhxeVU4SnFRRzVndnZIallrSl8tUVNCWnFLeDBmaG5Ec3hRQ3g2by1hUDYtVWpna3ZhT05yNVdtczDSAYQBQVVfeXFMT0lHTTVLalJFVlozbGNsd1ZyVndNMl91RmpkMFFGd1cySXRCSlFQZW9URGRjdlNDbGVRUTZsUkVTQ1VkZmlzdV9BV0g1T1ZWTFYxd3NJTXB3UUlZcTFaSloyWlVaQ3EzUmdrU3lIS3ZrZ0VQYWpKbEJaX0xWYkhtd1g3NHgx?oc=5"
+    },
+    {
+      "category": "taiwan",
+      "title": "謝金河：台股為何如此依賴黃仁勳？從蘋果到輝達供應鏈 台廠毛利率出現驚人變化 - 經濟日報",
+      "feature": "台股高度依賴黃仁勳：AI熱潮與晶圓毛利翻轉\n📰 發生什麼事：近期財經節目中，謝金河指出台股指數走勢與Nvidia CEO黃仁勳言行高度相關，從iPhone供應鏈轉向AI算繪需求，使多家台灣晶圓廠毛利率出現兩位數變化。\n🔍 背景與來龍去脈：過去十年台灣半導體以代工為主，蘋果帶動晶圓需求穩定；2023年以後，AI算繪晶片需求激增，Nvidia成為全球最大訂單來源。美國對華高端晶片出口管制迫使Nvidia加速在台採購，台廠如台積電、聯電、矽統等因高階製程與先進封測獲得高毛利。同時，黃仁勳每次在投資人會議或社群媒體的表態，都會牽動全球AI資金流向，進而影響台股。\n🌐 影響：短期內資金會持續追逐AI相關股，台股波動性上升；長期看，若美中科技戰升級或AI需求放緩，依賴單一客戶的風險亦會暴露，可能導致毛利回落與股價修正。對一般投資人而言，需留意產業集中風險與全球政策變化；對產業而言，鼓勵多元化客戶與技術布局成為關鍵。",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93dUJRbUtnVGpsNUFTSUFHOFpOeHlOb1BjMUxfYlJDSzBqMzg0azVDQ2g5MUFaRUYyLVd4RG1zYkk3eWdnanVNSWZHaERvWVhkdnhIZXlkTjFMa2fSAWBBVV95cUxOUUdKZTZjMmVsa0NoYjF2dzhKSUZqVHdocUVoZlQwc1A2d1ZfWlBvZDhybGs0QUhXVDVuYkhfczFKejVmVzhqODJ1Tlg5OXg0eFF4M1ZGRUJSNTNWM2FZMDk?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "中國大陸汽車禁令未能在美國參議院獲得快速通過 前途未卜",
-      "content": "一項旨在快速立法，以禁止在美國進口、銷售或製造中國大陸汽車的行動周四遇挫，前途未卜。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9933711"
-    },
-    {
-      "title": "德州購入近5億美元金條 史上首度以州名義持實物、官員表示不信美元法幣",
-      "content": "【彭博】-- 德州動用緊急預備金近5億美元買進金條；該基金可供該州在預算出現缺口時動用。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9934662"
-    },
-    {
-      "title": "美伊戰爭加劇燃料短缺　伊朗再放國定假日節能",
-      "content": "在美伊戰爭加劇燃料短缺之際，伊朗今天宣布將本週六（12日）訂為國定假日，以遏止流感疫情並節省燃料。在伊朗，週六是一週的首...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9935068"
-    },
-    {
-      "title": "出海逆風令盈利前景蒙陰 空頭重新盯上比亞迪",
-      "content": "隨著比亞迪透過海外市場銷售彌補國內銷售下滑的難度越來越大，針對這家中國大陸電動汽車龍頭企業的看空押注升至六個月高點。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9933979"
-    },
-    {
-      "title": "德國百年車站陷鴿患難題 鴿糞堆積半世紀壓彎天花板",
-      "content": "剛迎來啟用120週年的德國漢堡中央車站，近日因數十年累積的鴿糞太重，導致一處天花板下沉，德國鐵路公司緊急拆除以防坍塌。這...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9935064"
-    },
-    {
-      "title": "台股狂瀉！郭哲榮嘆「要湊錢發雞排」不死心喊5萬點不變 - Yahoo股市",
-      "content": "台股狂瀉！郭哲榮嘆「要湊錢發雞排」不死心喊5萬點不變 Yahoo股市",
+      "title": "台股周線狂瀉4149點！陳嘉偉斷言「5萬點永遠看不到」：無量下跌結局就是百檔跌停 - FTNN 新聞網",
+      "content": "台股周線狂瀉4149點！陳嘉偉斷言「5萬點永遠看不到」：無量下跌結局就是百檔跌停 FTNN 新聞網",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNbE5FdjZGWC1LTXhBbGk3YjlyXy12Uko4cmV5emhxZ2xJSWNwQUFlTmJ5Rm1hZzBDSDUyU1VqMnYwdUU3QVlxWGh1NEdhaEFrT2EwYnBjQjM2Z3BISWZwZHJpckhTQzNwZVVkQmRybHVhNFNZZmhlZF9JWnRReFh5c1o1YnBnUHQyUzVYYmpnV0gxcFd2UnRPbjN0Y2RHWm45WFc3RTZ5SWFYLVc0UzdTbzR1Q0p3b0tGVXc3eGdpeXJSeEVFVktRQnozM3cwbmE1d0VPTm5IbWNZaFZnckhpa0hZVXJYVG1FSjUxVnVIa0x6M3h0eW9UVExSUWFQdk81bWxMX25pU1E1MS03VFR6NjJXTVNJTUFsdkxvaGx1ZWhzWTZlZXkwaXR1a1FTcEpHNktOVHV2NFg3al92cENfSVQ1V2dlbnM1TzE0MDIzaFBSTWt5M29RTjNNTXVtbFdhWW9RSlYyVkU?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XclZCTWlKWFNQeVJHd1lKR1JiaGdtSll4MDluZTVJalVJWHN3bGhSYVFZN2thckdieGlJN2RKUkVTeWpRNVFtNk1oRQ?oc=5"
     },
     {
-      "title": "Treasury yields slide as investors seek shelter from stock sell-off - CNBC",
-      "content": "Treasury yields slide as investors seek shelter from stock sell-off CNBC",
+      "title": "年前封關倒數！台股回檔該逃還是買？吳嘉隆親授「長短線資金配置法」：台積電供應商這樣挑，勝率最高！ - 優分析 UAnalyze",
+      "content": "年前封關倒數！台股回檔該逃還是買？吳嘉隆親授「長短線資金配置法」：台積電供應商這樣挑，勝率最高！ 優分析 UAnalyze",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tcVB6QzJJdEQyZHZQaWVrRmdYMVhvR0hHSnc4UURvTmEwSlJsem55UFBkVEVLSVdkVi1iNS1TNVVCUUx4RWM1bTNDTmthaWxfajRhbWdR?oc=5"
+    },
+    {
+      "title": "【錢鏡你家】台股連漲6季首見黑K！鍾國忠揭年底關鍵點位 失守恐盤整半年ft.盈利投資董事長 鍾國忠｜鏡週刊 - 鏡週刊Mirror Media",
+      "content": "【錢鏡你家】台股連漲6季首見黑K！鍾國忠揭年底關鍵點位 失守恐盤整半年ft.盈利投資董事長 鍾國忠｜鏡週刊 鏡週刊Mirror Media",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qQmVTQTR4VkNYcmVBY0tQczlieXViVGpCS2tmWWtUaVBjeWZQeVhYNFQwVldiNmlSekhmQm0tcTU4UElsMUlPRUVyN2dQQjhUM2JPS3lEazgyanM0eGVQWUFRY3VWWk0zM19qUg?oc=5"
+    },
+    {
+      "title": "台股失守4萬點V轉無望？阮慕驊喊長期抗戰：2027年看好ASIC成主軸 | 許恩祐 | 新聞 - 風傳媒",
+      "content": "台股失守4萬點V轉無望？阮慕驊喊長期抗戰：2027年看好ASIC成主軸 | 許恩祐 | 新聞 風傳媒",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxYTlUdU9GVGp6aXhxTnB3ZTZRdmxoS3pxMEtMbGNoaldOQ0ZNSkF0eXVGbGpyeHowRlVDYnJHZTdTWjFsbHB1a0tzVUM0dw?oc=5"
+    },
+    {
+      "title": "馬來西亞再遣返近1500名緬甸移民　回國安危引關注",
+      "content": "法新社記者目擊，遭馬來西亞經海路遣返的第2批近1500名緬甸移民已抵達母國。外界憂心，他們回到飽受戰火蹂躪的緬甸後恐遭遇...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9936495"
+    },
+    {
+      "title": "Anthropic上市後首場華爾街大考將至！高盛、摩根士丹利下週啟動評級  解禁潮成股價變數",
+      "content": "Anthropic上市後估值迎首場考驗，高盛、摩根士丹利等承銷銀行下週起將發布研究報告。 彭博彙整22個買進、4個持有、無賣出；平均目標價136美元，較週五收盤121.64美元有約12%上漲空間。 市場關注AI基建回報、獲利能力與未來一年逾20個解禁節點，首次解禁窗口在12月中旬。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6691583"
+    },
+    {
+      "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act - CNBC",
+      "content": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KSzZhZElzZkxrMW00UXNRN2hneko2eU1HeXNRR1JsR1F4OThnYjFrUzdsQlFwOGtqZjBibl9yS3ljQjVDZWROWHV2VWtIeWFGcUZGbXFGeUxLZk1oRUdadEFhTWE1em9hN1VBLWdvWdIBdEFVX3lxTFBNMGZubG1rWFNNMS04T0xHVWdMcG1MVExHSVNubVBoNDFXS253MlhPR3JrZU9HOVJoSkxuYVBzd19lN01aeF9ZbXRZV21TQnhScEY0ZlllbWVBME04OG1wckZYSkNDYkpYdlNjdS0zZ1M0bk9C?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHM0TWxCVFpIRU5jeHVySGE0ZjlnaFppWHRhRTVoYk1hbkNZWjhVZk5STm9mY1IxdEVhVklsNFdJdGVTbTRVVVMwZXJlM1h0c3hzS3ZJNHdGUDI1REdvNm1UdXZiVUphdVdRWDFtZFRfb2swSnQ3WXliWlB0cFJBZkdPY0ZUWDNSOG5GTDhvY2x5OGRK0gGaAUFVX3lxTE1VanFkV3dYMXlBUHB0Nmd5MnhITHVvd01GMEE1WDQyREpOWjRHQTA2UTh3SFNxN2xITWNqbzg2YS1jQjJSREtla2xpbHhwTk00cW9UUEd0OGNlTWRoaktuY1RIMWlELW9HcjllR0pKN25EX2F4ajZNUi1KRDFRblJ3eG5iTzcxajFRaHI3aXlkdTFkNU0yakdwX2c?oc=5"
     },
     {
-      "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-      "content": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' Yahoo Finance",
+      "title": "A pro-business mayor is shaking up France’s presidential race - CNBC",
+      "content": "A pro-business mayor is shaking up France’s presidential race CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN1NhTmlUcHd3ZFBSeTdyR3JWTmJmTVktTUJpcnhlRDFmUTRBT1BleFFUcHhkZGt5ZEJaV05Tby1sVGduSzhRUWtOeVdwNEFqVk1TWnFnTEY4RnRHOS1jelZ0Nm1JMS1kT1VwQXVYRlZrazI0T1VYNEhGaDc0TmwtQ3VoVVRkTmc4SUV4bFowVdIBlAFBVV95cUxNdWY0UGxiN1hCenZEd3J6M1ktMzU1ajlsSzR2TFc1eWJFMVBvSTJPX2xiNUljSXYtV05OamQ5TmZaSTVBeWNPLVRGaWx1cDl1ZWhzTm1WYThScUdjNC1CRTJPeW5pNTZNY2p0bFJPNXE1Rk1tTUhWcnlXMl9MMXAwTkxsUDhheXpsQWRCMWFYdzM1WHNq?oc=5"
+    },
+    {
+      "title": "What to Look Out for in Economic Data This Week - Yahoo Finance",
+      "content": "What to Look Out for in Economic Data This Week Yahoo Finance",
       "category": "international",
       "source": "Reuters Business",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbjJ1bTliMkNhTktGaFdRaHE5eU45eEsxUGc4RWxfd05KRGpKNUZ3WHNQdldheXFRU3Uxbkp0UGkwbHlkUkprUk1JbzhoNG1JSVhfMDFuUUhSR3kyQUhwanRBd0FPWU1XQ0ZhQmxPaVQydndFT0pKTGtncXFDNDNNYzhFOXFwX2d2N0xadUtZeERoN2ExUU5lNkNHWFhaZElXOEE3T3ppa1FFQ2R5NUVqTVNoWEMxOXk0eTJJbUp5dl9xMmxQODg3d0hoR2hHWGFlZGlwNTI0UmVaU2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMUp1bXdJSzlMUndpYXlhT2VEeElsM3RvWVk1U3BvY1liRF9iOWNja2dYM0kxSUR0dlV5bDdNTWIxb2lHeVRXS1djUUgzLVZScVhuWWJVejhLd056ZzNBMlZIb1NrUWk5bnZaVVZnZzFOV0E4bk1nT1JzaEJJWFNhNFNIN1N1TDBkWXRQdU9LNA?oc=5"
     },
     {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
-      "content": "Indian investors pull out from domestic stock market as foreign capital makes record comeback CNBC",
+      "title": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX - CNBC",
+      "content": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5"
-    },
-    {
-      "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
-      "content": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sSTBmUi1VNm9Td2FvMnpPSVhNWE5kR18ybDg2ZDZxMDUyeVM3eG1xYWJucHRsbFNETkN6eGRlUVRDY2FWR3VUWnc2VTh3dExKSmxsN0xrSmJnazhkZUJaTnhlN1FjOEZYMWx5V3M0Zm1nalp0NUhma9IBfkFVX3lxTFBNcG5zcUFFWVRVUTJrdnJQR0FQOE5rVWE4cllaRUs2TzJSOEwydFczTk9ORHlVWnFDNDhoNFZJdWRSNTJxdzk2ZnE4YnJ3ejZRWEFoYzcxTWs4QmpTQ0hmTnNxdXpRYWFLeVVxYXhBc3l4RG83MklndzBEMTJ1QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVEhCR2pYc25hR3FIeTVhOG84Y1FxQVdCbWRQTmt6bXFWSDEya0x2R2QtVl9jZklPa0E1cHV4Yk1heFBmQnZtX2U0Q184RHF1YnNwQ1BmZUxxcExfNHZQbzQ5UlRMMU5PMEZsNjAyODZlUVVJWWZlZXhzQ1U2NXFUaUVaTUViWjJybm1HTjRpTVl0a05SNDhqTjF3LVlTbjlKVzgwY1JCd1VfdHdCUVFLTzZmRjRFOVVWMnfSAb8BQVVfeXFMTTNSamxIN1o3TUZxTGVrOVJ6dFNBeVB6bnkwMXJ5SmRwYzhCQm5QMnBtanA2NmdNVDBsU2Q4VDlaOXFISzdWb3VSUXRtYzQtbExTZlBqT1ZIVXpIMnpIcmFJZEVWUXZxNDdwXzlhTmhwcGFMQ3ZnLTR4R2FLRU50azE2SlhxZmRlSkk2SElKMHdqcktSVExnemNKRWtHUWtEaW9WNkJJZTBPSlhDamJCbjh0UWY1UkNQUV9Mdlh0bFU?oc=5"
     }
   ]
 }
