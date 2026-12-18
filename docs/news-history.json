@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company - CNBC",
+          "feature": "Nvidia股價因貿易部長Lutnick參議院證詞跳漲，揭露AI晶片出口爭議\n📰 Nvidia在Lutnick於參議院銀行委員會就美國商務部處理新加坡公司Megaspeed出口案作證後，股價於盤前上漲近2%，收盤再度突破123美元大關，重燃市場對公司未來的信心。\n🔍 背景：自2025年6月Nvidia將Megaspeed列入內部禁售清單，因懷疑其將受限的AI晶片轉售中國。美國政府對高階半導體實施出口管制，並要求企業主動阻斷違規供應鏈。去年底，董事長曾暫時讓CEO黃仁勳辭職，後又復任，顯示內部治理動盪。Lutnick的證詞將聚焦於政府與公司何時、如何發現並處理此事，關係到黃仁勳在2027‑2028年是否仍留任。\n🌐 影響：短期內股價回彈提振投資人情緒，但若證詞揭露資訊不透明或違規處理不力，可能再觸發監管罰款與中國市場收入縮減（2026季中國營收佔比近30%）。對台灣AI芯片供應鏈而言，Nvidia政策變動可能改變本地代工與設計公司的訂單結構；同時，美元走勢與美國半導體補助政策也將間接影響台股相關標的。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "瑞銀揭示2027年七大投資悖論：AI愈進步企業未必愈賺錢 市場波動恐進一步升高",
+          "feature": "AI狂飆不等於企業暴利，2027年投資悖論揭示新風險\n📰 發生什麼事：瑞銀最新研報列出2027年AI發展的七大投資悖論，指出AI提升生產力卻不一定帶來企業獲利，基礎設施受電力與資料中心瓶頸限制，勞動市場可能出現結構性失業，財富分配更不均，且市場波動性可能上升。\n🔍 背景與來龍去脈：過去五年AI算力與模型快速升級，雲端巨頭與新創爭相爭奪資料與算力。技術成本下降讓進入門檻降低，卻同時逼迫傳統軟體、廣告等高毛利模式被侵蝕；實體資源（電力、半導體、儲能）供給未同步增長，加上各國因國安考量將供應鏈區域化，導致成本上升。資本持有者因AI創造的額外產值獲得較大回報，勞動者則面臨被取代風險，形成經濟與政治矛盾。\n🌐 影響：台灣企業若僅依賴AI提升效率，可能須以更低價格回饋市場，獲利空間被壓縮；同時電力與晶圓供應緊張會推高本地建設與營運成本，刺激相關產業投資。就業方面，AI自動化可能削減製造與服務業職位，政府需提前規劃再培訓與社會安全網。投資人則要留意資產快速貶值風險，分散持倉、加碼擁有稀缺實體資源的公司，並警惕市場因模型同質化而出現的劇烈波動。",
+          "source": "CnYes",
+          "link": "https://news.cnyes.com/news/id/6697792"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "featured": [
         {
@@ -92,18 +111,6 @@
           "feature": "台股高度依賴黃仁勳：AI熱潮與晶圓毛利翻轉\n📰 發生什麼事：近期財經節目中，謝金河指出台股指數走勢與Nvidia CEO黃仁勳言行高度相關，從iPhone供應鏈轉向AI算繪需求，使多家台灣晶圓廠毛利率出現兩位數變化。\n🔍 背景與來龍去脈：過去十年台灣半導體以代工為主，蘋果帶動晶圓需求穩定；2023年以後，AI算繪晶片需求激增，Nvidia成為全球最大訂單來源。美國對華高端晶片出口管制迫使Nvidia加速在台採購，台廠如台積電、聯電、矽統等因高階製程與先進封測獲得高毛利。同時，黃仁勳每次在投資人會議或社群媒體的表態，都會牽動全球AI資金流向，進而影響台股。\n🌐 影響：短期內資金會持續追逐AI相關股，台股波動性上升；長期看，若美中科技戰升級或AI需求放緩，依賴單一客戶的風險亦會暴露，可能導致毛利回落與股價修正。對一般投資人而言，需留意產業集中風險與全球政策變化；對產業而言，鼓勵多元化客戶與技術布局成為關鍵。",
           "source": "Google TW Finance",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93dUJRbUtnVGpsNUFTSUFHOFpOeHlOb1BjMUxfYlJDSzBqMzg0azVDQ2g5MUFaRUYyLVd4RG1zYkk3eWdnanVNSWZHaERvWVhkdnhIZXlkTjFMa2fSAWBBVV95cUxOUUdKZTZjMmVsa0NoYjF2dzhKSUZqVHdocUVoZlQwc1A2d1ZfWlBvZDhybGs0QUhXVDVuYkhfczFKejVmVzhqODJ1Tlg5OXg0eFF4M1ZGRUJSNTNWM2FZMDk?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
-          "feature": "油價大跌 4%　美國與以色列政治新局促使伊朗衝突降溫\n📰 發生什麼事：受美國眾院通過限制對伊軍事行動的決議以及以色列議會扶持前軍方首長加迪·艾森科特組成少數派政府影響，國際油價急挫。布蘭特跌3.78%至86.79美元，WTI跌3.93%至78.69美元，市場對衝突緩和的預期抬升。\n🔍 背景與來龍去脈：自3月伊朗與以色列緊張升溫，胡祿斯海峽油運受阻，使油價被地緣政治風險推高。美國中期選舉共和黨慘敗，迫使眾院以非具法律效力的決議要求國會授權對伊軍事行動，降低美方直接介入的可能性。以色列內部政局翻轉，納坦雅胡下台，艾森科特較不激進，減少對伊施壓。運費仍高於歷史水平，但預計2027年後將逐步緩和。\n🌐 影響：油價回落將直接降低台灣油品、航空與物流成本，短期內有助緩解燃油稅與通膨壓力；能源類股或承受賣壓，外資投資組合可能調整。若衝突再度升溫，油價波動風險仍在，投資人需關注美國國會與以色列政治走向及全球需求前景。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5"
         }
       ]
     }

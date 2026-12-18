@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "featured": [
     {
       "category": "international",
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan - CNBC",
-      "feature": "台州州長 Abbott 以台積電 226 億美元擴建計畫寫下政治遺產\n\n📰 發生什麼事\n台積電宣布在德州布拉索斯縣投資 226 億美元新建先進晶圓廠，首期創造 2,099 個工作機會。州政府提供約 2.6 億美元補助，包括德州企業基金、退役軍人獎金與半導體創新基金，並將此案定位為「Made in Texas」的標誌。\n\n🔍 背景與來龍去脈\n美國自 2022 年《CHIPS 法案》以來持續拉攏外資，欲建立本土高階半導體供應鏈，以減少對亞洲的依賴。德州早前已吸引三星投入逾 1,300 億美元，顯示其稅務優惠、豐富能源與人才基礎具競爭力。台積電創辦人張忠謀曾在德州科技公司任職，亦加深雙方聯結。此時正值美中科技競爭升溫，台積電擴產被視為美國國安與產業政策的雙贏。\n\n🌐 影響\n短期內德州半導體產值與就業將大幅提升，相關供應鏈（建築、材料、物流）亦受惠；對台灣而言，資本外流與技術人才分散成風險，同時也提升台積電全球佈局的韌性。對投資人，德州晶圓廠的落成可能推升相關股價與 ETF，亦加速美國半導體股的資金流入。對一般民眾，若供應鏈更穩，電子產品價格或有緩降空間。",
+      "title": "Nvidia shares jump after Secretary Lutnick's Senate testimony. Here's what it means for the company - CNBC",
+      "feature": "Nvidia股價因貿易部長Lutnick參議院證詞跳漲，揭露AI晶片出口爭議\n📰 Nvidia在Lutnick於參議院銀行委員會就美國商務部處理新加坡公司Megaspeed出口案作證後，股價於盤前上漲近2%，收盤再度突破123美元大關，重燃市場對公司未來的信心。\n🔍 背景：自2025年6月Nvidia將Megaspeed列入內部禁售清單，因懷疑其將受限的AI晶片轉售中國。美國政府對高階半導體實施出口管制，並要求企業主動阻斷違規供應鏈。去年底，董事長曾暫時讓CEO黃仁勳辭職，後又復任，顯示內部治理動盪。Lutnick的證詞將聚焦於政府與公司何時、如何發現並處理此事，關係到黃仁勳在2027‑2028年是否仍留任。\n🌐 影響：短期內股價回彈提振投資人情緒，但若證詞揭露資訊不透明或違規處理不力，可能再觸發監管罰款與中國市場收入縮減（2026季中國營收佔比近30%）。對台灣AI芯片供應鏈而言，Nvidia政策變動可能改變本地代工與設計公司的訂單結構；同時，美元走勢與美國半導體補助政策也將間接影響台股相關標的。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSXRySmtmYXpUcUozZjJLSkh2RVBDQ0hJX1Eza0xRUTlYSzRac3FvV0UwclUybF9ZYWowZmRiWGc4ZU1VNnZOZGhDa0otLWsyeXV2UjhEWWlIcXJjbkdvcWdCVTVkZU9OZWJxNndWeEdGWkNmUzJnU004dHNBWVJXaWxEdmJQUXQyTVNQZHJtZkxRWWtWVDBDU2tqNFJNZ1FzV1NJ0gGoAUFVX3lxTFBtWHY1eDl2andkZ0YzclQ1bHZzMGM3VV9lQnZDVi04S0tuNjJGVTc1Skk0MGlLLTNRZ2YwUFFvcFJXUVpZTVVoY0Y0MnBMSC1TLXdYTEZyOXhEWUZERkFhMHZnS2FPTU81cUtVYnAzQnd6VXE4SEZUdnRza0JlUmdHZTVFTXhjN2hSdjJwR3NlMmtqOWN0YnAybjBKelk2Q0Q5NFV1bC1zRQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSks4SnF3aTl6Y3RvWEV4VEx0WjV0ekh5NlZ1bERaenhWNnh4emV6aTFEWjVYZTd6NGI2U190Rk9qMHQ0MV9YWEQweEozSlRVLW8yQzJfYmRuZUR2ODdCaFlrWVBzdllGZ0s3TFBPek1vODdDclk0U1FHVzRrRk4tR0Y2N0NvOXBrYld5MFJXenNUWnFjVnhhWU9hZ3dsR1N2MGotRUsxN0o2ekF2QlhQMTljOUhkVUR5Q3hRSEYxOUZRbDdLeEdEWExBemVwWnNDeEZGSmtR?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "購屋族苦 央行還升息？永慶調查：房貸利率已較信用管制前升逾2.5碼 - UDN",
-      "feature": "央行可能升息，房貸利率已較信用管制前上升逾2.5碼，購屋族壓力激增\n📰 發生什麼事\n永慶調查顯示，2023 年底至 2024 年初，台灣房貸利率較 2021 年信用管制前上升約 2.5 個百分點；同時央行在 12 月 17 日的理監事會議上被市場預期將再升半碼。若升息，千萬房貸每年將增加近 8,000 元，月付額多出約 600 元。\n🔍 背景與來龍去脈\n自 2021 年起，因疫情與全球資金流動，央行先以降息刺激經濟，房貸利率隨之下降。2022 年通膨回升至 2% 以上，央行逐步收緊政策，2023 年底利率已回到 2.5% 左右。房貸餘額突破 12 兆，市場擔憂過高負債與金融穩定，故央行在通膨與成長之間考量預防性升息。永慶的調查與多家銀行的利率走勢顯示，升息對首購族與投資客的成本皆將上升。\n🌐 影響\n1. 消費者：每月還款負擔增大，約 10 杯美式咖啡的支出將被抵消，部分購屋意願下降；22% 表示將大幅降低購屋意願。 2. 房市：成交量可能放緩，二手屋與新建案價格壓力加大。 3. 金融市場：升息有助抑制通膨，但也可能加劇股市波動與債務違約風險。 4. 政策層面：政府或需檢視房貸稅收減免與住房補助，以緩解年輕世代的購屋負擔。",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5fTWFtOW1HaFJiZ2tBemUzeE40UWdDcnJJYmwtb2RSeFFMcG02NWxiRG1zYkhaYmg0ZHUtVUFWWW81dzVWWWszUkhVNEVvc1Yt0gFWQVVfeXFMT180c05iZGN6dEt5a0xmRFA5ejNFbXZHRnBnckdyX1lMYWxvYkJBZDk0LWduenJpRGg2WElVX19maE5MRF94STh6X3Z5LWRFX1hhRmdUVFE?oc=5"
+      "title": "瑞銀揭示2027年七大投資悖論：AI愈進步企業未必愈賺錢 市場波動恐進一步升高",
+      "feature": "AI狂飆不等於企業暴利，2027年投資悖論揭示新風險\n📰 發生什麼事：瑞銀最新研報列出2027年AI發展的七大投資悖論，指出AI提升生產力卻不一定帶來企業獲利，基礎設施受電力與資料中心瓶頸限制，勞動市場可能出現結構性失業，財富分配更不均，且市場波動性可能上升。\n🔍 背景與來龍去脈：過去五年AI算力與模型快速升級，雲端巨頭與新創爭相爭奪資料與算力。技術成本下降讓進入門檻降低，卻同時逼迫傳統軟體、廣告等高毛利模式被侵蝕；實體資源（電力、半導體、儲能）供給未同步增長，加上各國因國安考量將供應鏈區域化，導致成本上升。資本持有者因AI創造的額外產值獲得較大回報，勞動者則面臨被取代風險，形成經濟與政治矛盾。\n🌐 影響：台灣企業若僅依賴AI提升效率，可能須以更低價格回饋市場，獲利空間被壓縮；同時電力與晶圓供應緊張會推高本地建設與營運成本，刺激相關產業投資。就業方面，AI自動化可能削減製造與服務業職位，政府需提前規劃再培訓與社會安全網。投資人則要留意資產快速貶值風險，分散持倉、加碼擁有稀缺實體資源的公司，並警惕市場因模型同質化而出現的劇烈波動。",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6697792"
     }
   ],
   "candidates": [
     {
-      "title": "台股狂飆1433點還不能鬆懈！國安基金護盤疑雲未解彭博再揭AI市場2大風險：黃仁勳「英雄溢價」恐瓦解 - Yahoo股市",
-      "content": "台股狂飆1433點還不能鬆懈！國安基金護盤疑雲未解彭博再揭AI市場2大風險：黃仁勳「英雄溢價」恐瓦解 Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQSnJoTUt6OW81c3k1WWNUdWVjcExpekc0SzZLZS04WEgtLXM0QllKMkc1UjdzdGtDdmJaRFB6cVJVc2VNNmdna2VVVjloYTQzRU1DeTFWWk1ZLWVFZ21tNDZZTm52ZGN4Y185TVlmTGJQTklKaGlzNGl3UjZvQmwycVJnOUE1N25Yem0tX0pDN0VDeDlwOXktY0FqTjhJRHlGMy1pM3Nkd2FrS1FYUWZLYlZzYnhYOExLaGVvREN0bDQ3YTk4dGZWaXFpcEgyT0E5c3k0eVliSWx0LVctV2dhLVlHaWEtTlVOUnczT0RpbzVwTm9aSDVtbHU4cHJ4aVBGdWZKdGZyM19lQnFWY0pyQUtKUndic0VXSm5QTkxfWGQwQURFV1BZbElYcFcxN3JlOW0xcXJVMmRZM0lzQjZqMWxBRm14LUtFLWU1QkpscWI1ZjhRekVCMHhJX095RWtraVFqZ1dua2hEUElmM2VSOEo5UmVyc2U5X2xKMHNQVVhRTjdmU2s1cXhBQURRSU81cFZEVmY5dXB5S1E2OFZneUVMV0h0MXhESWl6ZjFVcktXXzhnaTNTZjFuNFFrRllOanBRSjVlQVJJUzJxc3RLc1lxR3VFSHhxeUluT01rNWdpZ1ltM0kwM3ZMb2ZGTzVwc0FDNDBpMHZRTFVpNm9nTlJGWkRZLXRhNXpwblpVUFFaaTBsazdESldR?oc=5"
-    },
-    {
-      "title": "韓國訪日遊客創新高　首度突破1000萬人次",
-      "content": "日本政府觀光局16日估計，11月訪日外國人較去年同期增加3%，達到362萬3300人次，創11月新高。儘管中國遊客持續減...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9945569"
-    },
-    {
-      "title": "全球資金擺脫AI依賴！高盛大摩等大行齊喊多日股：2027東證目標價最高看漲28%",
-      "content": "高盛、摩根士丹利、摩根大通資管看好日股，認為風險調整後報酬優於其他亞洲市場 AI交易降溫下，MSCI日本指數資訊科技僅16%，今年東證以美元計漲6%，日股更具韌性 機構估東證未來12個月上看20%至4800點；日企回購、併購與治理改革續推升評價",
+      "title": "盤中速報 - 塑膠工業類股表現疲軟，跌幅2.04%，總成交額98.43億",
+      "content": "台股今日塑膠工業類股表現疲軟，18日10:19相關指數下跌2.04%，總成交額98.43億元，大盤占比2.59%。該產業上漲家數16、下跌家數4、平盤家數0。領跌個股南亞(1303-TW)18日10:19股價下跌8.5元，報207.0元，跌幅3.94%。塑膠工業近5日下跌10.49%，集中市場加權指",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6696368"
+      "link": "https://news.cnyes.com/news/id/6697847"
     },
     {
-      "title": "「不是真的」！馬斯克否認SpaceX攜手博通開發AI晶片、找台積電代工",
-      "content": "馬斯克（Elon Musk）否認旗下SpaceX正與博通（Broadcom）合作開發自家人工智慧（AI）晶片的報導。路透稍早報導，SpaceX計劃將這款晶片交由台積電（2330）代工，可望降低對輝達（NVIDIA）的依賴。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9945545"
-    },
-    {
-      "title": "美參院通過禁售中國車法案　擬封殺至2042年",
-      "content": "美國聯邦參議院今天無異議通過一項法案，將禁止中國汽車在美國銷售，期限至少到2042年；這是數十年來最具影響力的汽車產業立...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9945543"
-    },
-    {
-      "title": "國安基金護盤滿月仍跌9%！台股千點震盪，三大壓力浮上檯面 - 草根影響力新視野",
-      "content": "國安基金護盤滿月仍跌9%！台股千點震盪，三大壓力浮上檯面 草根影響力新視野",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB5d0kwekh4dnBkNWxKMXZRbm9uWVJXTUNlYXVaODVJdmtIQTYxVXRYT3ZTdkZCRGRpNFFYT2pnMmxNMHB1Z0kwa3BR?oc=5"
-    },
-    {
-      "title": "免費短劇App暗藏木馬！手機遭遠端操控恐半夜盜轉存款 數發部、金管會示警",
-      "content": "詐團假借「免費看短劇」誘使民眾下載非官方APK檔，藉此植入木馬程式，取得手機遠端操控權限 駭客利用無障礙權限側錄網銀帳密與簡訊驗證碼，趁民眾深夜熟睡時以黑螢幕遮罩在背景盜轉存款 若遇異常應立即斷網、保留App並報警止付；平時應落實不點擊連結、不下載不明檔及不授權三原則",
+      "title": "盤中速報 - 旺矽(6223)股價殺至跌停，跌停價3745.0元，成交934張",
+      "content": "旺矽(6223-TW)18日10:17下跌415元，股價跌停報3745.0元，委買25,000張、委賣3,000張，成交934張。主要業務為半導體測試零組件加工維修製造進出口買賣。電腦及週邊設備維護買賣研發。機械及其零件之進出口買賣。旺矽(6223-TW)近5日股價下跌5.88%，櫃買市場加權指數下",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6695142"
+      "link": "https://news.cnyes.com/news/id/6697846"
     },
     {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042 - CNBC",
-      "content": "Senate passes bill banning Chinese automakers in U.S. through at least 2042 CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRy1MTnNYcXliR1M4Y0hUbTIwOVRDeXl0S2F1RTljOE1BeUhrZTAzZU9JZlQyQm9BeWhtTF9relZINVhPeF9tZ3JoLTVXd1ZGbjR3eEgwTTdXSWtCV2VGcjNRR2tUYk5hVGFRYjlFUEdMTHRjV21qVkN0QnRzb3I3bnowa1rSAYoBQVVfeXFMTnJzeGdSYWwzbVRnVHVwazNEMkJsMzVYdnA5S0RjTko3SXEwaURfalN2MmNsSVUwMnE0Rm5tOE5VR1VzTUNTbkM0QzlLOWNvRVNvQy05ZGFWaTRMX0hfT2hhd0l6a3ZRc1BfcXJJRVEyaHE0Y2dpaFZobGk0Y1JYVUJYYlRlS2pOcnBR?oc=5"
+      "title": "盤中速報 - 鈞興-KY(4571)股價拉至漲停，漲停價201.0元，成交1,623張",
+      "content": "鈞興-KY(4571-TW)18日10:17上漲18元，股價漲停報201.0元，委買2張、委賣2張，成交1,623張。主要業務為齒輪、齒輪箱、精密金屬零組件、諧波減速器、中置電機。及工業機器人等智能傳動核心零組件之研發、生產及銷售。鈞興-KY(4571-TW)近5日股價上漲4.27%，集中市場加權指",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6697845"
     },
     {
-      "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session - CNBC",
-      "content": "Thursday's big stock stories: What’s likely to move the market in the next trading session CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejdjbjJBTlhSQ1FwWGh5elAxaGctTzI1MGIwX2h6YkRtRXlzS052NkotY3c5d2hZRUowTkg5c25LQW9LYTNiVEFDQ1QwX2laN21OVEk2RUhwRFQ1MVBnVnFSNmtMT1RXeFgzNlNhaFRLYnd0VUJFYjZiTVpIdXg1YjItbDZfSnRxWkJaZnVBZFpleFhSTV91cW5wNDg?oc=5"
+      "title": "盤中速報 - 順藥(6535)股價拉至漲停，漲停價75.9元，成交200張",
+      "content": "順藥(6535-TW)18日10:16上漲6.9元，股價漲停報75.9元，委買115,000張，成交200張。主要業務為新藥開發。順藥(6535-TW)近5日股價下跌4.43%，櫃買市場加權指數下跌2.14%，短期股價無明顯表現。近5日籌碼 三大法人合計買賣超：-99 張 外資買賣超：-",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6697844"
     },
     {
-      "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it - CNBC",
-      "content": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it CNBC",
+      "title": "新冠疫苗大廠莫德納股價為何狂飆？繼黑色素瘤後 治膀胱癌露曙光",
+      "content": "莫德納（Moderna）與默沙東（Merck）聯手研發的mRNA癌症疫苗，繼證實搭配免疫療法藥物能降低黑色素瘤復發風險後，治療膀胱癌也傳出好消息。受此激勵，莫德納股價周四盤中一度飆漲28%，終場收漲9.6%至242.05美元。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/123398/9947819"
+    },
+    {
+      "title": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過22.33億美元，BETA(BETA)24小時漲幅達64%",
+      "content": "指標幣種：比特幣(BTC)現報價格45,041.12美元，24小時漲跌幅+0.34%；以太幣(ETH)現報價格1,445.56美元，24小時漲跌幅+4.01%。亮點幣種：USDC(USDC)24小時成交量達22.33億美元；比特幣(BTC)24小時成交量達13.07億美元；以太幣(ETH)24小時成",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6697843"
+    },
+    {
+      "title": "盤中速報 - 騏億鑫(7848)股價拉至漲停，漲停價233.0元，成交202張",
+      "content": "騏億鑫(7848-TW)18日10:13上漲21元，股價漲停報233.0元，委買1,000張、委賣5,000張，成交202張。主要業務為高科技廠房廠務系統相關配管設計及工程管理、廠務設備所需之材料。、零配件等製造、組裝及銷售業務。騏億鑫(7848-TW)近5日股價上漲0.95%，櫃買市場加權指數下跌",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6697840"
+    },
+    {
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session - CNBC",
+      "content": "Friday's big stock stories: What’s likely to move the market in the next trading session CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHRvRTFVRDVIN1NiN203WDZLNEhjZGtpUW1OeHBLWjJZRUVZa09xRmNmTXh1ckVMS1VoSXQyZnNDREpqbnFtRjFoT1Z1WHM5Z0FmdmIyUVAzdWRCMk1XcG5lamU3LWp0dlhlZEhyTEljZy02ckwxaHdNYXVaOTJYRm9EbGRicmJaN2pzN24tNWpRMEcwMDh0dkh6YVhuTlMwRWZXRNIBqgFBVV95cUxQMmw2WWFqQ2JnUENPc1FOcE1memtRYVlNVGxDWUdDTEE3clVpdFhCLWJzVUM2UXMtTHBIWVp1MDlvT0ZWczJMbVExdXM4N2dyY1o1cGItVzFaYld1MHFUcExqS3dCTzhEMWlwYXVOYUxsenY1QnByZklLUkQyWmdxRm92RTZwRzE2cVNBR2lweGR4Zy1ueFJfdEE0TExPYmxrM3R6VkFlc09lQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTZDMEw4MGhYYmZpcUNNTnpjd0tJVnNRUTFRTlZDZVk3TzVRQVB1OEJxUHE4RVRPMWlpSnhfZUdLUTY0T3RqT2RzSk9xb0hFQXVxb0NVR1dnTHUyS1I5bE9Yc0pxdEp4QU9NR1pVcUtwZjh1UmFMTGstekZEdjVyRTZEbzhSRjVjUG40Z0ItN3JlRVhWZXRsYXdR?oc=5"
+    },
+    {
+      "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up - CNBC",
+      "content": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5"
+    },
+    {
+      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision - CNBC",
+      "content": "Japan core inflation surges to highest in a year as markets brace for BOJ decision CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5"
     }
   ]
 }
