@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "featured": [
     {
       "category": "international",
-      "title": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next - CNBC",
-      "feature": "銀行股在連續跌勢後稍顯復甦——市場在觀望衰退與利率走向\n📰 發生什麼事：美國大型與區域銀行股在連續12天跌破20%後，於本週二止跌回升，標普銀行ETF（KBE）與XLF指數分別收復約3%與2.5%。此波回彈受惠於選擇權波動率升高，投資人開始布局看漲策略，同時季報季即將到來，提供短期支撐。\n🔍 背景與來龍去脈：自2025年美國中期選舉後，市場擔憂通膨高企、升息持續以及債券收益曲線趨平，特別是2年與10年期國債利差收窄，削弱銀行的淨利息收入；同時資安風險升溫，尤其小型銀行面臨勒索軟體攻擊威脅。2024年區域銀行危機與2025年貿易關稅衝擊留下陰影，使投資者預期衰退已被部分定價。近期波動率接近21%，創一年半高點，提供了以賣出低檔看跌期權、買入看漲期權的套利機會。\n🌐 影響：若經濟僅出現放緩而非硬著陸，銀行股仍有較大升值空間，對台灣投資者而言可視為波段機會；但若衰退真的降臨，股價跌幅已有限，主要風險轉向信用違約與資金成本上升。對一般民眾，銀行利率政策影響存款與房貸成本，收益曲線平坦可能抑制房市與企業融資，進一步影響就業與消費。",
+      "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
+      "feature": "「特朗普把美韓貿易逆差與駐韓部隊費用掛鉤，威脅撤軍」\n📰 發生什麼事：在佛羅里達的馬阿拉哥度假村，唐納德·特朗普總統向韓國總統李在明施壓，要求首爾減少對美貿易逆差並提高駐韓美軍費用，甚至暗示若未達成協議將考慮撤軍。\n🔍 背景與來龍去脈：美國長期要求盟友分攤駐外部隊成本，韓美於2019年簽訂1.52兆韓元（約11億美元）的分擔協議，仍被視為「免費」駐軍。特朗普上任後持續將貿易逆差（美對韓約90億美元）與安全費用捆綁，並以「美國優先」為旗幟爭取更有利的投資協議；韓國則承諾將防務預算提升至GDP 3.5%，以展現自衛能力。\n🌐 影響：若雙方未能快速達成新協議，可能引發區域安全不確定性，進一步影響台灣的供應鏈與半導體投資；美韓關係緊張亦可能波及全球股市，尤其是能源、船舶與半導體相關股。對台灣民眾而言，軍事與經貿的變化或帶來防務支出壓力與產業投資機會的重新布局。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3FBbnhpYWRmYWw3d1ZZY2xTZXZhdnFHZERCQ1RiOFVzWmotSG9QRzhlb1FDQ1pROThLbW9nV3NZU2hURUpuUkE3QTdNeWU4YVVnYnp0U0lwSThscHhndTJkT0JObWl6NWMxQ3ZMamxjRlhIOEVkUTJPbjk3VU9fTGxydkhoMWZ5MFY4TWhvMmdRLW04N3dGd0FhUEFrMXc1WUZua0RkUmpQbE0xZkxBZW5pSTJTVXJQM3NqYWhURFFjNFh1QUhQZkYwWUlqcU91bFE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "美新增47實體出口管制黑名單　台灣10企業2人入列",
-      "feature": "美國新增47家實體至出口管制黑名單　台灣10家企業2人被列\n📰 發生什麼事（把這則新聞說清楚）美國商務部工業暨安全局（BIS）於本週公布，將47家實體列入Entity List，其中包括10家台灣企業與2名個人，代表這些單位今後若需取得美國高階技術、零件或軟體，必須申請許可且多半會被拒絕。華運國際物流、智邦科技等皆在名單內。\n🔍 背景與來龍去脈（相關的前因後果、為什麼會發生、和過去哪些事有關）自2018年美國加碼對中國的科技封鎖以來，出口管制範圍持續擴大，尤其聚焦於半導體、人工智慧、先進製造與物流供應鏈。台灣企業因與中國客戶密切合作、或使用美國技術再出口，成為美國審查的焦點。BIS依《出口管理條例》將涉嫌違規或安全風險的實體加入黑名單，此次名單正值美國對華政策升溫、對高階製造與物流安全要求提升的時點。\n🌐 影響（對市場、對台灣一般人可能造成的多方面影響）被列管的公司短期內可能面臨關鍵零件斷供、成本上升或需改換供應商，股價受壓、投資人信心受挫；對台灣整體產業鏈而言，提醒企業加速合規與供應鏈多元化，也促使政府檢討相關配套、加強本土替代能力。一般民眾則可能感受到相關產品價格上漲或物流服務延誤的間接衝擊。",
+      "title": "美媒：AIT電文點名這家台灣公司 涉逾2億美元輝達晶片走私",
+      "feature": "美國警示台灣成晶片走私樞紐　長頴公司涉2億美元違規\n📰 發生什麼事：美國國務院在6月透過AIT電文警示台灣成先進AI晶片走私至中國的核心，點名長頴國際貿易公司涉走私超過2億美元的NVIDIA Blackwell Ultra等晶片。美國商務部於12月18日將其列入實體清單，同時制裁其他相關台灣企業與個人。\n🔍 背景與來龍去脈：自美國2024年起加強對高階AI晶片的出口限制，NVIDIA等廠商只能向特定客戶、特定用途出口。台灣因其先進代工與物流優勢，成為走私網路的轉運站。調查顯示長頴利用空殼公司、偽造最終用戶證明，將含B300晶片的伺服器先運至印尼、香港等再轉入中國，涉及至少130台設備，部分被海關截獲。美國國務院電文指出商務部執法鬆散，導致系統性走私。\n🌐 影響：美方將長頴等列入黑名單後，相關台灣企業面臨供應鏈中斷與信用危機，可能波及半導體相關產業的國際合作。對台灣整體形象及未來外資投資審慎度產生負面效應。中國則可能加速自研AI晶片，提升本土替代動機，進一步推高相關設備價格，影響全球AI算力市場。對一般民眾而言，相關產品價格上漲與供應短缺或波及雲端服務與高性能運算需求。",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9949879"
+      "link": "https://money.udn.com/money/story/5599/9951037"
     }
   ],
   "candidates": [
     {
-      "title": "紐約醫保CEO命案　犯嫌曼吉昂遭判逾35年聯邦徒刑",
-      "content": "美國聯合健康保險公司（UnitedHealthcare）執行長湯普森（BrianThompson）2024年在紐約曼哈頓...",
+      "title": "法人估2027台股4萬點有守 上半年見高點 - 自由時報",
+      "content": "法人估2027台股4萬點有守 上半年見高點 自由時報",
       "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9949880"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0waVRHdVk0aWx2aDhPckVvczZYTm1sM09uVXpEZThkNmp6T2JJeDdzazlYbWo3ZlNhUEhhTjJsMDlvMDNjQUlvejcxSVg1dzAxWWtPOFhOdHI?oc=5"
     },
     {
-      "title": "從包裹到生鮮藥品都能送　貨運自行車助布魯塞爾物流轉型",
-      "content": "布魯塞爾交通壅塞與日趨嚴格的通行限制，使傳統物流貨車在市區配送面臨高成本與空間運用難題。比利時自行車物流企業Urbike...",
+      "title": "川普阻公開淫魔檔案是為了她？梅蘭妮亞罕見動怒 要共和黨議員道歉",
+      "content": "英國廣播公司（BBC）報導，美國第一夫人梅蘭妮亞19日罕見在社群媒體發文，痛批共和黨籍聯邦眾議員馬西散布「毫無根據的謊言」，要求他公開道歉。馬西日前在毫無證據的情況下聲稱，美國總統川普之所以阻撓公開已故淫魔富豪艾普斯坦的相關檔案，是因為其中含有令梅蘭妮亞難堪的資訊。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9949853"
+      "link": "https://money.udn.com/money/story/5599/9951055"
     },
     {
-      "title": "黃仁勳復職內情　輝達致函議員揭曾諮詢美國安官員",
-      "content": "路透社取得的信函顯示，輝達董事會告訴美國聯邦參議員布克，公司重新聘任執行長黃仁勳前，總統川普政府高層官員曾向董事會保證黃...",
+      "title": "中泰寮拍板新路橋 泛亞鐵路東南亞整合恐加深對中依賴",
+      "content": "中、泰、寮三國本月初達成協議，將於2030年前完工跨湄公河新鐵路橋，打通「泛亞鐵路」關鍵咽喉。泰國雖記取寮國債務教訓，改...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9949851"
+      "link": "https://money.udn.com/money/story/5599/9951050"
     },
     {
-      "title": "川普預告古巴「戲劇性發展」　2年內政權恐變天",
-      "content": "外界盛傳美國可能會對古巴採取軍事行動之際，美國總統川普今天表示，未來2年內古巴將發生「非常戲劇性且正面的事情」",
+      "title": "普丁對盟友下手？塞爾維亞工廠爆炸16死逾1700傷 美情資指向俄羅斯",
+      "content": "紐約時報引述美國官員及一名盟國情報官員報導，塞爾維亞一家炸藥工廠12日發生大規模爆炸，造成至少16人死亡、逾1700人受傷。美國情報圈評估，這起爆炸是由俄羅斯軍事情報局（GRU）所策動。塞爾維亞向來被視為俄羅斯的盟友，但長期透過第三國暗中向烏克蘭供應武器。紐時指出，若證實爆炸是俄羅斯蓄意破壞所致，甚至可能被視為戰爭行為。克里姆林宮發言人佩斯科夫未立即回應置評，塞爾維亞官員拒絕評論。",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9949849"
+      "link": "https://money.udn.com/money/story/5599/9951049"
     },
     {
-      "title": "幫馬斯克生娃卻被Grok脫衣！St. Clair告xAI接近和解 孩子爸沒道歉還反告她告錯法院",
-      "content": "xAI與Ashley St. Clair接近和解，雙方請求紐約與德州均暫停訴訟兩周，以敲定私下協議條款。 St. Clair指控Grok影像編輯功能讓他人把她照片改成性化深偽圖；她稱向X檢舉未獲移除，反遭降觸及、撤Premium與認證。 xAI否認指控並在德州反告她違反服務條款管轄地約定。",
+      "title": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪",
+      "content": "台股近期受美科技股強彈與外部變數牽動，上演千點震盪格局。面對科技股評價調整及2027年產業展望的不確定性，投信法人對短線行情維持中性、審慎看法，預期農曆年前將呈現反彈與震盪交錯。建議投資人切忌盲目追高，應回歸獲利品質與基本面，布局以一線科技大廠為核心，並鎖定後量子密碼學(PQC)資安新商機、邊緣AI",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6699037"
+      "link": "https://news.cnyes.com/news/id/6698803"
     },
     {
-      "title": "Anthropic上市以來飆87%！股價創新高 已超越華爾街平均目標價",
-      "content": "Anthropic周五大漲12.8%至155.07美元，連六日創新高，較83美元IPO價漲87%。 周一將納入那斯達克100，且傳洽借170億美元採購輝達晶片，利多推升買盤。 華爾街平均目標價151.90美元已被超越；分析師估今年營收逾530億美元、增逾10倍。",
+      "title": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪 - 鉅亨網",
+      "content": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪 鉅亨網",
       "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6698961"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5KS19TSjMxV2Z0LUFXdkIxM1E3V2Q4cklRVno4bXBqN0t5TmtoeE9uWmtueG1sZ3YtV1A2Y29FSlFYd2UyNm9yUEtWazQ4SEk?oc=5"
     },
     {
-      "title": "分析師點出Nike一大難題：規模太大反而失去魅力",
-      "content": "《Yahoo Finance》報導，Nike(NKE-US)面臨一個重大問題：消費者似乎已不再像過去那樣渴望購買其服飾與運動鞋。 對Nike執行長Elliott Hill而言，這顯然不是好消息。上任至今已超過兩年，他一直試圖扭轉公司股價過去五年累計下跌78%的頹勢。 最新一季財報再次顯示，Hil",
+      "title": "2026財經十大風暴！AI狂潮席捲台股 千金股翻倍又腰斬、黃仁勳也陷危機 - 壹蘋新聞網",
+      "content": "2026財經十大風暴！AI狂潮席捲台股 千金股翻倍又腰斬、黃仁勳也陷危機 壹蘋新聞網",
       "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6698976"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObE1vamtXV0U0T3d3S3d3dVRycjdkdHQ4Nnd6Y3FfOHBPU091bGU5bTNqdVl4cTJzNFk5Wll0S0E3MThqYVdzM290QWZILUhPa0pJM25uX1NkZXhweTNiY2VucnY3VU4xbGFSSk00bF9fbTJqazJNUzUtaVd1bmp4ZmlB?oc=5"
     },
     {
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time - CNBC",
-      "content": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up - CNBC",
+      "content": "Vance pitches populist message to divided young conservatives as 2028 race heats up CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SLVVNMXR1blZxaUtPQmMwTkpHRThFVUo5MlllUlQ1ZVJBTDF3R2hGR2xxM1ZkNXpiV3lnT1pVQTBpNmo3UTdEVWdpb3ZLVVNGenFpRU5YWG1SRGFhY1RvWksxc1ZOSHpIekhZZE9mUdIBdEFVX3lxTE4xTVBKaFJRS3U3amRRTE1WTWFmOGdoVTB3QnpIdXI3UGdnaXp6Qk8yYndCcmRWMlNMWDR1M2NpWWJJWWNTMDJmSmtMSHRkSUpIYzBxZk85RWcxYWNpYW85al8tX0VpbV9Ka3FsRFM1RlQ5OGt3?oc=5"
     },
     {
-      "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100 - CNBC",
-      "content": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100 CNBC",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+      "content": "From market rout to rally: How we navigated Wall Street's wild week in stocks CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aN01xS05RaDVmX2M3YlR5cGdHdHA0dTZkNWFtWGpSdXJ2SC12M3hKRkhKQ1FFaGFHNVNPbGpTQjZpd2cyN2VhN195ZVVvNGhmVzhxeG1kMHo3MlFmekVtdHBNclBNZm1jTXRjYXlpUC1DajJKUFg3TnhUQQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5"
     },
     {
-      "title": "Options Action: Market averts historic setup - CNBC",
-      "content": "Options Action: Market averts historic setup CNBC",
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table - CNBC",
+      "content": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOLVgzQjZEbXk0R05ZZ3JmWVBDak42aDVOdU42VUFjdnVCM1lOczVocjRMaHY0ekpsX3locjlhLXNGZjlOOEEteFotd2FqS08xWFd4eEVGTEZvOHlvVVpLRXFXdDBncmlCQ2J2dEJWdGEzNEJTSUdVdjdDSElBVUVkR2dDRlp4WENqLTNhckNsRQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hNm9ncXNJUWhyZHl0TUEtYTZrU3lhS3ZKSU1EV00zRnpSRFRtVVNqNHFrMnVfWVRueXN1TkU3RVI4em82U0ZTZXNPN2k1eUFYQzJRS19vWnVrbWtjQlUzNFNScHhMdGRlX21TdUtyb3Ayamh6TzNoTG5R0gF_QVVfeXFMUEtHUnZ4bHljUnUxeXlWQ0lieHNFQ055Z1NvN2Voa3VHU2RiVk5YQm9WN1dWa0xhNkJXalB5S2JrZUp1TWJXV2p1RHg0dm1GUmNzaWEyUG9aSkpkVnpvTGlNdlo3WFNMYlBwR0d0am5fZ2VrYncxdHNVUlRPaXpkYw?oc=5"
     }
   ]
 }

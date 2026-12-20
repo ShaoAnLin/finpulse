@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit - CNBC",
+          "feature": "「特朗普把美韓貿易逆差與駐韓部隊費用掛鉤，威脅撤軍」\n📰 發生什麼事：在佛羅里達的馬阿拉哥度假村，唐納德·特朗普總統向韓國總統李在明施壓，要求首爾減少對美貿易逆差並提高駐韓美軍費用，甚至暗示若未達成協議將考慮撤軍。\n🔍 背景與來龍去脈：美國長期要求盟友分攤駐外部隊成本，韓美於2019年簽訂1.52兆韓元（約11億美元）的分擔協議，仍被視為「免費」駐軍。特朗普上任後持續將貿易逆差（美對韓約90億美元）與安全費用捆綁，並以「美國優先」為旗幟爭取更有利的投資協議；韓國則承諾將防務預算提升至GDP 3.5%，以展現自衛能力。\n🌐 影響：若雙方未能快速達成新協議，可能引發區域安全不確定性，進一步影響台灣的供應鏈與半導體投資；美韓關係緊張亦可能波及全球股市，尤其是能源、船舶與半導體相關股。對台灣民眾而言，軍事與經貿的變化或帶來防務支出壓力與產業投資機會的重新布局。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNlRHSUVDaEpXWngwMDNjM2V6VFZLYWxySUpvXzFoMC1IZFBvWk00am1sQW1ZV08yMTZYV0t5OEJvSDZkR2Fna3A0WWdoMG5KdHk1VmVXcWl5cUNQbm5vQWpHWVgwclU5bDZKWmtKX1Q3ZnA5NC1tYUp4MHQzTlNTeHZvS2toRUtDNWt6Nkh1ZVhIbWxsd3VhYnZKTHJhQdIBowFBVV95cUxNZlZOV3lia2lKS2tDWmIxVWFITGduNlItWVNwQXY3S1ZURWFGcWU4ZU8wS1RQLTdhRDI5UXM1ZnlTRi1CUUowdklaZ1NoVWNxYlFuYUhqSGlEWTFNQ2tOa1FmNFBwenoxa0JlcXFxZUZ3M0cyS0lGaTRzODBUVms2cUlEWjRSYTU4R0JMdnJrX05qbVBmN1VJb0pyMnVJdW1JSHYw?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "美媒：AIT電文點名這家台灣公司 涉逾2億美元輝達晶片走私",
+          "feature": "美國警示台灣成晶片走私樞紐　長頴公司涉2億美元違規\n📰 發生什麼事：美國國務院在6月透過AIT電文警示台灣成先進AI晶片走私至中國的核心，點名長頴國際貿易公司涉走私超過2億美元的NVIDIA Blackwell Ultra等晶片。美國商務部於12月18日將其列入實體清單，同時制裁其他相關台灣企業與個人。\n🔍 背景與來龍去脈：自美國2024年起加強對高階AI晶片的出口限制，NVIDIA等廠商只能向特定客戶、特定用途出口。台灣因其先進代工與物流優勢，成為走私網路的轉運站。調查顯示長頴利用空殼公司、偽造最終用戶證明，將含B300晶片的伺服器先運至印尼、香港等再轉入中國，涉及至少130台設備，部分被海關截獲。美國國務院電文指出商務部執法鬆散，導致系統性走私。\n🌐 影響：美方將長頴等列入黑名單後，相關台灣企業面臨供應鏈中斷與信用危機，可能波及半導體相關產業的國際合作。對台灣整體形象及未來外資投資審慎度產生負面效應。中國則可能加速自研AI晶片，提升本土替代動機，進一步推高相關設備價格，影響全球AI算力市場。對一般民眾而言，相關產品價格上漲與供應短缺或波及雲端服務與高性能運算需求。",
+          "source": "UDN Money",
+          "link": "https://money.udn.com/money/story/5599/9951037"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "featured": [
         {
@@ -92,25 +111,6 @@
           "feature": "(標題行)滙豐預測2027年全球成長放緩，通膨黏性與AI驅動的K型分化加劇，美日升息路徑明朗\n📰 發生什麼事：滙豐最新《經濟展望》指出，2027年全球GDP僅增2.7%，通膨回落緩慢且具黏性；AI投資高度集中加劇K型失衡。預測美聯儲至2025年3月只剩最後一次升息，日銀則可能再升兩次共2碼。\n🔍 背景與來龍去脈：疫情後全球供需失衡、能源價格波動，使通膨彈性下降；同時AI算力需求激增，資本大量流向半導體與資料中心，形成高成長的科技股與受高利率衝擊的傳產。過去美日多次調整利率以抑制通膨，現在因通膨黏性與K型結構，政策空間受限。台灣科技業受惠AI浪潮，然而傳產轉型仍在迫切需求。\n🌐 影響：美日升息將提高企業融資成本，特別是對高負債的傳產與房市形成壓力；AI相關產業則因算力供不應求持續受惠，台灣半導體出口或保持增長。對一般民眾，利率上升意味房貸、信用卡利率上揚，生活成本受抑；同時AI應用擴散可能創造新工作機會與薪資提升。",
           "source": "CnYes",
           "link": "https://news.cnyes.com/news/id/6693061"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "featured": [
-        {
-          "category": "international",
-          "title": "China summons GM, other U.S. automakers over connected-vehicle security bill - CNBC",
-          "feature": "美國議會欲禁中國連網車，中國召喚通用汽車等美企回應\n📰 發生什麼事：美國眾議院全票通過《限制中國連網車法案》，若生效將在 2042 年前禁止中國製造的連網汽車進入美國市場。中國商務部隨即召見通用汽車、福特、豐田等美國車廠，表達強烈反對，要求企業提供相關合作細節，並警告將採取必要措施保護中國企業利益。\n🔍 背景與來龍去脈：美國近年以「國家安全」為由，加速對中國高科技產品的審查，尤其是車聯網（V2X）技術被視為潛在情報通道。2024 年起，多家美國車企已在華投資本地化供應鏈，卻同時面臨中國政策鼓勵本土品牌的補貼與市場擴張。美國參議員 Rand Paul 阻止快速通過法案，使其前景尚未明朗；同時，中國正籌備在 2027 年前提升本土車企的自動駕駛與車聯網標準，以減少對美國技術依賴。\n🌐 影響：短期內，相關法案若通過，將衝擊美國車企在華供應鏈的穩定性，可能導致零件價格上升並影響產能安排；對中國車企而言，失去美國市場出口門檻將加速其在東南亞與歐洲的布局。對台灣而言，車用半導體與車聯網零件供應商可能受惠於美國與中國企業重新調整供應鏈，出口需求或出現波動，同時投資者需留意相關政策風險。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUUF6UmhzcDliamYzd2FMVU1jZTNqNHFDZnA1NlRDZi0xV1dSMGpWR3RYOGNjSUhJM29iUjY5SmFPVzNrTndrZ2RlN1p2NmFuZVhjTXpHNUJiQnAtellYY0czNmJkUXhWLXc1OTl3VHl4ejNIVHMydXF2ZE1XekxaZVNfX04yc1RqQ1VFVVZaa203SkhMekdLbXEtdC1TSHQ1ZW5J0gGoAUFVX3lxTFBxN3dxZjNLVUw2N3J0el95VTJaSHdSM3pVY1U2RGhiZ2RnX1Q0cUI5NTlVRDVhc2ZFN0dKUG9nUVJGcmxMMlY5Qk16MWRra21tSWFmWDNia1ItbHNkREl1LVlRZlJfbFMyX21mT1Z3RHZGX09VajN4anBQV3hRZUw1QTlsU1JpSjZXNlVJMEd1MTFWUWhTR0pNRHVjVVhZcGZQalpFMFFXSA?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "12／13本周國內外財經焦點｜G20峰會、習川會、超級央行周、國安基金公聽會- 要聞 - 工商時報",
-          "feature": "【美中峰會聚焦】G20邁阿密四度會晤，貿易休兵或延長\n📰 習近平將於12/13-16赴美參加在邁阿密舉行的G20峰會，與川普舉行本年度第四次面對面會談。美方亦表示有意延長原定1月10日到期的中美貿易休兵協議。\n🔍 今年5月、9月、11月三次會晤後，雙方在貿易、AI、農產品等議題持續僵持。美國以國安為由限制高階晶片，中國則透過降稅、擴大人文交流尋求緩和。G20作為全球經濟治理平台，成為兩國調整策略、釋出訊號的舞台。\n🌐 若休兵延長，將穩定兩國貿易流向，對台灣出口美國農產品與半導體供應鏈有正面預期；同時也可能延續技術管制壓力，台企需在美國市場與中國市場間平衡風險。全球投資者將關注會議成果對美元走勢、原物料價格及AI投資環境的衝擊。",
-          "source": "Google TW Finance",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14VjkxeVg1VkZMbXptNEhlMkN3QUVoY01Sd05WZmNiNWpuYi0wOTY5bThXLTgwZTloN0tiX29zRUZJMnpYY3NSZDJUNzVGQkpPUkRPRzJfNWp0clcyQk5j?oc=5"
         }
       ]
     }
