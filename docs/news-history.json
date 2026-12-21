@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC",
+          "feature": "伊朗支援的胡塞武裝以無人機襲擊沙烏地吉達液化天然氣廠，顯示也門衝突升溫\n📰 胡塞組織於12月20日以無人機擊中吉達的Khazeen液化石油氣公司，沙烏地領導的聯盟在X平台確認並稱將對此作出回應。\n🔍 背景：自2024年伊朗與美國對抗升溫後，胡塞武裝持續以導彈與無人機攻擊沙烏地能源設施，以報復聯盟對也門西部港口Ras Isa的封鎖與打擊。此輪襲擊前夕，聯盟指控三艘船隻走私燃料至Ras Isa，胡塞即宣示將把吉達及紅海所有沙烏地港口列為目標。\n🌐 影響：短期內可能造成該廠暫停供氣，推升區域能源價格；油價已因伊朗在波斯灣的多起油輪攻擊上漲逾5%。對台灣而言，油氣進口成本上揚、航運路線風險增加，或波及本地能源與運輸成本，企業與民眾需關注油價波動與供應鏈安全。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "美加大出口管制衝擊AI算力！阿里、騰訊與字節跳動齊砍三星SK海力士記憶體長單",
+          "feature": "AI算力新變局：美加管制逼中國巨頭回流本土供應鏈\n📰 發生什麼事\n阿里、騰訊、字節跳動三大中國科技公司宣布縮減與三星、SK海力士的長期記憶體晶片合約，並重新調整與長江存儲、長鑫存儲的合作。此舉與美國加加拿大近期加嚴AI晶片出口限制、NVIDIA H200供應受阻直接相關，導致AI伺服器建置進度放緩，記憶體需求同步下降。\n🔍 背景與來龍去脈\n美國在2023年底開始對高階AI晶片實施出口許可制度，限制先進製程供應給中國廠商；加拿大同步加強相關審查，使得三星、SK海力士等供應商面臨合約不確定性。中國AI算力需求仍高速成長，預估2027年預算達數千億台幣，但受制於外部管制，三巨頭被迫將資金轉向國內記憶體廠商（長江存儲、長鑫存儲），同時減少對外國DRAM長單。SK海力士近期市盈率跌至2.3倍，顯示市場對其前景持保守態度。\n🌐 影響\n短期內，三星、SK海力士的DRAM現貨價格已從高點回落約三分之一，供應鏈緊張情緒緩解；但長期看，全球AI伺服器產能布局將更分散，中國本土記憶體產業可能獲得資金與訂單，提升產能擴張動能。對台灣而言，若本土廠商（如台積電、聯電）能夠提供相容的記憶體解決方案，將有機會吸引這波資金，帶動相關股價與產業投資。但同時，整體AI算力成本上升，可能抑制新創與中小企業的應用擴散。",
+          "source": "CnYes",
+          "link": "https://news.cnyes.com/news/id/6700042"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "featured": [
         {
@@ -92,25 +111,6 @@
           "feature": "核三公投通過 推動核能重啟與小型模組化反應堆新藍圖\n📰 發生什麼事：本月公投以微幅多數通過「核三研議」案，林伯豐隨即呼籲行政院修法，將核二、核三提前復運，並利用核四場址發展小型模組化核反應堆（SMR），以提升核能在能源結構中的比重至30%以上。\n🔍 背景與來龍去脈：自2000年代起，台灣以「核四」停建、核一、核二相繼退役為能源轉型主軸；但近年受全球供電緊張、再生能源佈局受天候限制，缺電風險升高，去年電價因燃料成本飆升而波動。先前的核四公投失敗讓核能政策陷入僵局，公投通過則提供立法修正的政治基礎，同時SMR技術因成本與安全優勢在國際上獲得關注，成為補足容量的可行選項。\n🌐 影響：若核二、核三復運並導入SMR，短期可緩解夏季尖峰供電缺口，降低電價波動；長期則吸引國內外能源企業投資，帶動相關高科技供應鏈，提升台灣能源安全與減碳目標。但亦可能引發環保團體抗議、核廢料處理爭議，需政府同步強化安全監管與社會溝通。",
           "source": "CnYes",
           "link": "https://news.cnyes.com/news/id/6695118"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "featured": [
-        {
-          "category": "international",
-          "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes - CNBC",
-          "feature": "【美債收益率微升 投資人警惕加碼升息】\n📰 美國 10 年期國債收益率在 12 月 14 日小幅上升至約 4.96%，同時 2 年與 10 年期收益率差縮至兩年來最窄。市場因聯儲局剛宣布再加 0.25% 基準利率、且暗示 2027 年仍可能再加兩次升息而波動。\n🔍 近月美聯儲連續三次升息，通膨仍高於 2% 目標，且勞動市場韌性強，使政策制定者不願過早降息。收益率曲線收斂反映投資人對短期利率上升的預期已被充分計入，亦顯示債市資金流向較為謹慎。\n🌐 對全球資金市場而言，較高的美債殖利率提升美元吸引力，可能加劇新興市場資金外流，台灣以美元計價的外資持股及匯率壓力將升高；同時，台灣央行若維持現有利率政策，短期資金成本上升或傳導至本地企業貸款利率，對房市與出口企業成本形成壓力。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "〈滙豐經濟展望〉通膨黏性與K型失衡並存 估美明年3月最後一升、日銀再升2碼",
-          "feature": "(標題行)滙豐預測2027年全球成長放緩，通膨黏性與AI驅動的K型分化加劇，美日升息路徑明朗\n📰 發生什麼事：滙豐最新《經濟展望》指出，2027年全球GDP僅增2.7%，通膨回落緩慢且具黏性；AI投資高度集中加劇K型失衡。預測美聯儲至2025年3月只剩最後一次升息，日銀則可能再升兩次共2碼。\n🔍 背景與來龍去脈：疫情後全球供需失衡、能源價格波動，使通膨彈性下降；同時AI算力需求激增，資本大量流向半導體與資料中心，形成高成長的科技股與受高利率衝擊的傳產。過去美日多次調整利率以抑制通膨，現在因通膨黏性與K型結構，政策空間受限。台灣科技業受惠AI浪潮，然而傳產轉型仍在迫切需求。\n🌐 影響：美日升息將提高企業融資成本，特別是對高負債的傳產與房市形成壓力；AI相關產業則因算力供不應求持續受惠，台灣半導體出口或保持增長。對一般民眾，利率上升意味房貸、信用卡利率上揚，生活成本受抑；同時AI應用擴散可能創造新工作機會與薪資提升。",
-          "source": "CnYes",
-          "link": "https://news.cnyes.com/news/id/6693061"
         }
       ]
     }
