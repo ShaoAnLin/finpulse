@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "featured": [
     {
       "category": "international",
-      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC",
-      "feature": "伊朗支援的胡塞武裝以無人機襲擊沙烏地吉達液化天然氣廠，顯示也門衝突升溫\n📰 胡塞組織於12月20日以無人機擊中吉達的Khazeen液化石油氣公司，沙烏地領導的聯盟在X平台確認並稱將對此作出回應。\n🔍 背景：自2024年伊朗與美國對抗升溫後，胡塞武裝持續以導彈與無人機攻擊沙烏地能源設施，以報復聯盟對也門西部港口Ras Isa的封鎖與打擊。此輪襲擊前夕，聯盟指控三艘船隻走私燃料至Ras Isa，胡塞即宣示將把吉達及紅海所有沙烏地港口列為目標。\n🌐 影響：短期內可能造成該廠暫停供氣，推升區域能源價格；油價已因伊朗在波斯灣的多起油輪攻擊上漲逾5%。對台灣而言，油氣進口成本上揚、航運路線風險增加，或波及本地能源與運輸成本，企業與民眾需關注油價波動與供應鏈安全。",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation - CNBC",
+      "feature": "中國10年期國債殖利率跌至1.5% 創2000年以來新低，市場擔憂重蹈日本停滯\n📰 中國基準10年期政府債券殖利率本月觸及約1.5%，為自2000年以來最低。此前2018年曾超過4%，隨著房地產市場持續低迷、投資與內需疲弱，投資人開始押注通縮與低成長，使債價上升、殖利率大幅下滑。\n🔍 此波降息並非單純政策刺激，而是需求側結構性疲弱的反映。過去十年中國經濟由高速增長轉向「新常態」，房市崩盤、企業債務高企、消費動能不足，使市場預期未來利率難以回升。資金在資本管制下缺乏更好投資標的，轉向國債，形成價格推高的迴圈。分析師將其比擬為日本1990年代後期的「日本化」：長期低利、通縮、經濟停滯。\n🌐 對全球市場而言，低利環境可能抑制人民幣資產吸引力，資金流向歐洲或美國債市，影響匯率與資本流動。對台灣而言，若人民幣持續走弱，出口競爭力提升；同時中國企業融資成本低於本地，可能加劇台灣企業的資金競爭。投資者也須關注中國債市波動對全球利率基準的傳導效應，特別是在資金成本與風險偏好上的調整。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "美加大出口管制衝擊AI算力！阿里、騰訊與字節跳動齊砍三星SK海力士記憶體長單",
-      "feature": "AI算力新變局：美加管制逼中國巨頭回流本土供應鏈\n📰 發生什麼事\n阿里、騰訊、字節跳動三大中國科技公司宣布縮減與三星、SK海力士的長期記憶體晶片合約，並重新調整與長江存儲、長鑫存儲的合作。此舉與美國加加拿大近期加嚴AI晶片出口限制、NVIDIA H200供應受阻直接相關，導致AI伺服器建置進度放緩，記憶體需求同步下降。\n🔍 背景與來龍去脈\n美國在2023年底開始對高階AI晶片實施出口許可制度，限制先進製程供應給中國廠商；加拿大同步加強相關審查，使得三星、SK海力士等供應商面臨合約不確定性。中國AI算力需求仍高速成長，預估2027年預算達數千億台幣，但受制於外部管制，三巨頭被迫將資金轉向國內記憶體廠商（長江存儲、長鑫存儲），同時減少對外國DRAM長單。SK海力士近期市盈率跌至2.3倍，顯示市場對其前景持保守態度。\n🌐 影響\n短期內，三星、SK海力士的DRAM現貨價格已從高點回落約三分之一，供應鏈緊張情緒緩解；但長期看，全球AI伺服器產能布局將更分散，中國本土記憶體產業可能獲得資金與訂單，提升產能擴張動能。對台灣而言，若本土廠商（如台積電、聯電）能夠提供相容的記憶體解決方案，將有機會吸引這波資金，帶動相關股價與產業投資。但同時，整體AI算力成本上升，可能抑制新創與中小企業的應用擴散。",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6700042"
+      "title": "今、明年通膨率估破2% 央行：AI動能強，卻憂「三大變數」 - 理財周刊",
+      "feature": "央行升息半碼、AI 動能加速，卻警示三大變數，通膨有望破 2%\n📰 發生什麼事：央行12月17日會議決議把重貼現率升至2.125%，升息0.125個百分點，1‑11月CPI年增2.04%（不含蔬果能源），預估今年與明年通膨率將跌破2%。\n🔍 背景與來龍去脈：去年全球AI熱潮推高資本支出，台灣半導體受惠；同時美聯儲持續升息、油價波動及AI資金回報時間不確定，成為央行關注的三大變數：利率走向、AI投資回報期與國際能源價格。\n🌐 影響：利率上升抑制房貸與企業融資成本，股市尤其AI相關股波動；若AI需求持續，台灣高科技出口可維持增長；若能源成本升高或AI資金回收慢，消費者物價仍有上行壓力，民眾購買力與企業投資決策將受牽動。",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kakRFNXNOdmp4UUN4ZlA3a1pTU3FLTFlHcVptdm91YkpwZ0VRNXRvc2JrV1c3LWZadFhCT0NISU92b20xX3pBdjFKMVQ0bUw1OEt5SVlvNndTUmg1eFVuNUhqVG5GU1ZyYXZXbUk5QQ?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "不受「出口管制黑名單」影響 台股站上「39K」 新台幣開升走升 - UDN",
-      "content": "不受「出口管制黑名單」影響 台股站上「39K」 新台幣開升走升 UDN",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hTXFHSHhGanhVVzBmUmx2VHkzS1RiZTlKU3VQRkg5bHdZMXhJRGZzeWZIb0Z1T0l1NDdzU3hJclVxVThWQnRIZTdHVUxpSWFJ0gFWQVVfeXFMUGwxS09WNlB4VkRfWDRtNy1TVFk3bm5pMUU5bGpTcjNscG9UQzZUNnFva0x4OFJHSVFLRnpSSDdJYXBuUGpENFNaUFJMY0Z3WVlWLU9VOWc?oc=5"
-    },
-    {
-      "title": "安聯投信2027投資展望：重新校準 駕馭變局",
-      "content": "2026年對多數台灣投資人來說，是豐收卻也跌宕起伏的一年。台股年初至今上漲46%，但下半年也震盪不斷；放眼全球，美國聯準會於2026年9月重啟升息，AI熱度持續向上，全球科技股表現亮眼。走過高報酬伴隨高波動的一年，投資人最關心的問題是：2027年的市場會是什麼樣貌？部位又該如何調整？ 全球股市：處",
+      "title": "按量計費！DeepSeek將首次向普通用戶收費",
+      "content": "DeepSeek即將在網頁和App端推出付費功能。 不同於主流AI助手普遍採用的訂閱制，DeepSeek選擇按量計費。 用戶用完免費額度後，可自行開啟付費功能，在免費和付費模式之間切換。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6692693"
+      "link": "https://news.cnyes.com/news/id/6701135"
     },
     {
-      "title": "新加坡官員：對 Megaspeed 展開新調查 必要時修法保護美國晶片",
-      "content": "新加坡內政部長尚穆根（K. Shanmugam）接受美國CBS新聞專訪時表示，新加坡將對Megaspeed展開新一輪調查。他說，新加坡嚴肅看待防止晶片走私問題，準備在必要時調整法律以便保護美國晶片。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9952517"
-    },
-    {
-      "title": "華郵：從白宮晶圓獻禮到國安風暴　黃仁勳與川普交情受考驗",
-      "content": "隨著黃仁勳捲入涉及中國情報機構的醜聞，他與美國總統川普的關係也受到檢視。儘管川普持續力挺黃仁勳，這段交情已引發外界對政府...",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9952493"
-    },
-    {
-      "title": "11輪投票無果 聯合國新秘書長還是選不出來",
-      "content": "距離聯合國秘書長古特雷斯卸任只剩10天，誰來接替他，卻依然是個未知數。 聯合國安理會成員已決定物色一名代理秘書長，暫時主持聯合國工作。 聯合國安理會18日舉行閉門磋商，初步同意由現任聯合國負責管理戰略、政策和合規事務的副秘書長凱瑟琳·波拉德擔任臨時負責人。",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6699944"
-    },
-    {
-      "title": "【Yahoo早盤】台股一度漲逾800點站回3萬9！分析師呂漢威：別急著追高 - Yahoo股市",
-      "content": "【Yahoo早盤】台股一度漲逾800點站回3萬9！分析師呂漢威：別急著追高 Yahoo股市",
+      "title": "澳新匯市：澳元持平，澳洲央行暗示將維持利率不變 - TradingView",
+      "content": "澳新匯市：澳元持平，澳洲央行暗示將維持利率不變 TradingView",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxOanpabkpzX3hienpwc3g3d1cxdnJPT091S01YOGhDZkRBQy14eENXdmVNM1R6TlFrQXN1NFlHNEFJVllEQV9mWkFycVpLNk1VVTY2NkZjZFc4WHN6S0s1b1hDWVNKWi10YVVHalROSzV0STJYY0lIZXRzQzltU2g3NlRwMUREclJ5Y1Rxb3VyY25yeHp6YkNTWmJhU3MtekZnLVZCcldHYXJsYmRyaFE4R2VUbkVna3B2dkVrQ1VuV2pvMW5wVE81OUxVNVBvaXo2V285WFZKSzBFYUpva1d5MnJqNzFMRG1ZaGpobUR3cWdoS3g2UXZ0Y0k1WXZfR0ZFdnpRbkFqTGZWVllwQndlMjJ4eGhWYXV3aG1xczVaRGR3Q1FaSjZZaGI3Vmc1SWtyeWVwY2VsVU1raFVuMDE3MFZkaXRGWVZ4V0E4QVJVRy1vd3ZoMERtTHIwVjZiQURRN0Jnc1piYWQ4OG0zVV90b2ZQTV8zWFFHbkwyZGRhcE9nZ1BOc0VlZmtER2xsa1pQa2ZKanE4YUloUmJQRk1IVW9ta0xxX3NqQkRRQw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aN3JIUnIyLWNIbUEzdlNnYUlmdGxuZXR1QlphdXE3OWJrcTMzUy1ybXRyY09lWnBJR2hrUGp4MGVIcGZfNi01N3g5RDFwMUdNaFVxY0tsNnNUbmNCMUdGWXM3eTdfZE1yNFZYUi1oM2J3SHpLRmx3?oc=5"
     },
     {
-      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere - CNBC",
-      "content": "Ignore death crosses and other nonsense — signs of market resilience are everywhere CNBC",
+      "title": "馬斯克點贊、李飛飛力薦必讀！矽谷大佬Elad Gil預言：2027年AI迎十倍加速　99%人類留在兩年前",
+      "content": "Elad Gil發文預測AI於2027年進入十倍加速階段，馬斯克、李飛飛、施密特相繼轉發或推薦。 他指AI能力正指數成長，但人類認知、技術擴散與商業落地仍線性推進，將形成更大鴻溝。 Gil看好智能體集群、晶片設計與生醫AI等應用，但警告監管、安全風險及AI企業估值回調。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6701139"
+    },
+    {
+      "title": "兆元外貿來了！CRIF估2027年「百花齊放」出口飆近2成 曝4大傳產輪動關鍵",
+      "content": "CRIF預測2027年台灣出口總額將首度破1兆美元，上看1兆1135.5億美元，年增18.63%。 2026年前11月出口8510.14億美元、年增47.4%；資通與視聽、電子零組件合計貢獻近八成。 基本金屬、化學品、塑膠橡膠與運輸工具下半年回升，明年上半年可望接棒成長。",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6701364"
+    },
+    {
+      "title": "放空言論惹議！ YT遭檢舉下架 陳嘉偉嗆：頻道收掉台股就不跌？ - Yahoo股市",
+      "content": "放空言論惹議！ YT遭檢舉下架 陳嘉偉嗆：頻道收掉台股就不跌？ Yahoo股市",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNbnFhNDluWGhJcC00SHN5TGJvdmFzcUduQnQwMmtXelRuUTBIMGYxalFlQVFZc29MTkZ4NmFQMmtKaGRTUm5NY0tGck4yZnJEVDlFZnlBeEo1QUVhRG9sYkI5WGVycWRzZ2NJRGhpaGVIdVNJX3NDY1BnSHNSbmFCb0p5ZzlhSE9yXy1HUF9jMk54djZ5c2MyY2RqeVN3QnpURmE5U2hFNkNVOVp1RWNROWJQQWJ3RUdmMm1RcFBETWkxcHlBdzJSanVUNFpSTnZqRl9GeXZhbWZ0TE1UeU5pUFJzM3k4cmhYUFN0R205OUJBb2NuaXdCY29fNnJvekNRVVQ2ZV9lYlhtVlpOTzVpVmc1em40TkRaUVBPUllPWmlZY1NfejRBY1JEZEdsYldmMkVGdENRMmdNaG5leHNsT2pMWWpIWHQ4elB1R2QxOThUYmFvVG9PdDN3d2Z1clA5ano0TVBtUHNLMXNsWVJ5ZVk2S3VNT3hNdWVhc0Z2ZHhEZw?oc=5"
+    },
+    {
+      "title": "美國耶誕樹買氣冷颼颼 民眾縮減節慶支出 向華爾街發出消費警訊",
+      "content": "美國耶誕樹銷售旺季開局疲弱，再加上民眾縮減節慶裝飾支出，正向華爾街分析師發出有關消費者支出疲弱的早期警訊。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9955047"
+    },
+    {
+      "title": "伊拉克總理稱無人機襲車輛　傳美軍打擊伊朗目標",
+      "content": "美國新聞網站Axios報導美軍發動打擊鎖定伊朗分子後，伊拉克總理柴迪（Ali al-Zaidi）今天表示，一架無人機今天...",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9955030"
+    },
+    {
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session - CNBC",
+      "content": "Tuesday's big stock stories: What’s likely to move the market in the next trading session CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZnJ2cHdxcDJQQkZIdC1haWpBOUVWRDlhR1hYOUVoZ3dqdE1vcFpmQ20zcmRBMVpRWkIweGF2dWRFRjhicDVhYlpxeV9wNWw2QTh4OVEtTHlWVVlJeUY1RF9tOVJhdGRDMzlUM1lQMWx4bFZTSFFEcjZ6amxwSTZCNV9pUUppUm5HSnQyWThiR3hpUW50V0JBUlFvWlh0c3JXSHRWS3gxdzZOUHZTSUNWbWNpek4yRXlhMGc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlBDdTZLcy1mT25YZ0RCRlk4MHVFY1RQNXJUcXBtLW9OeFB5X0RvVHF1TjRZS0lBRnQ3WEE2M2F6TFUtRFRDV0NfQ0lTa2hERld2Z0Fsak82cG5iNjRwaE9GcWxmNHBNVDR6SW50dTJIZ00wQWVhZUZzaC1ydmdwUHVZb2NQRmpRMFFUUU5pSmVmSDVyTkJyNkpLbw?oc=5"
     },
     {
-      "title": "3 big things we're watching in the holiday-shortened trading week ahead - CNBC",
-      "content": "3 big things we're watching in the holiday-shortened trading week ahead CNBC",
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround - CNBC",
+      "content": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFuUm42MW1Vb18tMjd2ZGJNSXkzbWM3YUFCSWw0Nk5GTjgwM3dwQ1FSSVhaTkFIMWVfSmNjSkJTX0pzd1U2RjIxWU5PWDhaaDc0TU1fdDR4d2ZsSEJuWkNrWjR4TTh1WU5TM29rbkhYUTdRMDhPb0tyYnh5anh2aVVlVk5zdVNVZk9DRElYOUhxQkdQXzNNYTlYMmNQczRpR3ZEYWpSRFRTYTFzcXFMMGRzdDhYUTBUbm50N1Nn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5"
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
-      "content": "Anthropic to block Claude from being used to pretrain new AI models CNBC",
+      "title": "Nike terminates partnership with Kevin Durant, effective immediately - CNBC",
+      "content": "Nike terminates partnership with Kevin Durant, effective immediately CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5"
-    },
-    {
-      "title": "Which economy did best in 2026? - The Economist",
-      "content": "Which economy did best in 2026? The Economist",
-      "category": "international",
-      "source": "Reuters Business",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPenZ1Vkp6X0gzZEZWNDNqMk1PSnYxRnpDT1VqRzh0YVN6Q2ZVTGFSY0JEeU5jN000aUJDaXpoUU5lenhoTm1SN1FOMmxrNHQydnNycHJkV055d3NibTl2X0dNVXY3OTFmY2Q2eFdEdThLR0ZQUk5CU1FBN3I5RTE1SllMMGtTQXQtd1N3ZjZ3ZW1jN2c?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTEZCdmFQZFdtQkhlczlSdkk4YWNyemhOOUgxbEUzS3pISWtLeXUyNExyZDYwaFhFTkRQa05zVTY2SzVKT2l0QW56WHFWaG9NdzJqTEcwVUJKNHp2Q0ZseFVTNFA1SDlMTENHSk5Ebl9jd2JQR1cyT2pHeTRPNzVkUnh6eVJrdEZOazRBSmx5cThfVzVoMnlXY1RSSmFWd29CSWh4a0VZdUNtOXZsSXNn?oc=5"
     }
   ]
 }
