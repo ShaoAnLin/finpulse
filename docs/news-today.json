@@ -1,91 +1,91 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "featured": [
     {
       "category": "international",
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation - CNBC",
-      "feature": "中國10年期國債殖利率跌至1.5% 創2000年以來新低，市場擔憂重蹈日本停滯\n📰 中國基準10年期政府債券殖利率本月觸及約1.5%，為自2000年以來最低。此前2018年曾超過4%，隨著房地產市場持續低迷、投資與內需疲弱，投資人開始押注通縮與低成長，使債價上升、殖利率大幅下滑。\n🔍 此波降息並非單純政策刺激，而是需求側結構性疲弱的反映。過去十年中國經濟由高速增長轉向「新常態」，房市崩盤、企業債務高企、消費動能不足，使市場預期未來利率難以回升。資金在資本管制下缺乏更好投資標的，轉向國債，形成價格推高的迴圈。分析師將其比擬為日本1990年代後期的「日本化」：長期低利、通縮、經濟停滯。\n🌐 對全球市場而言，低利環境可能抑制人民幣資產吸引力，資金流向歐洲或美國債市，影響匯率與資本流動。對台灣而言，若人民幣持續走弱，出口競爭力提升；同時中國企業融資成本低於本地，可能加劇台灣企業的資金競爭。投資者也須關注中國債市波動對全球利率基準的傳導效應，特別是在資金成本與風險偏好上的調整。",
+      "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight - CNBC",
+      "feature": "Nvidia信用評等被降至AA-，突顯AI巨頭面臨合規與治理挑戰\n📰 發生什麼事：標準普爾全球評等（S&P）於本週二將Nvidia（NVDA）長期信用評等從AA下調至AA-，並給予負面展望，主因是潛在的出口管制違規、持續的調查以及執行層監管不足。消息公布後，股價跌約4.5%，五年期CDS利差上升50個基點，2031年債券殖利率升5個基點。\n🔍 背景與來龍去脈：Nvidia自1993年創立以來，以GPU領先市場，近年成為AI晶片核心供應商，市值逾千億美元。2023年起公司因AI熱潮快速擴張，同時涉入與中國相關的高性能運算技術，觸發美國對高端晶片的出口管制審查。去年11月，執行長黃仁勳因私人醜聞短暫辭職後復職，期間公司被列入CreditWatch負面觀察，顯示治理缺口。S&P指出，若調查結果證實違規或治理未改善，評等或再度下調。\n🌐 影響：信用降級提升Nvidia未來融資成本，可能傳導至AI產業鏈供應商與相關ETF的資金流向，投資人對高風險科技股持更謹慎態度。對台灣而言，半導體與AI設備供應商如台積電、聯發科等可能受益於美國對華技術限制的重新布局，同時也需關注自身合規風險。一般民眾則可能看到AI相關產品價格波動、股市波動加劇，需留意資產配置的風險管理。",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3Rma01kSmFpMjhyc2swTmVYN3VMSDd4UVlzYkFFT0laYXlPbG11NHduU2owbVBxbW1FN29LR0VKbE1qTldjdXg1S2g3ZG8tYUtMdU15WTVjZjhsbk9PdVBvZXcxNXZYeVdra0R3R2pINDJZY1JSckJsckhTekY3NC1n0gGHAUFVX3lxTE1HcmNyYVYyZ2VWdEdpMFlQMmZEcy11N3dXcGlKcTY5RmdmQlRhME1HWWpYbmpsOUFjVVpVMV9sZ1BkZkFnTVNUeUxCV1dkMFNEM0xwa1piVWpabk1PZFpWY3VYT0hHSUJYSU1oSVNOS2xibklmckZYejAtYmFOOGxGZEIxMkR6SQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RdTBXR2hJbm15YlV1QUFEbmM5cTNRRGxnTHk2aHhnVVdnNmtxTVlEcDVCTDZoRlI2OHNnMXpCWkttS2tSb3FSSVVYenBBdE1feXZnNl9rLXpMMmtRRVZia2hHUm5jS3pQdUHSAW9BVV95cUxPaUJianFBNmk3VUtIV0FJWEhuVTl2czc3d051VUF4WE5QdDFwOWFFMGJHaFoySXZleHpfNnRfdzZlQ2I5cVBTUE9OWFZkRUVNd01KQjJlN1VDLUhjNHNBQnRKbDJ4Z0loUEdZYWwyUWs?oc=5"
     },
     {
       "category": "taiwan",
-      "title": "今、明年通膨率估破2% 央行：AI動能強，卻憂「三大變數」 - 理財周刊",
-      "feature": "央行升息半碼、AI 動能加速，卻警示三大變數，通膨有望破 2%\n📰 發生什麼事：央行12月17日會議決議把重貼現率升至2.125%，升息0.125個百分點，1‑11月CPI年增2.04%（不含蔬果能源），預估今年與明年通膨率將跌破2%。\n🔍 背景與來龍去脈：去年全球AI熱潮推高資本支出，台灣半導體受惠；同時美聯儲持續升息、油價波動及AI資金回報時間不確定，成為央行關注的三大變數：利率走向、AI投資回報期與國際能源價格。\n🌐 影響：利率上升抑制房貸與企業融資成本，股市尤其AI相關股波動；若AI需求持續，台灣高科技出口可維持增長；若能源成本升高或AI資金回收慢，消費者物價仍有上行壓力，民眾購買力與企業投資決策將受牽動。",
+      "title": "台股盤中重挫1300點後跌勢收斂　暫失38000點關卡 - 經濟日報",
+      "feature": "台股驟跌1300點，失守38000大關，背後多重壓力交織\n📰 發生什麼事：今日台灣加權指數盤中急挫約1300點，收盤跌勢收斂，終止在約38000點以下，創近月新低。成交量激增，投資人情緒急轉直下。\n🔍 背景與來龍去脈：本波跌幅與近期AI相關股爆雷、全球風險偏好下降同步。台股連日走低，已致證券商11月淨利驟降逾80%，自營交易虧損擴大至81億新台幣。為防止市場過度波動，政府正討論將穩定基金規模由160億美元提升至640億美元，同時TWSE推出新指數如TIP Momentum Leaders，試圖提供多元投資標的。\n🌐 影響：短期內市場信心受挫，資金可能流向美債或外幣，證券商營收壓力持續。長期看，若穩定基金擴充成功，或降低跌幅幅度，亦可能提升投資人對台股的安全感；新指數的推出則為資產配置提供更多選擇，對散戶與機構均有意義。",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kakRFNXNOdmp4UUN4ZlA3a1pTU3FLTFlHcVptdm91YkpwZ0VRNXRvc2JrV1c3LWZadFhCT0NISU92b20xX3pBdjFKMVQ0bUw1OEt5SVlvNndTUmg1eFVuNUhqVG5GU1ZyYXZXbUk5QQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPX19aWkNkVTZTb09LQXdyMU42d1FiTWY0UXZWSk9kMU1pZXFTd2g4clNJYTFYSnNxNi1ZVU9fbGh6MEtadFFKby1McS1DUURMMS1wTHRsNG15Q0JURmJJM3I1SER1QW1peHJEbU1KcUJ1ZmJjSDFubnNSVzdxbFdSN9IBX0FVX3lxTE1XNDFRQUM2T2xsLXdDeFI4VmJSMFZBYzdoa2FBWW1yWW41T3dfbGk5R1A0WVp2Vi1zTW9hWXhmOXJVb2JIWFdmX2N6S3pPSTdYal9Nenc4d0dCNjdmbFpB?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "按量計費！DeepSeek將首次向普通用戶收費",
-      "content": "DeepSeek即將在網頁和App端推出付費功能。 不同於主流AI助手普遍採用的訂閱制，DeepSeek選擇按量計費。 用戶用完免費額度後，可自行開啟付費功能，在免費和付費模式之間切換。",
-      "category": "taiwan",
-      "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6701135"
-    },
-    {
-      "title": "澳新匯市：澳元持平，澳洲央行暗示將維持利率不變 - TradingView",
-      "content": "澳新匯市：澳元持平，澳洲央行暗示將維持利率不變 TradingView",
+      "title": "央行羊年套幣開搶！售價2450元平新高、發行量降至7萬套 - 自由時報",
+      "content": "央行羊年套幣開搶！售價2450元平新高、發行量降至7萬套 自由時報",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aN3JIUnIyLWNIbUEzdlNnYUlmdGxuZXR1QlphdXE3OWJrcTMzUy1ybXRyY09lWnBJR2hrUGp4MGVIcGZfNi01N3g5RDFwMUdNaFVxY0tsNnNUbmNCMUdGWXM3eTdfZE1yNFZYUi1oM2J3SHpLRmx3?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KUFRSdkpZd2RTVVdIbmVQeHZ4dzZ0VXBITTc5Z1lEU04xUVZpdU1SYW4tOWd0RmEySnFjSnZJaG0ydFNSYVh5bDE2TXhlVjRhc2s1azh0aTQ?oc=5"
     },
     {
-      "title": "馬斯克點贊、李飛飛力薦必讀！矽谷大佬Elad Gil預言：2027年AI迎十倍加速　99%人類留在兩年前",
-      "content": "Elad Gil發文預測AI於2027年進入十倍加速階段，馬斯克、李飛飛、施密特相繼轉發或推薦。 他指AI能力正指數成長，但人類認知、技術擴散與商業落地仍線性推進，將形成更大鴻溝。 Gil看好智能體集群、晶片設計與生醫AI等應用，但警告監管、安全風險及AI企業估值回調。",
+      "title": "盤中速報 - 智易(3596)股價拉至漲停，漲停價208.0元，成交20,331張",
+      "content": "智易(3596-TW)23日11:24上漲18.5元，股價漲停報208.0元，委買50張、委賣1,235張，成交20,331張。主要業務為無線區域網路產品。整合性數位家庭及行動辦公室之多媒體閘道器。無線影音產品。智易(3596-TW)近5日股價上漲33.92%，集中市場加權指數上漲7.11%，股價漲",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6701139"
+      "link": "https://news.cnyes.com/news/id/6702429"
     },
     {
-      "title": "兆元外貿來了！CRIF估2027年「百花齊放」出口飆近2成 曝4大傳產輪動關鍵",
-      "content": "CRIF預測2027年台灣出口總額將首度破1兆美元，上看1兆1135.5億美元，年增18.63%。 2026年前11月出口8510.14億美元、年增47.4%；資通與視聽、電子零組件合計貢獻近八成。 基本金屬、化學品、塑膠橡膠與運輸工具下半年回升，明年上半年可望接棒成長。",
+      "title": "盤中速報 - 邦泰(8935)股價殺至跌停，跌停價15.95元，成交206張",
+      "content": "邦泰(8935-TW)23日11:24下跌1.75元，股價跌停報15.95元，委買3,000張、委賣1,000張，成交206張。主要業務為運動器材射出零組件之設計。製造工程塑膠複合材料之開發。其他。邦泰(8935-TW)近5日股價上漲18%，櫃買市場加權指數上漲8.28%，股價漲幅表現優於大盤。近5",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6701364"
+      "link": "https://news.cnyes.com/news/id/6702428"
     },
     {
-      "title": "放空言論惹議！ YT遭檢舉下架 陳嘉偉嗆：頻道收掉台股就不跌？ - Yahoo股市",
-      "content": "放空言論惹議！ YT遭檢舉下架 陳嘉偉嗆：頻道收掉台股就不跌？ Yahoo股市",
+      "title": "盤中速報 - 前鼎(4908)股價殺至跌停，跌停價123.0元，成交913張",
+      "content": "前鼎(4908-TW)23日11:24下跌13.5元，股價跌停報123.0元，委買66,000張、委賣2,000張，成交913張。主要業務為設計、研發、生產及銷售雷射二極體、受光二極體封裝及光傳接模組。之相關光纖通訊產品。前鼎(4908-TW)近5日股價上漲12.35%，櫃買市場加權指數上漲8.28",
+      "category": "taiwan",
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6702427"
+    },
+    {
+      "title": "不能遷都就搬政府機關，南韓央行醞釀 76 年來首次罷工 - TechNews 科技新報",
+      "content": "不能遷都就搬政府機關，南韓央行醞釀 76 年來首次罷工 TechNews 科技新報",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNbnFhNDluWGhJcC00SHN5TGJvdmFzcUduQnQwMmtXelRuUTBIMGYxalFlQVFZc29MTkZ4NmFQMmtKaGRTUm5NY0tGck4yZnJEVDlFZnlBeEo1QUVhRG9sYkI5WGVycWRzZ2NJRGhpaGVIdVNJX3NDY1BnSHNSbmFCb0p5ZzlhSE9yXy1HUF9jMk54djZ5c2MyY2RqeVN3QnpURmE5U2hFNkNVOVp1RWNROWJQQWJ3RUdmMm1RcFBETWkxcHlBdzJSanVUNFpSTnZqRl9GeXZhbWZ0TE1UeU5pUFJzM3k4cmhYUFN0R205OUJBb2NuaXdCY29fNnJvekNRVVQ2ZV9lYlhtVlpOTzVpVmc1em40TkRaUVBPUllPWmlZY1NfejRBY1JEZEdsYldmMkVGdENRMmdNaG5leHNsT2pMWWpIWHQ4elB1R2QxOThUYmFvVG9PdDN3d2Z1clA5ano0TVBtUHNLMXNsWVJ5ZVk2S3VNT3hNdWVhc0Z2ZHhEZw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMFktVmIxNmVQWHdsUWZ6T2xCUTF0c3BDRXc5aVN0MFBhLWp4NFlQU3R0WXgtczVqeGxGMS1STEo4RXpoY1F5WXg3Zndqa2JrTzJuQTlCbVBDS3Y4cWZRNXMxQ1ltV1E3SU5Jai1BaXhFckFLeVkxbVhoUkVmdFRnVzlxVEVHN2lRZ1NyVl9vOEhkZHYzajFBZnZjT1pnNlVERVk4bEJ0OU91NkZReTJ1WkpCbHBMd05zSlJocHl6QVlrYVJDMVdmUEtNdUsycEU?oc=5"
     },
     {
-      "title": "美國耶誕樹買氣冷颼颼 民眾縮減節慶支出 向華爾街發出消費警訊",
-      "content": "美國耶誕樹銷售旺季開局疲弱，再加上民眾縮減節慶裝飾支出，正向華爾街分析師發出有關消費者支出疲弱的早期警訊。",
+      "title": "澤倫斯基：烏克蘭國產彈道飛彈首次成功打擊俄軍事目標",
+      "content": "烏克蘭總統澤倫斯基22日在社交媒體發文，稱烏克蘭當天首次使用國產「FP-7」彈道飛彈成功打擊了俄羅斯軍事目標，但他未透露遭襲目標具體位置等細節。 澤倫斯基在帖文中表示，這是烏克蘭自主研發彈道飛彈「首次取得百分之百有效打擊」。 澤倫斯基10月1日曾表示，烏軍首次在實戰中使用「FP-7」彈道飛彈。",
       "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9955047"
+      "source": "CnYes",
+      "link": "https://news.cnyes.com/news/id/6702164"
     },
     {
-      "title": "伊拉克總理稱無人機襲車輛　傳美軍打擊伊朗目標",
-      "content": "美國新聞網站Axios報導美軍發動打擊鎖定伊朗分子後，伊拉克總理柴迪（Ali al-Zaidi）今天表示，一架無人機今天...",
+      "title": "央行羊年生肖套幣開賣！每套2450元續創史上最高價，發行量卻大砍2萬套 | 林彥呈 | 財經 - 風傳媒",
+      "content": "央行羊年生肖套幣開賣！每套2450元續創史上最高價，發行量卻大砍2萬套 | 林彥呈 | 財經 風傳媒",
       "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9955030"
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5IVTgtTmNONWk3RUlldnZVYjNfRXJxQ3ByMUF5cl9KQUIyTmprdzZ6NVI0X05obGcxU1NxVEtNdzZfeGtmalp4c3Axc3hydw?oc=5"
     },
     {
-      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session - CNBC",
-      "content": "Tuesday's big stock stories: What’s likely to move the market in the next trading session CNBC",
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid - CNBC",
+      "content": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlBDdTZLcy1mT25YZ0RCRlk4MHVFY1RQNXJUcXBtLW9OeFB5X0RvVHF1TjRZS0lBRnQ3WEE2M2F6TFUtRFRDV0NfQ0lTa2hERld2Z0Fsak82cG5iNjRwaE9GcWxmNHBNVDR6SW50dTJIZ00wQWVhZUZzaC1ydmdwUHVZb2NQRmpRMFFUUU5pSmVmSDVyTkJyNkpLbw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUDdmNnRiV1U1ZF9GM3NUTWtXazRVaG9YN0lsUzl5aFFnTmE4QmhJd1N4NDNyOEhZYnI1LWNnRVVyQ2VHZGtQN21RbDNTZmtmY29JaFlTbXEyWTFGbUh0dUN2RlE3OEtud0pfeUdXajgzWDBHdW4zQXlxNVRSQlVOXzdJYU5SX0w1YlRMUm1TRDNmUEEweDFROW5QU0ZZejjSAaQBQVVfeXFMTW5nd1p3WWJEYlNydmRHS0hUR0U1ZFpJQnQ5S25zRGFNSXpoRXRwX29Vc3EwdXVhUmJMZWZTejM0Uk1RNUFocXVlN0hNQU9MZEc4OEY3d2RfT2E3aktqSi1YdDFHaEdSSnk5aE9fdUxYVS0yMy1LaXBJUmxtazFGczBfMTExRnE5M0E1cmg2Yjl3V3QyYVY2V0phdlpsVl8yeU4zcy0?oc=5"
     },
     {
-      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround - CNBC",
-      "content": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround CNBC",
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in - CNBC",
+      "content": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeGVVZUcxNHRIQmpBOU0xb3RSdWlxcU14YnI5aDFQSVdfNW1fa192NTRaeVFxVkVQZWdLbm1kMFVEcFluQWhTeUVpTjNaaFBDcGdXUmNwNlRYWnU0RUVCY3dVV1lUWnFGa2NITklqSUEyVWtrU1RqMGdjeFdzMWFPcnNKLS1JcEJFUzN1SVJ4MGF3cnpLYThzYldHYjRhQkZDbV8tNGRKSmzSAa4BQVVfeXFMUGw1a1YxWktmLUt0T0p2VHd3QlJtUnZFeGVmTVhmajg5UUR1V01NUDlTdWlXcS13SVk1d0VIdnpaWF8wNEhFYnZqU3oxQXF1NGpBV3FYV3dUbTdQYjFkSGR3cWNwbVZET3h1MmVWcVJaYTlZeWtoQTVoT2dWaS0tekluTW9rNURKd3MwaDA5blRQbzY4TW1ILUdwWW1aS25MSE1XMkRjYzQtMDlTVnJB?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQckhPelpxSlhTamNUVjZ6eFNXcXE0blozLUxRZ0RXZGZmSVJGT04yQXpXNnlwbGMyNVNLZVZySDBWdWdZbWNlWnJQeDA5RGdwUHdzWlJIQ1YzTzkxSEp0dy13MFdVa1dpeXgyNUY0TjlOWmY0bDRJeVo0VGdVSk0wOHZwVdIBiAFBVV95cUxPM2FPdTZfeURLX3dpb3RFRm9yYWM0bXVuZUhaSFNoV0F0OVFueFU0UFRaM2NQUUpfZUNLb1E5VlBiOTUxdkgySkEyMUtncEhjUG9mRFZ0SUZtMnJfVndlMmRNR3RsUUdZLVk3WVpGVlItMUxtX2Q3ZHh3WTBSejRjaVk1enhneGZv?oc=5"
     },
     {
-      "title": "Nike terminates partnership with Kevin Durant, effective immediately - CNBC",
-      "content": "Nike terminates partnership with Kevin Durant, effective immediately CNBC",
+      "title": "Starbucks is once again betting on its social media buzz to draw consumers in - CNBC",
+      "content": "Starbucks is once again betting on its social media buzz to draw consumers in CNBC",
       "category": "international",
       "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTEZCdmFQZFdtQkhlczlSdkk4YWNyemhOOUgxbEUzS3pISWtLeXUyNExyZDYwaFhFTkRQa05zVTY2SzVKT2l0QW56WHFWaG9NdzJqTEcwVUJKNHp2Q0ZseFVTNFA1SDlMTENHSk5Ebl9jd2JQR1cyT2pHeTRPNzVkUnh6eVJrdEZOazRBSmx5cThfVzVoMnlXY1RSSmFWd29CSWh4a0VZdUNtOXZsSXNn?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjNreU00b0pjc2xQWER0T3UyVFRna3JUWkZUR2tmQUpuYjZIeGdNTUJ6U2xLblFabXBaaXlEd3NiMGJ6M0c0SkN3dzVjclN6STZhOWNrOUFtbjE4QklzWnIyTjFMU2NuSXROdjhLa1JFVC1lelo5a25CRHktanR6MmRXUTVETWxjT0g4OTA4akhQQQ?oc=5"
     }
   ]
 }
