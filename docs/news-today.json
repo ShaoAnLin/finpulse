@@ -1,91 +1,77 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "featured": [
     {
-      "category": "international",
-      "title": "Former CEA chair Jason Furman: A Fed hike in January might be all they need to do - CNBC",
-      "feature": "美聯儲1月加息或是「最後一腳」\n📰 發生什麼事：前美國經濟顧問委員會（CEA）主席傑森‧佛爾曼在 CNBC 受訪時表示，若美聯儲在2024年1月再加息0.25個百分點，或可滿足抑制通膨的需求，之後暫緩加息的可能性大增。\n🔍 背景與來龍去脈：美國通膨自2022年高點回落，但核心通膨仍逾2%目標線，且勞動市場仍然緊俏。聯準會自2023年以來已連續七次加息，利率逼近5%。同時，國會預算局（CBO）最新預測顯示2027‑2029年經濟增長與利率皆將上揚，公共債務佔GDP比率雖仍上升，但增速稍緩。佛爾曼認為，適度的1月加息能在不過度抑制需求的前提下，讓通膨回到2%目標，降低未來連續加息的壓力。\n🌐 影響：若美聯儲真的在1月加息，短期內美元指數可能上揚，資金流向新興市場包括台灣的外資將面臨撤出壓力，台股可能出現波動。但較溫和的利率路徑也有助於穩定全球債券市場利差，降低企業融資成本上升的風險。對台灣民眾而言，美元走強或推高進口油價，生活成本小幅上漲；同時，若美國經濟持平，台灣出口至美國的高科技產品需求仍有支撐，整體經濟衝擊可望被抵消。",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUJpOFJBQlRiSUc5YnZfNTgwRlFFZmhJSmI1bU5ScEtNTXA4a2xsOFBxODhJM01GR2FpYy1nWGQwanU2OXBXbEItYVRialZIbXQ0c09lYUVTMURvWno3RThUUkNPd19OSmhHbnItZVdXZ19PdjRNTzZCZlVsUmpLRG9Db090a0FlMEp6Y0NSb0RMdkFMZHE3UkVUQkdVbENlZjlrZzFERVRRTnpuOGxZdUFFNzN3YVZCSUtjcEQwUXo?oc=5"
-    },
-    {
       "category": "taiwan",
-      "title": "第二戶成數鬆綁卻不給寬限期！換屋族雙房貸月付驟升 建商喊恢復寬限期 央行敢不敢接？ - Yahoo股市",
-      "feature": "第二戶房貸成數取消，寬限期仍死守，換屋族月付翻倍\n📰 發生什麼事：央行12月18日取消自然人第二戶購屋貸款成數上限，理論可貸更高比例；同時規定第二戶不得有寬限期，導致先買後賣的換屋族同時背負舊屋與新屋兩筆本息，月還款從約4萬升至近6萬，建商要求恢復1至3年寬限期。\n🔍 背景與來龍去脈：此前成數上限七成、寬限期兩年，旨在減輕換屋資金缺口。2026年銀行不動產授信集中度降至33.7%，央行認為信用風險改善，遂取消成數上限，但保留「不得寬限」以防被投資客槓桿化。建商認為僅放寬成數而不放寬期限，實質壓力仍在換屋族。\n🌐 影響：換屋族短期現金流壓力大增，可能被迫降價或延遲換屋；銀行仍以收入、負債比審核，成數提升未必等同可貸八成。若寬限期不恢復，新屋去化受阻，市場成交或受抑；同時央行升息半碼，使每月利息多負擔數百元，整體購屋成本上升，影響一般家庭的購屋決策與財務規劃。",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMisgRBVV95cUxOZUUwaklZUkQ2bF95RnI1bmJBQl8yV0NZcW4tMjhUdnBkRVBWU2FWdDdkTVNSQWZtcmtzSFExNm8wcFV0WHRhQTZpYjVsREVKdTNEbzBLT2Jfa3dlcWkyN1JReEpLc0xXR3l3R2xfYngwbFVLNTRNRmViRDlPejJoUUdaOFIzZDg0Q2lYNkJBWUdWSWNGalFJOU5xa1FJUWVnNHJGWHRVanVCQ2k4dHdBeVlKckNjRUdwdkw5VVh4TkNScU1WQko4Qi1DbnJWVzdjNzBINDZmOUtBUlNoRWluU1l1RXFrR3Q5M2I2S3h6RFNjdDJmMkl3aXpSQUtaUDdJT3ljT3FTRFZsVjRMWXM4a1RVS1YzcXFhaTI5QUhlZFVnZFlPMjhZbUFNOVBYWUdCa1ZQTWxhNGNydzVNOWtkLUdVSEZzcGZsUWJWaU1CX05yUko2bE1NSkp1SjZaR1Nza0hYcnlrSFNGYkZ0SHpGWUtvdVZpb3huV0t3X0pvelJjTjNlNzJWaVoyWUw5aGdIeVRiQUVMU1d0QlQyWDlGSjZMa1FWLUdOUjJSMi1XdzJkY2pFWkZGa0lxaG43eHRBN2RhQ04ycTVtdXIzcGlwNkRxa20tSFN2VzJDNjdSMFc2dmtUcWYtazIwb3N0UHJ2Mm5VVUNQLV9tT0RfYTZNUGdiZV83U1dQZW5BM0h1cWt0bEtOanBFNzFlZ05GSUtPc1FUbXJQZnU3WnZXaEV1dGtR?oc=5"
+      "title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄",
+      "feature": "美股聖誕節前飆漲 但半導體受阻，市場盯緊 Fed 會議紀錄\n📰 發生什麼事\n標普500連六個交易日上漲6.6% 創歷史同期最高，聖誕節前市場熱度提升；同時費城半導體指數走低，台積電ADR跌近1%。下週三將公布聯準會12月會議紀錄，成為關注焦點。\n🔍 背景與來龍去脈\n年底常見「聖誕老人行情」；今年AI投資熱潮與美國消費支出回升刺激股市；但11月核心PCE年增3.4%創三年新高，通膨仍高企，使市場預期Fed明年仍將升息約60個基點。美國近期通過半導體出口管制法案，加劇晶片股壓力。\n🌐 影響\n若會議紀錄顯示升息步調加速，美元走強可能削弱美股動能，尤其科技與半導體；相對則提升黃金與新興市場債券吸引力。台灣投資人要關注美股波動對台積電及相關ETF的衝擊，同時留意AI相關產業的長期成長機會。",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/123398/9963171"
     }
   ],
   "candidates": [
     {
-      "title": "【即時新聞】台股大漲768點重返3萬8！台積電領軍，這「3檔概念股」接棒上攻？ - CMoney投資網誌",
-      "content": "【即時新聞】台股大漲768點重返3萬8！台積電領軍，這「3檔概念股」接棒上攻？ CMoney投資網誌",
+      "title": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 - Yahoo股市",
+      "content": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 Yahoo股市",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjlaa3JoeWFvaEdlaEx6VEs1ZkpQY05qX1VfaUpaN2tnd19BZm52YU40QXlqZThTOElyOGVkNmZjVUxSYXh4OUc3WkNNYjdlbExyVUYyTllmUzMzdW1VVnd3YVVPbnFiZk5VRmJjcDhPWTFZbFNCR1hTWEl5cWV4c3dyLVZWS2lrMGMxRll2WDk?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPdUZCblZJUDJEYzFOeC12YTk2QWxKWmRNWnp6VXJvNnpvcnVrR0xkYTA1ekZGZk9CN0FyOHNKSmlUM2dBQTBodjdqSDA1dXdGTkF0YjNjUHo1eTViR0x2TTB2N211T3RfUlE3d2h0a2o3dDl3SnZNRXBGRlRWN2pNeTZhQWY5clhKVFFpVE5DLTBOQ0tmLWtMUVhSbGNQOTRtNDFVVVVIWFZsdUJrR0VJem4yS0hiZUZrTnZFVTNJVUdhRmtTcVFOeUVnaExNWXJmeEZJZFNkTHJ1VnNKZ19zRXU1N3VfUWlhdWhvQ08weEZCMW5qQW9tNTNVUnpiVjJ4ZWxrRWRLbklsQ0RHUW5URG42NTRmcUhNOHEzVXE3M19mU3lkQXFiODJyZ1JsQ3NmX2k3SUV1VFRGeWVlcWVMaVlkVmYxdGs4Vi1LSk5jVUJFN1E1bjlZOXZYZ0ItcklBTlFyMEZJM1pFMmlVSGZNc09ZVjRmbTZTWl9FczJRRWFVN1JBTGNaMVU1T1JGbDJZTEd6azBHcUVnSjVXS2YzMHZDMDF6WHM0d0FYZlppSEU5V1NUdUlDLUdOZ3JObFBVUGlN?oc=5"
     },
     {
-      "title": "台股聖誕夜大反攻奪回38K！國家隊砸1.29億搶進正2教「這檔」 再進貨00406A破1.3萬張 - Yahoo股市",
-      "content": "台股聖誕夜大反攻奪回38K！國家隊砸1.29億搶進正2教「這檔」 再進貨00406A破1.3萬張 Yahoo股市",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPZzFlT1h0X1ZxN0h2ekx6SmFkVVhtdmNyeWVUYWtmSHlzVGtMTFkyaWJ5NUdpdVlYRDR5VG9HU21zNHJ5WnIweVJBdW1EcW9KQk5GY3M5ckxqXzlsUE5kVXlwMk50YlQ5Y29DdEVXWmxnZTZvSVhDbFdOSmQwSkpRMkduSmY4RXhzbV9ZN01HaGduX3dGNGx2Y0VRSzQ5bXkxOVNqeXBhOThqYWJUdW9uNEtESkZnR0tNOV9STTItS3dNZzZJRnBhQ3UwdzN6X1pxUFhFSTFaMEZXMW01MXlwUmhCVjZ6QVBPNnZBX21ZNXhoV0lpVnpzTlhDZE9NWDZuSWNteDF3a1VleEg0enozdmRrendzSS1ONEdBTWhrTldwMXpMZElwbEhzZlR1enVyMDFRcURhUWRQSVY0TktpU01TUG9sTTBlYVNjMmduOU1CX0IxRnlUQkhXVDN2X3FnbmRnV2g1bmIxbnVKUno5dEtJSlRINDViYTlRMmItRkRWdnVrQ0J3TjJ4Q0tlV2FVY1h1ci1abGNudURlT0Vn?oc=5"
-    },
-    {
-      "title": "釋放穩市訊息　中國央行行長、證監會主席會談 - 經濟日報",
-      "content": "釋放穩市訊息 中國央行行長、證監會主席會談 經濟日報",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORTQ0bjloZVp0c1JGemQ1Ukc3dWtDNU9CbmRYOXRfSzNWRm1vWHlrN1RSaEVjSUNYR0JwX3hRZ2t2Ulo0MmJoNkNmd1ROSkM5VTlDWk1Xa3RLZ1I4NWdrQnRhQmx0THhjSlJETDNreFFOUjJEbjhPX0gwNks3NzBOetIBX0FVX3lxTE9IM1Fsd05VVkIyN254TEhtaEZ6UmtIblhKZ1N4T3IyaXB6ZjBQMk52N1k0a3psWDREU180T2x1Q3dJclZPc3FHakZhLTdZUWtjalhaWXFGSzVYQXJkOTBJ?oc=5"
-    },
-    {
-      "title": "很快動武？川普警告古巴不得擁有武器 證實魯比歐正在對話",
-      "content": "美國總統川普24日表示，政府將評估是否有必要在古巴採取軍事行動，並在幾周內「弄清楚」。他還說，國務卿魯比歐一直與古巴方面對話，並警告目前處於虛弱狀態的古巴「不能擁有任何可能具攻擊性的東西」。",
-      "category": "taiwan",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9961840"
-    },
-    {
-      "title": "台股昨強彈漲768點！法人：短線仍反覆震盪、恐延續至明年Q1 - TVBS新聞",
-      "content": "台股昨強彈漲768點！法人：短線仍反覆震盪、恐延續至明年Q1 TVBS新聞",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QeVlTb19JZExyWTVmSno4dE43LWJlM2JkeFhXNXR2eU41WUlXQnFtdWRvRG1wQmt4NWdlNzVhblBNY3k0Vk5yXzdPZk1yV0U?oc=5"
-    },
-    {
-      "title": "買度假屋當核心配置？瑞士這座滑雪小鎮房價逾6年漲75% 星國買家兩成全額付現",
-      "content": "安德馬特2025年亞洲買家成交10筆、3,200萬瑞郎，年增翻倍；2026年詢問量也年增逾33%。 瑞銀稱2019年底至2026年第1季當地房價漲75%，高檔住宅近一年再漲12.5%，快於瑞士山區度假地平均。 亞洲買家多45至50歲、看重瑞士穩定與低利率；新加坡約兩成全額付現，港美買家多用房貸。",
+      "title": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
+      "content": "孫正義看好AI長期前景，稱現在是絕佳投資時機，AI泡沫疑慮與2000年網路泡沫相似。 他預估2040年超級智慧結合具身機器人產業規模達46兆美元，占全球GDP 20%，年利潤約25兆美元。 孫正義籲加強AI監管，並看好Arm、OpenAI與機器人布局；中國機器人供應鏈具優勢，美中市場將割裂。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6702095"
+      "link": "https://news.cnyes.com/news/id/6704991"
     },
     {
-      "title": "軟銀AI開發籌資遇阻 SB Energy傳暫緩IPO 輝達千億美元擔保也有條件",
-      "content": "軟銀集團創辦人孫正義的人工智慧（AI）基礎建設大計正面臨籌資難關。彭博引述知情人士報導，軟銀已暫緩旗下資料中心業者SB Energy的上市計畫，為投資金額高達5,000億美元的俄亥俄州資料中心開發案增添變數。輝達（NVIDIA）承諾提供最高1,050億美元的信用擔保，前提也是SB Energy能籌得資金並完成相關基礎設施。",
+      "title": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 - maygoddejia.com.tw",
+      "content": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 maygoddejia.com.tw",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQml3OHFBbEtFNDJGcEkxTFFfRWZRVzhVRUV4TVBWVmJNS3BGQWdGZkdEcUllQ21wX2I1OHZRcmU2eFgyTVJMWVdzcUhpS3BTT0FVcmdrRTRhbmZNTUJzWjNESHhtb0ZWd0piX1hhbFl0a3B6WGRicC1uZVlzMUE?oc=5"
+    },
+    {
+      "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+      "content": "烏克蘭當局表示，25日晚間，為期2天的耶誕節停火結束1個多小時後，俄羅斯就向烏克蘭首都基輔發射彈道飛彈，25日深夜至26...",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9961820"
+      "link": "https://money.udn.com/money/story/5599/9963221"
     },
     {
-      "title": "Pres. Trump reportedly plans to sign sweeping exports bill despite reservations - CNBC",
-      "content": "Pres. Trump reportedly plans to sign sweeping exports bill despite reservations CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMHJxXzR4Vzg1TV9hZHJyaFZYd1M5aUp2VjdGdnN3S28welRUdVdWd2Z3Y0drMGU1TExhVEVVaU4xNmFYNjJpcmJCQWZKbVBtTl8tUWl2NE1aVHY2cU0ycF9kRHhoN1RibFNVN0hiT0wzN1hSTlF0M1BhamU4Q2MwbDBGZEJ4ZDBtX195V1l2YWxaX09mUnhmOEg0eHduOFU2cGxhTXdwN2JiaFlpckw1Y0VlcFJiY3pBMzhBdjhR?oc=5"
+      "title": "AI助長駭客攻勢 資安躍居明年美股頭號風險 美十大銀行八家跌入熊市",
+      "content": "人工智慧（AI）不僅推升美股，也助長駭客攻勢，資安威脅已躍居華爾街眼中2027年金融市場的頭號風險。美國十大銀行本月已有八家股價跌入熊市，資安概念股則逆勢走強。然而，AI雖讓駭客攻勢更猛烈，駭客得逞靠的仍多是網路釣魚、竊取密碼等老招數。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/123398/9963217"
     },
     {
-      "title": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ - CNBC",
-      "content": "Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1JJemJJSmQ2S3N5M0NjVXRJN1B2UlhPQ2Zvc2drUEJsQjFnblRVMHlQekJyMXNTSnpGUnA2dW8zdy1vZnVvY3Z0OXFyNi04OVRoQmFJVTRhSmRIaDNTUmhmNjZLVVNwbEdTalI0WkQweGQ1R29yUkFWMnN3N3BlWGtndkF5RUhKXzJXUmdfeE1CeUM3eXFfamg1clFJV1pSZ2t6d2g2bFlBOHI5eXZ3ZEh0TQ?oc=5"
+      "title": "陸國家隊出手搶救A股！證監會聯手央行等多部門 釋穩市訊息 - UDN",
+      "content": "陸國家隊出手搶救A股！證監會聯手央行等多部門 釋穩市訊息 UDN",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rX1hYNURfeUFhbWdYbFBXSTZJc2JoVS0tb1ZCMUM5b05xcEZ1RnFobG82c1RxeGczb1RJMHplUlFReHlnQmRoZ1BaS2k1VTBC0gFWQVVfeXFMTWNCSVRPYWNhZ0xBZXdncF8ycE9tZVRkT3NMSkNONndmMDJDOE5Vb0dOcS1KYUREOEZXc0tpMEpmbTVuLXV3LWNUWWpiQjYzNEtZb2pGYUE?oc=5"
     },
     {
-      "title": "Tech can keep leading market higher: Aureus Asset Management's Firestone - CNBC",
-      "content": "Tech can keep leading market higher: Aureus Asset Management's Firestone CNBC",
-      "category": "international",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQc0JKZ0VTanBmdzhxeXcxM2xRamYzZFdHcjU3ZGNRTDhKV1RXd1pBdHpGcW56UHB4TGpuczdVWU1pczY4TnQ5OGhhUlp0ZFVDNzB4YndOVW5oN1lxRTFqcFpVZGlVQXFOa3FlQ0pmYmdvc2kxcXQ3RWJQOHJrQnNjbmZTRHpnaWUtS05CM211U0xpR1FJVzVTWnUydHhsWGdZckx4MkNabU5GQndXZWNwcXROYw?oc=5"
+      "title": "影／川普幾周內決定是否對古巴動武 美軍艦現蹤疑載特戰黑鷹",
+      "content": "美國總統川普24日表示，很快就會決定是否有必要對古巴採取軍事行動，一艘郵輪的乘客同日在古巴外海目擊美國海軍軍艦「赫歇爾・伍迪・威廉斯號」（USS Hershel \"Woody\" Williams）。開源軍事追蹤人士根據乘客拍攝的照片研判，艦上4架黑鷹直升機可能隸屬曾將三角洲部隊運送至卡拉卡斯的美國陸軍部隊。",
+      "category": "taiwan",
+      "source": "UDN Money",
+      "link": "https://money.udn.com/money/story/5599/9963188"
+    },
+    {
+      "title": "TWA00 加權指數- 台股ETF績效洗牌，00878含息報酬奪冠- 股市爆料同學會 - CMoney",
+      "content": "TWA00 加權指數- 台股ETF績效洗牌，00878含息報酬奪冠- 股市爆料同學會 CMoney",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWElvWGR0ZzJ6V1FaUUhkZ2lEUWJSbUptblZQbFZ3QTdvTnE4Y0ZFSVJ3cGw1UEQtSUVRLXlGOExoeFlLX0RQM2VEOVdILUpyRW5XYXc1WHE?oc=5"
+    },
+    {
+      "title": "2026台股ETF績效排行榜 半導體主題型包辦前5名 - 中央社 CNA",
+      "content": "2026台股ETF績效排行榜 半導體主題型包辦前5名 中央社 CNA",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfVTRoMjNvSEk3NERMWjVuS00zZy1ONFFBbXltQ1JhT0hwT3RUSnFsZVJhU0JjNWNFTXRUMkdvS1Jad3Y5eVRrWHJiSWg5bG1kUkJoZmc0UTkyLU1oQVE?oc=5"
     }
   ]
 }
