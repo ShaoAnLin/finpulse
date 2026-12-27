@@ -1,77 +1,91 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "featured": [
     {
+      "category": "international",
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends - CNBC",
+      "feature": "（標題行）俄軍結束聖誕停火後再轟基輔，電力與民生受重創\n📰 發生什麼事：俄羅斯於12月26日午夜剛結束48小時聖誕停火，發射彈道導彈與無人機襲擊基輔，擊中電廠、變電站與住宅，造成1人死亡、13人受傷，部分區域停電。\n🔍 背景與來龍去脈：自2022年2月俄軍全面入侵以來，雙方在美國斡旋下曾於聖誕、新年及東正教聖誕分別安排三次48小時暫停。俄方多次在停火前後發動「能源與物流」打擊，以削弱烏克蘭戰備並施壓和平談判。此次在停火結束僅一小時即發動，顯示俄方不願延長停火，也在冬季能源需求高峰期加大破壞力度。\n🌐 影響：基輔民眾面臨寒冷與斷電，醫療與交通受阻；能源供應中斷推高全歐電價，台灣企業進口歐洲能源成本或上升；國際社會可能加速對俄制裁與軍事援助，市場上能源與防禦相關股價波動。對台灣民眾而言，能源成本上漲與通膨壓力可能傳導至生活成本。",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTzJLVXZUZEUwd095MnpZNTJpcDMtZUNBQWVSeWo2Z0x0T1ZFWFljaUZjNUpHYnFjZURmakNGUEJoTlk4Qlp4RGo1bFJ1RlRvRVV6bS10cXh6NDQ0cE5BZm1EdVMtWWloRURRQktaRXdhU2Z6Z2Z1RHJxSUJiX1cxZFdyeXlsbXc10gGOAUFVX3lxTE1rTFRId2xuZ1J2TGhqdDNHdHNmVC1aM3hkMEpOQ2w4dF9fSXoxSDNhWTJ0ZVJzQjF0Y3JZa2s5OWZOZ1NkNDBqbUtxczNITHlMbGdrTmhHTHVjYUNpZm81T3ZSQW1pcGV6ZzdBdmJ0R3dWOWZjaXVXVHNaRkpxbmIxejF5OFJrbFhhd3VpT2c?oc=5"
+    },
+    {
       "category": "taiwan",
-      "title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄",
-      "feature": "美股聖誕節前飆漲 但半導體受阻，市場盯緊 Fed 會議紀錄\n📰 發生什麼事\n標普500連六個交易日上漲6.6% 創歷史同期最高，聖誕節前市場熱度提升；同時費城半導體指數走低，台積電ADR跌近1%。下週三將公布聯準會12月會議紀錄，成為關注焦點。\n🔍 背景與來龍去脈\n年底常見「聖誕老人行情」；今年AI投資熱潮與美國消費支出回升刺激股市；但11月核心PCE年增3.4%創三年新高，通膨仍高企，使市場預期Fed明年仍將升息約60個基點。美國近期通過半導體出口管制法案，加劇晶片股壓力。\n🌐 影響\n若會議紀錄顯示升息步調加速，美元走強可能削弱美股動能，尤其科技與半導體；相對則提升黃金與新興市場債券吸引力。台灣投資人要關注美股波動對台積電及相關ETF的衝擊，同時留意AI相關產業的長期成長機會。",
-      "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/123398/9963171"
+      "title": "央行鬆綁也救不了交屋潮？未來3年最多27萬戶新屋完工 房市賣壓考驗才要開始 - PChome Online 新聞",
+      "feature": "央行三度鬆綁仍無法化解新屋交屋斷鏈，未來三年或將累積27萬戶待售\n📰 發生什麼事：央行12月放寬第二戶房貸成數上限、提高豪宅門檻，同時提升建商餘屋貸款成數。然而銀行房貸資金仍緊張，部分買屋族等待核貸長達半年，導致交屋進度延宕，2027年前新成屋完工量預估最高27萬戶，成交量持續低迷。\n🔍 背景與來龍去脈：自2024年9月第七波選擇性信用管制以來，投資客買盤被壓制，市場回歸自住需求，但房價未見實質下跌。2026年交易量跌至近十年最低約26萬棟，建商庫存激增至逾11萬戶。央行此舉意在防止股、房雙殺、緩解建商資金壓力，卻未同步解決銀行授信排撥問題。\n🌐 影響：1）購屋族面臨資金斷鏈，可能被迫延遲或放棄換屋，居住正義受挑戰；2）建商持有大量待售房源，若無降價或政策刺激，價格或維持高位，市場供需失衡；3）房仲業被迫多元化經營，從仲介轉向租賃、都市更新等；4）金融市場資金仍偏好股市，房市復甦受限，整體經濟成長風險升高。",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampUYXZMdi1BMHZMb1gxYTIwbnZ5SHg1RGhzTkZtWmdJLTFfdUw2SXRxMXpLelBUQTBUczdaY0NVemxHckg4WF9QR09vVFZ3QkxzeTVKWGszdEljR2lMd1lxNV9RVXdXMXpDSmE2bmR5V2lYUEQ5dlJVTF9ZMVdpSzNfREItSWs2?oc=5"
     }
   ],
   "candidates": [
     {
-      "title": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 - Yahoo股市",
-      "content": "外資聖誕節前送大禮！連2買超357億、台股跌完了沒？股海老牛曝「4大觀察指標」 Yahoo股市",
+      "title": "台股波動牽動年節送禮預算　糕餅業搶攻K型消費 - 經濟日報",
+      "content": "台股波動牽動年節送禮預算 糕餅業搶攻K型消費 經濟日報",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxPdUZCblZJUDJEYzFOeC12YTk2QWxKWmRNWnp6VXJvNnpvcnVrR0xkYTA1ekZGZk9CN0FyOHNKSmlUM2dBQTBodjdqSDA1dXdGTkF0YjNjUHo1eTViR0x2TTB2N211T3RfUlE3d2h0a2o3dDl3SnZNRXBGRlRWN2pNeTZhQWY5clhKVFFpVE5DLTBOQ0tmLWtMUVhSbGNQOTRtNDFVVVVIWFZsdUJrR0VJem4yS0hiZUZrTnZFVTNJVUdhRmtTcVFOeUVnaExNWXJmeEZJZFNkTHJ1VnNKZ19zRXU1N3VfUWlhdWhvQ08weEZCMW5qQW9tNTNVUnpiVjJ4ZWxrRWRLbklsQ0RHUW5URG42NTRmcUhNOHEzVXE3M19mU3lkQXFiODJyZ1JsQ3NmX2k3SUV1VFRGeWVlcWVMaVlkVmYxdGs4Vi1LSk5jVUJFN1E1bjlZOXZYZ0ItcklBTlFyMEZJM1pFMmlVSGZNc09ZVjRmbTZTWl9FczJRRWFVN1JBTGNaMVU1T1JGbDJZTEd6azBHcUVnSjVXS2YzMHZDMDF6WHM0d0FYZlppSEU5V1NUdUlDLUdOZ3JObFBVUGlN?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zOGljRzF3QVFiTHpVV0s2X2RJMkpsUlB4WG00V3dSbjBOSmxfaHVPWnVqUEpzSEV4enlqckdUOTI1aUZQOXdZdXZkSXBCbXU5MmVac0RQSkZBd9IBX0FVX3lxTE90M2x3V0J6SGJRX1J3bEFRSmswT0FlY01wemVrdEJHbExwbnlxWFp0d0NST2IxX0F3T2VPUEtfUl8tNDI0cmV1bWR5WjJWeDN5RWNiZUFrRjZzOWtFM0t3?oc=5"
     },
     {
-      "title": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
-      "content": "孫正義看好AI長期前景，稱現在是絕佳投資時機，AI泡沫疑慮與2000年網路泡沫相似。 他預估2040年超級智慧結合具身機器人產業規模達46兆美元，占全球GDP 20%，年利潤約25兆美元。 孫正義籲加強AI監管，並看好Arm、OpenAI與機器人布局；中國機器人供應鏈具優勢，美中市場將割裂。",
+      "title": "台股2026年最後交易週 法人：資金流向、大型權值股決定反彈力道 | 股匯投資 | 財經 - NOWnews今日新聞",
+      "content": "台股2026年最後交易週 法人：資金流向、大型權值股決定反彈力道 | 股匯投資 | 財經 NOWnews今日新聞",
+      "category": "taiwan",
+      "source": "Google TW Finance",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ieGRsQmpYTk52Q2E5Nk5feFB1WTNsdHc1ZHdhOHBhMlkwRHd1Vk1RSGRQczRUVVZYYklHbHoxUTlwbTZjRTJqelNtdXo?oc=5"
+    },
+    {
+      "title": "奇鋐、雙鴻ASIC產品加速出貨 Q4與明年營運看增",
+      "content": "奇鋐、雙鴻受GPU穩健出貨與ASIC出貨加速帶動，第四季營運看增。 奇鋐第四季營收季增雙位數，且明年ASIC營收貢獻將超越GPU。 雙鴻本月ASIC營收比重估20%至30%，明年新專案加入後ASIC將過半並超越GPU。",
       "category": "taiwan",
       "source": "CnYes",
-      "link": "https://news.cnyes.com/news/id/6704991"
+      "link": "https://news.cnyes.com/news/id/6705010"
     },
     {
-      "title": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 - maygoddejia.com.tw",
-      "content": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 maygoddejia.com.tw",
+      "title": "2027台股風向球 台積電法說預計1／14登場 - Yahoo新聞",
+      "content": "2027台股風向球 台積電法說預計1／14登場 Yahoo新聞",
       "category": "taiwan",
       "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQml3OHFBbEtFNDJGcEkxTFFfRWZRVzhVRUV4TVBWVmJNS3BGQWdGZkdEcUllQ21wX2I1OHZRcmU2eFgyTVJMWVdzcUhpS3BTT0FVcmdrRTRhbmZNTUJzWjNESHhtb0ZWd0piX1hhbFl0a3B6WGRicC1uZVlzMUE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNclZQSEVELUdXcXJuZU9HeGRmc0k1S1dlM3lZc0RWX2xNRDZZWWhlUW9wT0kxby16MEV3ZlhvQmR4bTBBN3N6d0U2ajd1Y2FJSGh0Q3c2T3ZUOHlUUzBfc29KN2JfUk9PMXhETGdXZTU1NTdhc1BBcTFsS1RkVEVFQUNsZFpKNHVoOUpmV09GMVQyZmxIQ0IycTlMeXVoSmY4Tjl5a1ZGcDFoMXo1MkptZlZORzJHTENlaDJnV0xhWGNKSllURm9uWTdNS1pPVHlCNDY2WXVmb2sxWFVYZndIVU5pcEYzTDl4U1BwckE1d0FKZG95WmFMcXNUdkFYamRDSzNOMWZIZw?oc=5"
     },
     {
-      "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
-      "content": "烏克蘭當局表示，25日晚間，為期2天的耶誕節停火結束1個多小時後，俄羅斯就向烏克蘭首都基輔發射彈道飛彈，25日深夜至26...",
+      "title": "美國協助多明尼加扣押運油船　阻止燃料運往古巴",
+      "content": "多明尼加共和國工業部今天表示，該國已在美國協助下扣押1艘運載燃料、原定駛往古巴的船隻。近期華府正對古巴加強施壓",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9963221"
+      "link": "https://money.udn.com/money/story/5599/9964240"
     },
     {
-      "title": "AI助長駭客攻勢 資安躍居明年美股頭號風險 美十大銀行八家跌入熊市",
-      "content": "人工智慧（AI）不僅推升美股，也助長駭客攻勢，資安威脅已躍居華爾街眼中2027年金融市場的頭號風險。美國十大銀行本月已有八家股價跌入熊市，資安概念股則逆勢走強。然而，AI雖讓駭客攻勢更猛烈，駭客得逞靠的仍多是網路釣魚、竊取密碼等老招數。",
+      "title": "跛鴨川普任期剩2年 川習還有什麼利益交換空間？專家點出4大方向",
+      "content": "香港南華早報報導，美中關係2026年初一度呈現審慎樂觀的氣氛，美國總統川普與中國大陸國家主席習近平今年4度會晤，有助於維繫脆弱的美中貿易休戰協議。然而，這份樂觀情緒正逐漸消退。分析人士指出，川習已形成一種「政治上互利，但缺乏實質戰略互信」的關係。如今，川普總統任期僅剩2年，面對晶片出口管制、對台軍售及2028年台美總統大選等考驗，川習還有多少利益交換的空間？",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/123398/9963217"
+      "link": "https://money.udn.com/money/story/5599/9964233"
     },
     {
-      "title": "陸國家隊出手搶救A股！證監會聯手央行等多部門 釋穩市訊息 - UDN",
-      "content": "陸國家隊出手搶救A股！證監會聯手央行等多部門 釋穩市訊息 UDN",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rX1hYNURfeUFhbWdYbFBXSTZJc2JoVS0tb1ZCMUM5b05xcEZ1RnFobG82c1RxeGczb1RJMHplUlFReHlnQmRoZ1BaS2k1VTBC0gFWQVVfeXFMTWNCSVRPYWNhZ0xBZXdncF8ycE9tZVRkT3NMSkNONndmMDJDOE5Vb0dOcS1KYUREOEZXc0tpMEpmbTVuLXV3LWNUWWpiQjYzNEtZb2pGYUE?oc=5"
-    },
-    {
-      "title": "影／川普幾周內決定是否對古巴動武 美軍艦現蹤疑載特戰黑鷹",
-      "content": "美國總統川普24日表示，很快就會決定是否有必要對古巴採取軍事行動，一艘郵輪的乘客同日在古巴外海目擊美國海軍軍艦「赫歇爾・伍迪・威廉斯號」（USS Hershel \"Woody\" Williams）。開源軍事追蹤人士根據乘客拍攝的照片研判，艦上4架黑鷹直升機可能隸屬曾將三角洲部隊運送至卡拉卡斯的美國陸軍部隊。",
+      "title": "SK海力士開始生產HBM4E　迎戰三星追趕",
+      "content": "韓國半導體大廠SK海力士（SK Hynix）今天表示，已開始生產新一代8層堆疊高頻寬記憶體（HBM）晶片HBM4E",
       "category": "taiwan",
       "source": "UDN Money",
-      "link": "https://money.udn.com/money/story/5599/9963188"
+      "link": "https://money.udn.com/money/story/5599/9964230"
     },
     {
-      "title": "TWA00 加權指數- 台股ETF績效洗牌，00878含息報酬奪冠- 股市爆料同學會 - CMoney",
-      "content": "TWA00 加權指數- 台股ETF績效洗牌，00878含息報酬奪冠- 股市爆料同學會 CMoney",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIWElvWGR0ZzJ6V1FaUUhkZ2lEUWJSbUptblZQbFZ3QTdvTnE4Y0ZFSVJ3cGw1UEQtSUVRLXlGOExoeFlLX0RQM2VEOVdILUpyRW5XYXc1WHE?oc=5"
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow - CNBC",
+      "content": "U.S. Navy warship spotted off Cuba as fears of a strike grow CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YNFVDMW5sNkJGUTBvbHJIdkhuUkZpUERGWTZwazhEbWlqSWFab1Q1M3dwa2RvR3hwLWpab0pTM0RXVzY1ZWJoeE9TaFF6VWVWUW1CcHA5NWpfckdFcFJWaDFkbU5fM05P0gFuQVVfeXFMTW5xd0RPRTIxYk1NT1NKQUFyWE1sNEFTWV80RzhjOG92YkI5cF80OVJfY082c0lSd2VHMGU1NXphQmJwNjBfaWJGeEplRGVVeWFfaVBTd0dPRzlqVmlfM2FlRVB5cDVhUUFiWTVTcXc?oc=5"
     },
     {
-      "title": "2026台股ETF績效排行榜 半導體主題型包辦前5名 - 中央社 CNA",
-      "content": "2026台股ETF績效排行榜 半導體主題型包辦前5名 中央社 CNA",
-      "category": "taiwan",
-      "source": "Google TW Finance",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfVTRoMjNvSEk3NERMWjVuS00zZy1ONFFBbXltQ1JhT0hwT3RUSnFsZVJhU0JjNWNFTXRUMkdvS1Jad3Y5eVRrWHJiSWg5bG1kUkJoZmc0UTkyLU1oQVE?oc=5"
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027 - CNBC",
+      "content": "Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5"
+    },
+    {
+      "title": "Buffett's children remain in control at Berkshire... for now - CNBC",
+      "content": "Buffett's children remain in control at Berkshire... for now CNBC",
+      "category": "international",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkJZandMWEsxZmJHREhLYk9Tbi1hYnktdk9TcnZCXzdvN1RPV21NTGk3d2hFY1ltTWtLWUZHSzdTUkVGZE5UZ2RwX0l3VVRrajhhblN0LVlyeGdhNlI4QXpRUVBHLXV2UmRlYnVRTll2T2VIQ2ZFQm1FN09RU0lkeUdneXdoOS00aXQtcjMyVHotQkpRc1J2ZdIBngFBVV95cUxNZ29vd19RbGM3UUJ0eVRvSW9pcDl6UXhlN01HeWxOS0RYVXIxMU5pMTVYckZZRWhxTDRjWUM1QVU2S09mRll3UXAtVDZXSkNaZndrRF84cHVWQk5sUC0yblg5Uy1sdU4ySUlneW9HQ1BaOWFpUi1sdnlFYTM1UGQ2Q0ZWVVQ3dENTdV9xMVpDMEZQU1dOQVhmUUhNSnpQZw?oc=5"
     }
   ]
 }
