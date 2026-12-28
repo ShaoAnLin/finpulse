@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2026-12-28",
+      "featured": [
+        {
+          "category": "international",
+          "title": "Trump says he will let export-control bill become law without his signature - CNBC",
+          "feature": "特朗普拒簽晶片出口管制法案，讓其自動生效\n📰 美國總統特朗普在Truth Social發文稱不會簽署《2026年出口管制現代化法》（Export Controls Modernisation Act），但若10天內既不簽也不否決，法案將於1月1日自動成法。該法加嚴對先進AI晶片及製程設備出口中國的審核，要求加入位置驗證並提升違規罰則。\n🔍 此法案源於2024年Nvidia高階AI晶片流入中國的爭議，兩黨在國會一致譴責前商務部長Howard Lutnick的監管失誤，遂快速通過。美國政府原本計畫自行制定追蹤規則，卻因政治壓力與對華貿易緊張而讓立法介入。特朗普認為法案“無必要且損害中美關係”，同時指稱中國已停止購買美國農產品作為報復。\n🌐 法案生效後，半導體公司將面臨更高合規成本，AI研發與雲端服務供應鏈或受限制，短期內相關股價可能波動。對台灣而言，若美國加強同盟合作，台積電等代工廠可能需配合更嚴的出口審查，亦可能影響與中國大陸的業務。整體而言，法案將進一步加深美中科技脫鉤，同時對全球晶片供應鏈與農產品貿易產生連鎖反應。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GczhCX01UeWRUam9GUUNxU1dqT0dSdDhoU1JrVlRFbVJ2ano2NjVNSTZaeWZLeDEzSkZWYXFTbncyNHpSaWpOQ0ZkbEF2bGtZajNrTTRsV1M0dzU0MkRIeHdhYVVxODFFaTlZaXRqWWtXT2ZCSkHSAXtBVV95cUxNbkVfd1dwSkVKQl9UWDVCX09xTjc5bTlZa1lLV3FJNDFHU19aS2prMTVCa1NzRS1MOUdKYTRQYkRucHFOY0RFeXpxVmNVWDYwNXhFWF92ZHlzcWlHdGoyZlJ5VkptWFdwOEVneWtDWXctZmk1dU1CQUlrNkk?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "晶片管制利空台股失守3萬8 法人呼籲避免情緒性追高殺低 - 自由時報",
+          "feature": "「美國晶片管制再敲台股　指數跌破38,000關卡」\n📰 發生什麼事：今日早盤台股大跌逾800點，收在37,271點，首次跌破38,000。台積電等權值股同步走弱，法人警示投資人避免情緒性追高殺低。\n🔍 背景與來龍去脈：美國國會近期通過《先進半導體製造與供應鏈安全法》，加強對先進AI晶片的出口限制，讓市場擔憂台灣半導體供應鏈受阻。加上年底資金回收、AI股估值修正，使投資者情緒緊繃。過去一年美股科技股已多次因同類政策波動，台股因此承受外資資金外流壓力。\n🌐 影響：短期內台股可能持續震盪，外資仍在逆勢買超，內資賣壓為主，投資人可能轉向防禦性產業或高股息ETF。長期看，若美國限制持續，台積電與供應鏈訂單或受衝擊，AI相關投資回報率需重新評估；但產業基本面仍支撐，市場將聚焦於政策落實細節與企業獲利轉化。",
+          "source": "Google TW Finance",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45bzFpOFAxR2N4S0YtMEFMMS1GZFpHZloyMnRwXzdwMDJUeElzejdJakwwSUE2c0VHY0hSSWVNRnpyVHU3OF9wRHdDWXRORmlOMTFXVUVQNFU?oc=5"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "featured": [
         {
@@ -85,25 +104,6 @@
           "feature": "央行升息半碼、AI 動能加速，卻警示三大變數，通膨有望破 2%\n📰 發生什麼事：央行12月17日會議決議把重貼現率升至2.125%，升息0.125個百分點，1‑11月CPI年增2.04%（不含蔬果能源），預估今年與明年通膨率將跌破2%。\n🔍 背景與來龍去脈：去年全球AI熱潮推高資本支出，台灣半導體受惠；同時美聯儲持續升息、油價波動及AI資金回報時間不確定，成為央行關注的三大變數：利率走向、AI投資回報期與國際能源價格。\n🌐 影響：利率上升抑制房貸與企業融資成本，股市尤其AI相關股波動；若AI需求持續，台灣高科技出口可維持增長；若能源成本升高或AI資金回收慢，消費者物價仍有上行壓力，民眾購買力與企業投資決策將受牽動。",
           "source": "Google TW Finance",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kakRFNXNOdmp4UUN4ZlA3a1pTU3FLTFlHcVptdm91YkpwZ0VRNXRvc2JrV1c3LWZadFhCT0NISU92b20xX3pBdjFKMVQ0bUw1OEt5SVlvNndTUmg1eFVuNUhqVG5GU1ZyYXZXbUk5QQ?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "featured": [
-        {
-          "category": "international",
-          "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says - CNBC",
-          "feature": "伊朗支援的胡塞武裝以無人機襲擊沙烏地吉達液化天然氣廠，顯示也門衝突升溫\n📰 胡塞組織於12月20日以無人機擊中吉達的Khazeen液化石油氣公司，沙烏地領導的聯盟在X平台確認並稱將對此作出回應。\n🔍 背景：自2024年伊朗與美國對抗升溫後，胡塞武裝持續以導彈與無人機攻擊沙烏地能源設施，以報復聯盟對也門西部港口Ras Isa的封鎖與打擊。此輪襲擊前夕，聯盟指控三艘船隻走私燃料至Ras Isa，胡塞即宣示將把吉達及紅海所有沙烏地港口列為目標。\n🌐 影響：短期內可能造成該廠暫停供氣，推升區域能源價格；油價已因伊朗在波斯灣的多起油輪攻擊上漲逾5%。對台灣而言，油氣進口成本上揚、航運路線風險增加，或波及本地能源與運輸成本，企業與民眾需關注油價波動與供應鏈安全。",
-          "source": "CNBC",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rMlRUNENkZ01YaXFCenUyWDMyeUp1d29Bdk80dkFuMGdtZVNBWlVRZTRZZUt5S0ExMFE1VGk2TXZGajhXVndkd2NuLVhmckZSRVRhQXlfYlVJdnJKY2N4ZFlUSE5aV3VaVzdIcU1RVkttQWNneHNIUNIBfkFVX3lxTE1HZGdtRzYwOW5CZVQxclpSbGM5aG9QNXNxQXNiOWZSNXp3cmRMVDY3WDFuc0o1Tkt4VVR6Z2hnZ3ZwaVdTT3k2WGNLUlhEc295b05ua0NMWmlNYTJsNjN4eHlJcDI1TjE3MUE0cHgwQ0RzRXJEM3R4blNfWFhMUQ?oc=5"
-        },
-        {
-          "category": "taiwan",
-          "title": "美加大出口管制衝擊AI算力！阿里、騰訊與字節跳動齊砍三星SK海力士記憶體長單",
-          "feature": "AI算力新變局：美加管制逼中國巨頭回流本土供應鏈\n📰 發生什麼事\n阿里、騰訊、字節跳動三大中國科技公司宣布縮減與三星、SK海力士的長期記憶體晶片合約，並重新調整與長江存儲、長鑫存儲的合作。此舉與美國加加拿大近期加嚴AI晶片出口限制、NVIDIA H200供應受阻直接相關，導致AI伺服器建置進度放緩，記憶體需求同步下降。\n🔍 背景與來龍去脈\n美國在2023年底開始對高階AI晶片實施出口許可制度，限制先進製程供應給中國廠商；加拿大同步加強相關審查，使得三星、SK海力士等供應商面臨合約不確定性。中國AI算力需求仍高速成長，預估2027年預算達數千億台幣，但受制於外部管制，三巨頭被迫將資金轉向國內記憶體廠商（長江存儲、長鑫存儲），同時減少對外國DRAM長單。SK海力士近期市盈率跌至2.3倍，顯示市場對其前景持保守態度。\n🌐 影響\n短期內，三星、SK海力士的DRAM現貨價格已從高點回落約三分之一，供應鏈緊張情緒緩解；但長期看，全球AI伺服器產能布局將更分散，中國本土記憶體產業可能獲得資金與訂單，提升產能擴張動能。對台灣而言，若本土廠商（如台積電、聯電）能夠提供相容的記憶體解決方案，將有機會吸引這波資金，帶動相關股價與產業投資。但同時，整體AI算力成本上升，可能抑制新創與中小企業的應用擴散。",
-          "source": "CnYes",
-          "link": "https://news.cnyes.com/news/id/6700042"
         }
       ]
     }
