@@ -1,6 +1,25 @@
 {
   "days": [
     {
+      "date": "2027-01-02",
+      "featured": [
+        {
+          "category": "international",
+          "title": "China's BYD posts weakest sales growth in six years as competition intensifies - CNBC",
+          "feature": "BYD 銷售增速放緩：六年最低，競爭與貿易壁壘成關鍵\n📰 BYD 2026 年全球售出約 460 萬輛電動車，年增長僅 0.2%，創六年新低。海外出貨首次突破 180 萬台，年增 76.5%，但出口增速從前一年的 150.7% 降至 76.5%。美國頒布禁售中國車法案至 2042 年，歐洲亦面臨設計訴訟與本地化規定，使其海外布局受阻。\n🔍 近年 BYD 依靠低價策略在中國市場快速佔領份額，2022‑2024 年年增速雙位數。隨著蔚來、理想、特斯拉等品牌加碼投入，同類產品供給激增，市場競爭惡化；同時中國政府收緊新能源車補貼，需求增長放緩。出海方面，其他中國車企如吉利、長城亦同步擴張，歐洲市場供給飽和；美國貿易保護主義升溫，導致禁售法案直接削減了 BYD 最大的利潤來源。這些因素共同導致 BYD 雖有海外突破，整體銷量卻幾近持平。\n🌐 對市場的衝擊：全球 EV 供應鏈競爭加劇，車用電池、半導體需求增長放緩，相關產業股價可能承壓。對台灣而言，BYD 產能縮減可能減少台灣零組件供應商（如電池、車用電子）訂單，短期內影響營收；同時台灣本地 EV 產業仍在布局，若能抓住中國品牌在海外受阻的空窗期，或有機會爭取歐洲與美國市場的供應鏈機會。投資者應留意政策變動與產業整合的節奏。",
+          "source": "CNBC",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3F0anRGSmpMeW04MmQyWnczb01WLUQyaGRGakVBcUZ1eEYtVFJ1bDVSY0g4bV9kZ3k3RUZEY3l3S09DeW93cGRsZU1hOEc0VDlWYTlSY1Nqb2dtR1h2eGRzVkVaQXp2MlMxWEFnOXNCNDBHbVoyV0J1LXpMQ3pKWkhHeDRkb0VvLXEtMERFZzhpZEtVdndr0gGcAUFVX3lxTE9pTzE0a1dTbkE1clNOZ0dHbEZjbXlMQTA0elhJS1J5LXM4ZWdUNTNBTzdnanctSHhVa2I2SWJhMVdvRzl2bl9PNVRKenhoRWR6ZHRSUl9USXVwN25zZVRxMkp6SHJ1aVB0WFZuZTEycUVYTU8xQ1ZOa2hOMHJMdnlRQ184YmxzM2ZrZWVQTFlMZUxKQlQya2MxQncxWQ?oc=5"
+        },
+        {
+          "category": "taiwan",
+          "title": "美債年末大拋售！10年期殖利率逼近5.2% 3因素壓抑台股高估值電子AI股 - Yahoo新聞",
+          "feature": "美債年終拋售 10年期殖利率逼近5.2% 押低台股AI高估值\n📰 發生什麼事：2026年12月美國10年期國債殖利率升至5.1%‑5.2%，創2008年以來新高。市場稱為「年末大拋售」，同時三大因素——升息預期、通膨壓力、美元走強——連動壓制台股電子、AI 高估值股跌勢。\n🔍 背景與來龍去脈：美聯儲在年底會議紀要暗示將持續升息，且11月PCE通膨仍高於2%目標，推升無風險利率。美債供給增加、俄伊衝突提振避險需求，使殖利率上揚。台灣央行僅小幅升息至2.125%，利差擴大，資金流向美債；同時AI熱潮導致本益比偏高，利率上升即削弱折現價值。\n🌐 影響：1️⃣ 台股高估值的半導體與AI股因估值壓力出現回檔，外資賣超加劇；2️⃣ 台幣兌美元貶值壓力升高，進口成本上升；3️⃣ 投資人更傾向低波動固定收益，短線資金撤離科技股，可能延長台股景氣循環的修正期。長期看，若美債利率持穩，AI資金或待利率回落再度聚集。",
+          "source": "Google TW Finance",
+          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNZmhoNFNaQ1dYcll2d055SjZwcjUwdzdvZ256VDQzanBYM0NLTUZJQzBUQzE0OHpFckVnbmJBSnFUa2hqWnBJZHR6c0pjZVppQkFhYlJCM1hLbUFBMTBNQVFXbFN6b3hUWXF4OGpVbFliVng4UlY4eFd1VVhGd3ZwMmd0aFVxT1JkNVFSUmU1MURkcHdKWm9ZazZtdjhYOEdFSkJWRFZ1X094SzBVanNBNnE5UGQ0a3NQZEoxUmNadjJubWdmcVp0dlhWXzdEbDNGNG1MWktRV3o2WkRDcXVCNHRTQ0JvMWxJVmNybjJJX2JXTnB5blRORElsSVhsVkRPU3hwSzFMS2VVNnMwOVRCNFh3WGpCUTNPTTdIdkFRemNFQVBENzVzNXh3aGd3elJ2VFh6ajZQekluckFKZ2VqbHNMZ2o2ZW15MnpXV2JNNFprYjdqeFYxdmFkWDZkSDF1UkdUb0F6cTdYN2pmWkc0Y0FRYjRBNU10TjVORXFpcXBYQlVXQkhVN3gtUW1DMGg4em56MlJTaDg?oc=5"
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "featured": [
         {
@@ -97,18 +116,6 @@
           "feature": "央行三度鬆綁仍無法化解新屋交屋斷鏈，未來三年或將累積27萬戶待售\n📰 發生什麼事：央行12月放寬第二戶房貸成數上限、提高豪宅門檻，同時提升建商餘屋貸款成數。然而銀行房貸資金仍緊張，部分買屋族等待核貸長達半年，導致交屋進度延宕，2027年前新成屋完工量預估最高27萬戶，成交量持續低迷。\n🔍 背景與來龍去脈：自2024年9月第七波選擇性信用管制以來，投資客買盤被壓制，市場回歸自住需求，但房價未見實質下跌。2026年交易量跌至近十年最低約26萬棟，建商庫存激增至逾11萬戶。央行此舉意在防止股、房雙殺、緩解建商資金壓力，卻未同步解決銀行授信排撥問題。\n🌐 影響：1）購屋族面臨資金斷鏈，可能被迫延遲或放棄換屋，居住正義受挑戰；2）建商持有大量待售房源，若無降價或政策刺激，價格或維持高位，市場供需失衡；3）房仲業被迫多元化經營，從仲介轉向租賃、都市更新等；4）金融市場資金仍偏好股市，房市復甦受限，整體經濟成長風險升高。",
           "source": "Google TW Finance",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPampUYXZMdi1BMHZMb1gxYTIwbnZ5SHg1RGhzTkZtWmdJLTFfdUw2SXRxMXpLelBUQTBUczdaY0NVemxHckg4WF9QR09vVFZ3QkxzeTVKWGszdEljR2lMd1lxNV9RVXdXMXpDSmE2bmR5V2lYUEQ5dlJVTF9ZMVdpSzNfREItSWs2?oc=5"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-26",
-      "featured": [
-        {
-          "category": "taiwan",
-          "title": "美股點燃耶誕行情 但半導體股走跌 下周關注 Fed 會議紀錄",
-          "feature": "美股聖誕節前飆漲 但半導體受阻，市場盯緊 Fed 會議紀錄\n📰 發生什麼事\n標普500連六個交易日上漲6.6% 創歷史同期最高，聖誕節前市場熱度提升；同時費城半導體指數走低，台積電ADR跌近1%。下週三將公布聯準會12月會議紀錄，成為關注焦點。\n🔍 背景與來龍去脈\n年底常見「聖誕老人行情」；今年AI投資熱潮與美國消費支出回升刺激股市；但11月核心PCE年增3.4%創三年新高，通膨仍高企，使市場預期Fed明年仍將升息約60個基點。美國近期通過半導體出口管制法案，加劇晶片股壓力。\n🌐 影響\n若會議紀錄顯示升息步調加速，美元走強可能削弱美股動能，尤其科技與半導體；相對則提升黃金與新興市場債券吸引力。台灣投資人要關注美股波動對台積電及相關ETF的衝擊，同時留意AI相關產業的長期成長機會。",
-          "source": "UDN Money",
-          "link": "https://money.udn.com/money/story/123398/9963171"
         }
       ]
     }
